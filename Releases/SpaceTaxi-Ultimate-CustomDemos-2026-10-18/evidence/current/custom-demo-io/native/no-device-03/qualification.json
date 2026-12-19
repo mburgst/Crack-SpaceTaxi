@@ -1,0 +1,920 @@
+{
+  "status": "passed",
+  "scope": "Native VICE optional custom-demo persistence, original game recording paths.\n\nPrivate media and fresh processes only. D64 sessions use ordinary BASIC\nLOAD/RUN with real 1541 emulation and no traps. The sole snapshot alteration\nis the CIA keyboard matrix; RAM and CPU are verified unchanged. The no-device\ncase uses RAM autostart and records the resulting device state explicitly.\nThere are no game code, data, register or GETIN writes. These are focused\nnative components and attract/recording runs, not a full game playthrough.\n",
+  "case": "no-device",
+  "bindings": {
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_native.py": "6366ff419b38a27792409ea5a58d046071df8489ed05b631cea5992ee83273c6",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\SpaceTaxi-Ultimate.dali.prg": "780b7a399b485a7c8f372f2e1d5c8fa8ba5f2a9c7e95f0fc10908f972bff9fd8",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\SpaceTaxi-Ultimate.d64": "c25bf0d6d873cee82d212c2ad9eaaf94f75c52e1bef8a99aff831baba55750ca",
+    "C:\\C64\\Tools\\GTK3VICE-3.10-win64\\bin\\x64sc.exe": "b48f9117916e960ca6a59ca32bc63765f9b30f2b6bb3ef056514c8bcce0a7030",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\SpaceTaxi.labels": "fea869dd03fcba964ec630bd63ab52ebcad5ab933116de0bc79efd706cf72099",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\menu.labels": "e182b6a107b7e82b8dd303fa957f17122780c40bcead6c036385c9204d2bebb5",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_warp_v2.py": "8d9760aec60cfa81d5fc5f87a0a935087c0b3adae08b3997ef1ba8bba9d7bd4b",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_ram_v2.py": "4ff38f7c6711010dbc250d097977af42807374999b2d38b9e9486ef2c9ae494f"
+  },
+  "sessions": [
+    {
+      "owned_pid": 46204,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    }
+  ],
+  "states": [
+    {
+      "tag": "initial-cold-menu",
+      "registers": {
+        "PC": 3567,
+        "A": 22,
+        "X": 12,
+        "Y": 3,
+        "SP": 249,
+        "00": 47,
+        "01": 55,
+        "FL": 35,
+        "LIN": 185,
+        "CYC": 41
+      },
+      "module": "M",
+      "attract": 0,
+      "recording": 0,
+      "pointer": 0,
+      "score_device": 0,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 0,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 0,
+      "DemoStatus": 0,
+      "DemoEnd": 2602,
+      "vic_read_context": {
+        "D011": 27,
+        "D011_display_bits_0_to_6": 27,
+        "current_raster_from_D011_D012": 185,
+        "D012_is_current_raster_low_not_compare_latch": true,
+        "irq_vector_0314": 53074
+      }
+    },
+    {
+      "tag": "original-title",
+      "registers": {
+        "PC": 18404,
+        "A": 16,
+        "X": 0,
+        "Y": 0,
+        "SP": 253,
+        "00": 47,
+        "01": 55,
+        "FL": 35,
+        "LIN": 105,
+        "CYC": 58
+      },
+      "module": "M",
+      "attract": 0,
+      "recording": 0,
+      "pointer": 0,
+      "score_device": 0,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 0,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 0,
+      "DemoStatus": 0,
+      "DemoEnd": 2602,
+      "vic_read_context": {
+        "D011": 27,
+        "D011_display_bits_0_to_6": 27,
+        "current_raster_from_D011_D012": 105,
+        "D012_is_current_raster_low_not_compare_latch": true,
+        "irq_vector_0314": 53074
+      }
+    },
+    {
+      "tag": "recording-native-start",
+      "registers": {
+        "PC": 24384,
+        "A": 0,
+        "X": 29,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 55,
+        "FL": 35,
+        "LIN": 143,
+        "CYC": 27
+      },
+      "module": "H",
+      "attract": 1,
+      "recording": 1,
+      "pointer": 2304,
+      "score_device": 0,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 0,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 0,
+      "DemoStatus": 0,
+      "DemoEnd": 2602,
+      "vic_read_context": {
+        "D011": 27,
+        "D011_display_bits_0_to_6": 27,
+        "current_raster_from_D011_D012": 143,
+        "D012_is_current_raster_low_not_compare_latch": true,
+        "irq_vector_0314": 53074
+      }
+    },
+    {
+      "tag": "original-recording-natural-finish",
+      "registers": {
+        "PC": 18773,
+        "A": 1,
+        "X": 40,
+        "Y": 255,
+        "SP": 255,
+        "00": 47,
+        "01": 55,
+        "FL": 33,
+        "LIN": 253,
+        "CYC": 34
+      },
+      "module": "H",
+      "attract": 1,
+      "recording": 1,
+      "pointer": 2306,
+      "score_device": 0,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 0,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 0,
+      "DemoStatus": 0,
+      "DemoEnd": 2602,
+      "vic_read_context": {
+        "D011": 27,
+        "D011_display_bits_0_to_6": 27,
+        "current_raster_from_D011_D012": 253,
+        "D012_is_current_raster_low_not_compare_latch": true,
+        "irq_vector_0314": 53074
+      }
+    },
+    {
+      "tag": "after-original-recording-save-return",
+      "registers": {
+        "PC": 18404,
+        "A": 16,
+        "X": 0,
+        "Y": 0,
+        "SP": 253,
+        "00": 47,
+        "01": 55,
+        "FL": 35,
+        "LIN": 170,
+        "CYC": 15
+      },
+      "module": "H",
+      "attract": 0,
+      "recording": 0,
+      "pointer": 2306,
+      "score_device": 0,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 0,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 1,
+      "DemoStatus": 0,
+      "DemoEnd": 2602,
+      "vic_read_context": {
+        "D011": 27,
+        "D011_display_bits_0_to_6": 27,
+        "current_raster_from_D011_D012": 170,
+        "D012_is_current_raster_low_not_compare_latch": true,
+        "irq_vector_0314": 53074
+      }
+    },
+    {
+      "tag": "100-original-game-loops-after-failed-demo-save",
+      "registers": {
+        "PC": 24384,
+        "A": 255,
+        "X": 0,
+        "Y": 6,
+        "SP": 255,
+        "00": 47,
+        "01": 55,
+        "FL": 176,
+        "LIN": 260,
+        "CYC": 34
+      },
+      "module": "Q",
+      "attract": 0,
+      "recording": 0,
+      "pointer": 2306,
+      "score_device": 0,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 0,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 1,
+      "DemoStatus": 0,
+      "DemoEnd": 2602,
+      "vic_read_context": {
+        "D011": 155,
+        "D011_display_bits_0_to_6": 27,
+        "current_raster_from_D011_D012": 260,
+        "D012_is_current_raster_low_not_compare_latch": true,
+        "irq_vector_0314": 53074
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "tag": "cold trainer menu neutral",
+      "bits": 0,
+      "PC": 3567
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu RIGHT row 16",
+      "bits": 8,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu RIGHT row 16",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "title DOWN original instructions",
+      "bits": 2,
+      "PC": 18404
+    },
+    {
+      "tag": "release instructions DOWN",
+      "bits": 0,
+      "PC": 21930
+    },
+    {
+      "tag": "record UP+LEFT naturally into wall",
+      "bits": 9,
+      "PC": 24384
+    },
+    {
+      "tag": "recording returned title neutral",
+      "bits": 0,
+      "PC": 18404
+    },
+    {
+      "tag": "after failed save original title FIRE",
+      "bits": 16,
+      "PC": 18404
+    },
+    {
+      "tag": "release title FIRE",
+      "bits": 0,
+      "PC": 17501
+    },
+    {
+      "tag": "after failed save original one cabbie",
+      "bits": 16,
+      "PC": 21239
+    },
+    {
+      "tag": "release one cabbie FIRE",
+      "bits": 0,
+      "PC": 17501
+    },
+    {
+      "tag": "after failed save original morning shift",
+      "bits": 16,
+      "PC": 21752
+    },
+    {
+      "tag": "release shift FIRE",
+      "bits": 0,
+      "PC": 24344
+    }
+  ],
+  "matrix": [
+    {
+      "module": {
+        "offset": 198335,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "RETURN"
+      ],
+      "keyarr": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        198357,
+        198425
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "000-cold menu RETURN-down-before.vsf",
+      "after": "000-cold menu RETURN-down-matrix.vsf",
+      "before_sha256": "1e5f6954250393f19055fbf20d47181f99ca3d055d0df5d48b14692e87100f1e",
+      "after_sha256": "ea0ca9460db80296426625f240b373fe4264e2de23a513f2fa560093eda19690",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "cold menu RETURN-down"
+    },
+    {
+      "module": {
+        "offset": 198335,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        198357,
+        198425
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "001-cold menu RETURN-up-before.vsf",
+      "after": "001-cold menu RETURN-up-matrix.vsf",
+      "before_sha256": "1b456b57e800a8fb09a1d8b1d3d39a957d8635ea237df83da9c21fa875c76130",
+      "after_sha256": "2e3c34f69df4ef25f2ae4fb81c51299b20b530fd0b6adcdc4e03a1cc99036e49",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 1,
+      "kernal_c6_before_scanning": 0,
+      "tag": "cold menu RETURN-up"
+    },
+    {
+      "module": {
+        "offset": 198335,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "STAR"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        198381,
+        198425
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "002-original secret menu STAR-down-before.vsf",
+      "after": "002-original secret menu STAR-down-matrix.vsf",
+      "before_sha256": "a05972543067b2114a97487ba974f9b29f603a106ca2a52215f69528d9d3742a",
+      "after_sha256": "fac60b8de9e74928dd37243e94410afa30472e91a35827b52c629c0d5816dd8d",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "original secret menu STAR-down"
+    },
+    {
+      "module": {
+        "offset": 198335,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        198381,
+        198425
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "003-original secret menu STAR-up-before.vsf",
+      "after": "003-original secret menu STAR-up-matrix.vsf",
+      "before_sha256": "fe844d0ace54a094239369bf0c5e4a987a7071cceac2d23a984a25175a22894a",
+      "after_sha256": "4c2da467f8645226a3e573c66f78f7656ab6053d97f37a8a5dcdba623b1680f6",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 49,
+      "kernal_c6_before_scanning": 0,
+      "tag": "original secret menu STAR-up"
+    },
+    {
+      "module": {
+        "offset": 198335,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "1"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        198385,
+        198421
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "004-original record option 1-down-before.vsf",
+      "after": "004-original record option 1-down-matrix.vsf",
+      "before_sha256": "4c2da467f8645226a3e573c66f78f7656ab6053d97f37a8a5dcdba623b1680f6",
+      "after_sha256": "bfe0b03fff5a7f997a34de32c5b5ff0942c555475e3dde804bd653cede06a16f",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 49,
+      "kernal_c6_before_scanning": 0,
+      "tag": "original record option 1-down"
+    },
+    {
+      "module": {
+        "offset": 198335,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        198385,
+        198421
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "005-original record option 1-up-before.vsf",
+      "after": "005-original record option 1-up-matrix.vsf",
+      "before_sha256": "7668f586d02ac29162d848542b5f974c4552648b962c11ee6a5223a0edea763d",
+      "after_sha256": "06a017ba37745fb12a699ee8a650394acc30f2cea18b5052b0d242172ae50eec",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 56,
+      "kernal_c6_before_scanning": 0,
+      "tag": "original record option 1-up"
+    },
+    {
+      "module": {
+        "offset": 198335,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "H"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        198369,
+        198441
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "006-original record screen H-down-before.vsf",
+      "after": "006-original record screen H-down-matrix.vsf",
+      "before_sha256": "15aa4ccb8e9bf177254f1bee822d127060b96cf02466dec8c40f15ef1c806638",
+      "after_sha256": "27ddcffa8089e8d5a3574c70479b9b05001a7b40443a427d56cbd19a796803cf",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "original record screen H-down"
+    },
+    {
+      "module": {
+        "offset": 198335,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        198369,
+        198441
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "007-original record screen H-up-before.vsf",
+      "after": "007-original record screen H-up-matrix.vsf",
+      "before_sha256": "d4c40427e1304fb4a21ecc5a8c911a80857704c939d22c5ea7a3d72839f3e656",
+      "after_sha256": "ba0ed6d924de8757210095cf8e5a7f557454b61279e6eaf25966346b1f234d3a",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 29,
+      "kernal_c6_before_scanning": 0,
+      "tag": "original record screen H-up"
+    }
+  ],
+  "checks": [
+    "After failed/omitted demo SAVE, physical menus started a clean ordinary game and ran 100 genuine engine loops",
+    "RAM PRG without media completed native original recording and returned safely"
+  ],
+  "demos": [],
+  "full_playthrough_claim": false,
+  "no_game_code_RAM_register_GETIN_writes": true,
+  "elapsed_seconds": 39.594,
+  "host_timing_override": "Accelerated native PAL wrapper; game CPU and real 1541 remain fully emulated.\n\nThe frozen original component driver requests obsolete Speed=0, which VICE\n3.10 rejects and can clear its launch-time warp state. This wrapper uses\nSpeed=10000 instead, verified with the supported resource GET. It makes no display cadence claim.\n",
+  "display_cadence_claim": false,
+  "RAM_speed_setup_override": "RAM/no-device companion to the immutable accelerated native driver.\n\nThe original RAM-autostart branch makes no Speed request. This wrapper starts\nthrough that exact branch, then explicitly sets and verifies supported Speed\n10000 at its first cold menu. All CIA input restrictions and continuation\nchecks from the accelerated wrapper remain unchanged.\n",
+  "no_D64_attached": true,
+  "Speed_resource_checks": [
+    10000
+  ],
+  "recording_finish_buffer": "890e5d44a9008daf0ea9ff8db0a909006a15d08d21d0a9062092a200bdc50e9dba040b0f2805a2108a06112707a90cba09d805d928da913adbe8d0d7a227a9079d28d89dd0daca10f7a9728d890da9048d8a0950a29eabd89faac4b1e4ae05e3bdd0080a187d09aaadb91dc9d57a058a186909aaa0d1b381eb99ffffe8c8c003d0f432cd241de8d00aa905a02728788810fa18ad9fe96928a88e9003ee1b829e839ebfb1eead94ab101cc54af84401a316f0034c6b0d204b4020e4ffc90df06fc920f02ec911f055c991f045ad00dccdb0f0e268047a2910f054ad0ca8012f2a0282345c0cc90cf0c4aeafe07e1de015f0064901d00bf009186901c9039002c87def1a084c0d0dceaf0e1016b215789c0feeaff82d5be7d89005b8ed3a89ce0785c6ade508f00aa260c901f007a2f0d003aee6088e1398ade3932903209c4fade4933910a902203c03a56a5b9d5e8d64558d6555ade208f008a9018de70820675a6000ff00000e0f201905a50489011514363538381313100103052014011809202015102f040f170e2013050c050314831f06091205ef193712178a4312011f0e0512133a80b93d672e14091605202fa1283d0b3b19200409a302ba690466fb3127c9079f5b1609142fc000eb4f33be9f06a54bef056715e1c04ebc35a59c0b051a05a71b01b3ed0d09859ef8819e609003010213379b2aa30df30cdfe4cc3e5b20f3ee3647f74ef938def6030fa3057c090f0eee0a313c3bcb88102d84b95916b00b10fd9e4cb30e5177cfdd85f4a60b22010eef141309f7f9ae4e1b09323ec20e81e70f4d0506060bb28550ffdd4eb0e316f7e757c7e55d562f139ef30b370ad8300d0fdcefe5e1999e6b160d6ef84ba7df0e07df4f1f84607e2b3df34d898566d2cc08a16e9e9e12373c2d642c13bcdf104c1d8cc91014220caf2f15110d27ee7c3a73742f122f99d0cf030801170d29e52ab501f7139d1fdcff89aee2159c17cf3ef62d097636380f124e1fb9b58704f566d363ee130b4cf1dd8bc3615ee04e09dd04050dd9bc3a561c7ce9e73c1ac3b11cceb30055c0002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000205d44a9008daf0ea9ff8db00ea9008d15d08d21d0a9068d20d0a200bdc50e9d0004bdc50f9d0005bdc5109d0006bdc5119d0007a90c9d00d89d00d99d00da9d00dbe8d0d7a227a9079d28d89dd0daca10f7a9728d890da9048d8a0da9508d9e0da9d88d9f0da9008db10eaeb10ebdd0080a187dd008aaadb10ec915d0058a186909aaa000bdb30e990a08e8c8c003d0f4adb10ecdaf0ed00aa905a02799e8db8810fa18ad890d69288d890d9003ee8a0d18ad9e0d69288d9e0d9003ee9f0deeb10eadb10ec910d01c18ad890d69288d890d9003ee8a0d18ad9e0d69288d9e0d9003ee9f0dadb10ec916f0034c6b0d204b4020e4ffc90df06fc920f02ec911f055c991f045ad00dccdb00ef0e28db00e2910f054adb00e2901f02fadb00e2902f034adb00e290cc90cf0c4aeaf0ebdd008e015f0064901d00bf009186901c9039002a9009dd0084c0d0dceaf0e1016a9158daf0ed00feeaf0eadaf0ec9169005a9008daf0e4c0d0d205d44a90085c6ade508f00aa260c901f007a2f0d003aee6088e1398ade308f003209c4fade408f010a902203c03a9008d9d5e8d64558d6555ade208f008a9018de70820675a60101f16000e0f2019051319051301151436353838353813100103052014011809202015102f040f170e2013050c0503142020060912052013140112142020141201090e0512133a201905133d010314091605202f200e0f3d0b05192004091301020c050420200631200e0f2007120116091419202020202020202020202020202020202020202020202020202020063320090e06090e091405200615050c202020202020202020202020202020202020202020202020063520061205051a0520060112052014090d051220202020202020202020202020202020202020200c2020090e06090e09140520030102132020202020202020202020202020202020202020202020200d2020130d010c0c201401180920202020202020202020202020202020202020202020202020202006202006120505200615050c202020202020202020202020202020202020202020202020202020200320200e0f20030f0c0c0913090f0e132020202020202020202020202020202020202020202020203120200f0e05200601120520100512200c0516050c202020202020202020202020202020202020201020200e0f20060112052010050e010c1409051320202020202020202020202020202020202020200b202003010e0e0f14200b090c0c20060112051320202020202020202020202020202020202020200920200e0f20030f0e14120f0c2005060605031413202020202020202020202020202020202020200520200e0f20050e1609120f0e0d050e1420050606050314132020202020202020202020202020201320200e0f201310050504200d0f0409060905121320202020202020202020202020202020202020162020061205051a05200d0f16090e07201405121201090e20202020202020202020202020202020033d20120506090c0c200615050c20080f140b0519202020202020202020202020202020202020203c2d200c0516050c20130b091020080f140b051920202020202020202020202020202020202020200f1014090f0e13202f201514090c09140905133a200c2f122f1310010305200308010e07052020202a20200501131920130503120514200d050e15202020202020202020202020202020202020202020130503120514200c0516050c20090e2013050c0503140f122020202020202020202020202020202013050520050e0420060912131420202020202020202020202020202020202020202020202020202012051305142013030f1205132020202020202020202020202020202020202020202020202020202012051305142004050d0f2006090c051320202020202020202020202020202020202020202020202013090420131005050308200d0f040520202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "recording_finish_pointer": 2306,
+  "recording_returned_to_original_title_ten_iterations": true,
+  "capture_hashes": {
+    "gameplay-after-failed-demo-save.png": "3d4a6b7f12c3579e8bf88035d7429176a2110801a7f486d1f6fabb916c9c3a51",
+    "initial-automatic-menu.png": "b1116701e75ed8329756ab3955d9b4c6841ad8405b5e5600f96ad738277ce153",
+    "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533",
+    "record-screen-selector.png": "859f7bcdd7e33fd1971c67b24a9905c43da3962b39a0a8099d5803d6f04ad2a2",
+    "recording-natural-finish.png": "7c853474267543938c708cc8700a058728913825f91076767a737055dd23031d",
+    "title-after-record-save.png": "8563629c63f39a4fcc5d08f9315b1afa438715ea984a85b3935d5700ce7cd75d"
+  }
+}

@@ -1,0 +1,52 @@
+SPACE TAXI - AUTOMATIC STARTUP TRAINER MENU QUALIFICATION
+17 October 2026
+
+The trainer menu appears automatically after loading and before the
+original title. RETURN or released joystick-port-2 FIRE accepts setup.
+The first title FIRE goes directly to original cabbies/shift selection.
+After an aborted/completed game, title FIRE offers the trainer menu again.
+YES continuous trainers become active at actual game start; NO disables
+the effect and its key. Attract demos retain their original rules.
+
+Packed game: 40,010 bytes, SHA256 c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55
+Final D64: 174,848 bytes, SHA256 6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237
+Literal ASM: SHA256 8bac6cded5c5924901adbfa155427f63b199f4432ad12592b0d2198f56612222
+
+Four current native PAL VICE 3.10 cases passed on this exact packed PRG:
+* Core: automatic cold menu before any original title entry; keyboard
+  RETURN; all 14 continuous trainers selected YES, inactive in all four
+  original attract demos H/S/T/M and active at real game start; each
+  enabled continuous key toggles OFF/ON; abort, later menu and a clean
+  second game; all 17 disabled trainer hotkeys ignore their inputs.
+* Ending preview: original ending from cold menu returns to the title,
+  then to normal gameplay with the original stack/title flow intact.
+* True 1541 D64: ordinary BASIC LOAD"SPACE TAXI",8,1 and RUN; exact
+  packed payload, valid cold score seed, automatic menu, original title
+  and clean game. TrueDrive=1, device traps=0, drive model1541 verified
+  before/after. Both release and working D64 remained byte-identical.
+* FIRE debounce: ordinary port2 FIRE holds the cold menu until release;
+  release reaches original title; fresh title FIRE opens cabbie choice
+  directly without a duplicate first-game trainer menu.
+
+The receipts contain 100 physical CIA keyboard matrix roundtrips. Only
+input state was changed in same-session keyboard snapshots, with RAM
+and PC verified unchanged. No gameplay code/RAM/register writes, no
+gameplay restores and no gameplay GETIN feed were used. Ordinary BASIC
+keyboard-buffer input was used only to load/run the actual D64.
+All four owned VICE sessions kept their windows/monitors hidden and
+acknowledged normal quit with exit0; no forced termination was needed.
+
+Source and rebuild audit passed: literal ASM plus Assemble.cmd alone
+reproduce the raw and Dali-packed game byte-for-byte. Startup routing
+uses40 bytes of obsolete original disk-error text. All39 original
+compressed asset streams and all25 level payloads are unchanged; the
+gameplay trainer, score, loader, mini-taxi and SID sources are unchanged.
+All665 original/WIP files and the earlier qualified releases/reader
+were verified unchanged. No foreign release code or assets are inputs.
+
+Qualification scope: startup/menu routing and component regression.
+This is not a new full25-level playthrough or a new score-write test.
+The preserved af72 UltimateDiskEdition completed all25 levels including
+Mystery, the original ending, score saving and fresh disk reload. That
+full playthrough remains historical evidence for the af72 rollback.
+Native emulator evidence does not assert physical C64 qualification.

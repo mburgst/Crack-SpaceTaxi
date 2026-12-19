@@ -1,0 +1,36 @@
+{
+  "status": "passed_read_only_final_release_verification",
+  "package": "C:\\C64\\Source\\Space_Taxi\\Releases\\SpaceTaxi-Ultimate-Final-2026-10-17",
+  "package_kind": "directory",
+  "producer_sha256": "ee4fe87cd39653c918f560365af62649d7f69a940af179d47d0594224bc07f23",
+  "inventory_sha256": "04d170356cc63e041eef52fdf3fe4529b346981474c5f0f1eaa6683e22f24185",
+  "runtime_inputs": {
+    "SpaceTaxi-Ultimate.dali.prg": {
+      "bytes": 40010,
+      "sha256": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55"
+    },
+    "SpaceTaxi-Ultimate.d64": {
+      "bytes": 174848,
+      "sha256": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237"
+    },
+    "SpaceTaxi-Standalone.asm": {
+      "bytes": 476868,
+      "sha256": "8bac6cded5c5924901adbfa155427f63b199f4432ad12592b0d2198f56612222"
+    },
+    "TAXI-HISCORES.prg": {
+      "bytes": 252,
+      "sha256": "80b8cfc8f8af9d5fd121ddafc79873afb48ff260b708015dc0567e1c775416e9"
+    },
+    "DocumentationReader/build/SpaceTaxi-Docs.dali.prg": {
+      "bytes": 11280,
+      "sha256": "1763e4f8d328a01ba1f1794b7d2507c8b0d8b604cdee3b9e1658eadfd9eb44a9"
+    }
+  },
+  "archive_CRCs_valid": false,
+  "files": 207,
+  "frozen_inventory_entries_matched": 195,
+  "optional_inventory_entries_absent": [],
+  "ten_primary_policy_receipts_exact": true,
+  "latest_policy_audits_exact": true,
+  "no_VICE_launched": true
+}

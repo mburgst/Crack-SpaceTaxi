@@ -1,0 +1,49 @@
+SPACE TAXI: ORIGINAL-ONLY IMPLEMENTATION AND REFERENCE COMPARISON
+
+All game code, levels, sound and sprite inputs for UltimateMini come from the
+supplied original game. Reference releases are comparison material only: no
+other group's code, patch addresses, compressed payloads or sprite assets are
+reused. The JSON files here contain prose, URLs, hashes and observation metadata;
+they do not supply game data to the build. Foreign disks and captures remain
+outside this project in isolated Analysis reference folders.
+
+NOSTALGIA V1-V4
+Public author notes describe sprite/SID corrections, a multiplayer ending fix,
+device handling, and many trainer/menu fixes. Trainer-specific failures (single
+fare, infinite-fuel display, demo interaction and level skip) are release/trainer
+regressions. They are not automatically defects in the 1984 original. The public
+notes do not establish the original cause of the vague sprite/8580 fixes; those
+must be investigated independently in original code and native behavior.
+
+Our bounded PAL VICE3.10 reference attempts observed the V1 Nostalgia intro,
+V2 at BASIC loading, no V3 capture before startup timeout, and a black V4 screen.
+Cold startup and host contention limited the retries. No Nostalgia trainer menu,
+gameplay or advertised bugfix was runtime-verified. These observations do not
+establish that the reference games themselves are broken. All 14 archived and
+extracted reference-source files passed unchanged-hash checks after the runs.
+
+CREST MINI TAXI
+The release is Crest's Space Taxi +DTV-Samplefixed (2005), CSDb22580. Public
+comments confirm a miniature sprite feature and a separate no-collision option.
+An informal "six pixels" comment does not establish dimensions or collision
+semantics. The copied public-feature notes are not a complete runtime comparison.
+Current UltimateMini uses an independently designed 12-pixel mini taxi derived
+from original-only inputs; this does not claim Crest's dimensions or reproduce
+its modified sprite. Our runtime toggle and collision/landing behavior are our
+own implementation choices, checked against our build rather than inferred
+from other groups' internals.
+
+METADATA FILES
+official-download-manifest.json: official URLs, archive/source hashes and scope.
+nostalgia-public-notes.json: V1-V4 author notes, categories and uncertainties.
+crest-feature-notes.json: public mini/no-collision descriptions and limits.
+reference-blackbox-summary.json: bounded Nostalgia runs, capture references,
+source-integrity results and limitations. Paths in these files are evidence
+locations, not build dependencies. No additional VICE runs accompanied this copy.
+
+PRIMARY RELEASE PAGES
+https://csdb.dk/release/?id=16458
+https://csdb.dk/release/?id=245773&show=summary#summary
+https://csdb.dk/release/?id=245818&show=summary#summary
+https://csdb.dk/release/?id=245976&show=summary#summary
+https://csdb.dk/release/?id=22580&show=review#review

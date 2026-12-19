@@ -1,0 +1,1041 @@
+{
+  "status": "passed",
+  "case": "multiplayer-tainted",
+  "scope": "Frozen native score-policy component harness for the updated D64.\n\nReal1541 BASIC LOAD/RUN of a copy of the previous actually earned-score D64.\nOnly input changes plus declared cash/lives/ground-pose fixtures are allowed.\nCode, PC, trainer flags, eligibility latch and score-table writes are denied.\n",
+  "candidate_sha256": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+  "final_d64_sha256": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+  "actual_earned_score_source": "Analysis\\updated-d64-playthrough-20261017\\full-d64-01\\SpaceTaxi-Ultimate-played.d64",
+  "actual_full_receipt_sha256": "c9b3000d362986d036226592f02f6ec1702140db4aa00cd04347ee0ba1285bdf",
+  "working_disk": "Analysis\\updated-score-policy-20261017\\controls\\multiplayer-tainted-01\\SpaceTaxi-policy-test.d64",
+  "before_disk_sha256": "ace35377cbb1aa5ce5cd4bf2e755add74677ee554b2f992cb7035c7a91c1f5de",
+  "seed_table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+  "source_bindings": {
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\controls\\qualify_controls.py": "a5a492a848de56e244d7d0f8348d31b51d0a6a5c8618e0760edc482afcb66514",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\policy_common.py": "65da451a011f5001dd459bcfdb1882f327098fba66d12e6ebc9a09f86a40fd8d",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\score-disk-20261016\\native-policy\\qualify_scores_native_v3.py": "9632c016788966d39f4aeeb26768d24ff695b1f423c4b75fb5b90e7703567ba4",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateStartupMenu\\build\\SpaceTaxi-Ultimate.dali.prg": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateStartupMenu\\build\\SpaceTaxi-Ultimate.d64": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateStartupMenu\\build\\SpaceTaxi.labels": "0c50d1ac0af7e7a5506b0c5bd1e7ac2d5ce9632856a494e06ae84b36cb50c434",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateStartupMenu\\build\\menu.labels": "a62fa8a7966d12c45b4b2f65037049c1f6c75b2663547cbb59ca05ae6a9b9507",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-d64-playthrough-20261017\\full-d64-01\\qualification.json": "c9b3000d362986d036226592f02f6ec1702140db4aa00cd04347ee0ba1285bdf"
+  },
+  "fixtures": [
+    {
+      "address": "0x71cf",
+      "hex": "01",
+      "reason": "Cabbie1 original last life, before genuine ground crash",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x7c2",
+      "hex": "66666f74777474",
+      "reason": "Original qualifying $50.00 cash glyph fixture",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x7d61",
+      "hex": "00aa0000e1",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x714c",
+      "hex": "00000000",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x7175",
+      "hex": "aa",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x717d",
+      "hex": "e1",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x7185",
+      "hex": "00",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x71d0",
+      "hex": "01",
+      "reason": "Selected cabbie last life before genuine original ground crash",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x7c2",
+      "hex": "66666f74777474",
+      "reason": "Qualifying cash fixture; original score comparison/insertion stays untouched",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x7d61",
+      "hex": "00aa0000e1",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x714c",
+      "hex": "00000000",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x7175",
+      "hex": "aa",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x717d",
+      "hex": "e1",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x7185",
+      "hex": "00",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    }
+  ],
+  "matrix": [
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "F1"
+      ],
+      "keyarr": [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200711
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "000-cabbie1 F1 OFF-down-before.vsf",
+      "after": "000-cabbie1 F1 OFF-down-matrix.vsf",
+      "before_sha256": "dab7e08f42eea6bef2d6d0303b972ffe72975bacf6a39ed08ef50753c54a4d05",
+      "after_sha256": "168d4c0fac3ba1cc62b088da5e45b9c31245c814a7af5b779c4040e5a6ed3329",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "cabbie1 F1 OFF-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200711
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "001-cabbie1 F1 OFF-up-before.vsf",
+      "after": "001-cabbie1 F1 OFF-up-matrix.vsf",
+      "before_sha256": "33ae400bea6ade2907c12facf44eac168f98755bea8f89bd683d0e868289e4af",
+      "after_sha256": "bf9a72ae02b8bb68a06f2461877fd7c2149eff715410748423ef7278c33c98de",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 4,
+      "kernal_c6_before_scanning": 0,
+      "tag": "cabbie1 F1 OFF-up"
+    }
+  ],
+  "inputs": [
+    {
+      "tag": "cold menu neutral",
+      "bits": 0,
+      "PC": 3567
+    },
+    {
+      "tag": "menu selection",
+      "bits": 8,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "accept menu",
+      "bits": 16,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu FIRE",
+      "bits": 0,
+      "PC": 17501
+    },
+    {
+      "tag": "first title FIRE",
+      "bits": 16,
+      "PC": 18404
+    },
+    {
+      "tag": "release first title FIRE",
+      "bits": 0,
+      "PC": 17501
+    },
+    {
+      "tag": "select another cabbie",
+      "bits": 8,
+      "PC": 21239
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 21239
+    },
+    {
+      "tag": "accept cabbies",
+      "bits": 16,
+      "PC": 21239
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 17501
+    },
+    {
+      "tag": "accept shift",
+      "bits": 16,
+      "PC": 21752
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 24344
+    },
+    {
+      "tag": "cold menu neutral",
+      "bits": 0,
+      "PC": 3567
+    }
+  ],
+  "states": [
+    {
+      "tag": "cold-automatic-menu",
+      "PC": 3567,
+      "tainted": 0,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 0,
+      "cabbies": 0,
+      "secret_kill": 0,
+      "manual_selector": 0
+    },
+    {
+      "tag": "after-menu-original-cabbie-setup",
+      "PC": 21239,
+      "tainted": 1,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 0,
+      "cabbies": 0,
+      "secret_kill": 0,
+      "manual_selector": 0
+    },
+    {
+      "tag": "before-cabbie1-genuine-last-life-crash",
+      "PC": 24384,
+      "tainted": 1,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 0,
+      "cabbies": 2,
+      "secret_kill": 0,
+      "manual_selector": 0
+    },
+    {
+      "tag": "cabbie1-original-score-entry-gate",
+      "PC": 19988,
+      "tainted": 1,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 0,
+      "cabbies": 2,
+      "secret_kill": 0,
+      "manual_selector": 0
+    },
+    {
+      "tag": "original-handover-to-cabbie2-taint-persisted",
+      "PC": 24384,
+      "tainted": 1,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 1,
+      "cabbies": 2,
+      "secret_kill": 0,
+      "manual_selector": 0
+    },
+    {
+      "tag": "before-genuine-last-life-crash",
+      "PC": 24384,
+      "tainted": 1,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 1,
+      "cabbies": 2,
+      "secret_kill": 0,
+      "manual_selector": 0
+    },
+    {
+      "tag": "after-original-gameover",
+      "PC": 18404,
+      "tainted": 1,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 1,
+      "cabbies": 2,
+      "secret_kill": 0,
+      "manual_selector": 0
+    },
+    {
+      "tag": "fresh-reload-menu",
+      "PC": 3567,
+      "tainted": 0,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 0,
+      "cabbies": 0,
+      "secret_kill": 0,
+      "manual_selector": 0
+    },
+    {
+      "tag": "fresh-reload-original-score-table",
+      "PC": 3567,
+      "tainted": 0,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 0,
+      "cabbies": 0,
+      "secret_kill": 0,
+      "manual_selector": 0
+    }
+  ],
+  "checks": [
+    {
+      "genuine_cabbie1_last_life_crash": true,
+      "original_score_entry_gate_returned_without_name_editor": true,
+      "cabbie2_selected_by_original_handover": true,
+      "taint_persisted_to_second_cabbie": true
+    },
+    {
+      "genuine_last_life_crash": true,
+      "score_entry": false,
+      "player": 1,
+      "name": null
+    },
+    {
+      "two_cabbies_both_rejected_after_cheat_OFF": true,
+      "one_eligibility_latch_for_entire_two_cabbie_game": true
+    },
+    {
+      "fresh_process_true1541_reload_250_bytes_exact": true
+    }
+  ],
+  "sessions": [
+    {
+      "owned_pid": 23324,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 20448,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    }
+  ],
+  "no_code_PC_register_flag_latch_table_writes": true,
+  "no_game_GETIN_feed": true,
+  "component_qualification_only": true,
+  "drive_before": {
+    "Drive8TrueEmulation": 1,
+    "TrapDevice8": 0,
+    "Drive8Type": 1541
+  },
+  "all40008_BASIC_payload_bytes_verified": true,
+  "native_call_counts": {
+    "ScoreRunBegin": 1,
+    "ScoreEntryGate": 2,
+    "ScoreSave": 0,
+    "ScoreResetBegin": 0,
+    "ScoreMarkUsed": 1
+  },
+  "mapped_KERNAL_SAVE_calls": 0,
+  "other_disk_files_unchanged": true,
+  "after_disk_sha256": "ace35377cbb1aa5ce5cd4bf2e755add74677ee554b2f992cb7035c7a91c1f5de",
+  "drive_reload": {
+    "Drive8TrueEmulation": 1,
+    "TrapDevice8": 0,
+    "Drive8Type": 1541
+  },
+  "final_table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+  "bound_sources_unchanged": true,
+  "capture_hashes": {}
+}

@@ -1,0 +1,16 @@
+{
+  "case": "bad-controls",
+  "status": "passed",
+  "error": null,
+  "elapsed_seconds": 272.156,
+  "sessions": [
+    {
+      "owned_pid": 29056,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    }
+  ]
+}

@@ -1,0 +1,1206 @@
+{
+  "status": "failed",
+  "scope": "Native VICE optional custom-demo persistence, original game recording paths.\n\nPrivate media and fresh processes only. D64 sessions use ordinary BASIC\nLOAD/RUN with real 1541 emulation and no traps. The sole snapshot alteration\nis the CIA keyboard matrix; RAM and CPU are verified unchanged. The no-device\ncase uses RAM autostart and records the resulting device state explicitly.\nThere are no game code, data, register or GETIN writes. These are focused\nnative components and attract/recording runs, not a full game playthrough.\n",
+  "case": "roundtrip",
+  "bindings": {
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_native.py": "6366ff419b38a27792409ea5a58d046071df8489ed05b631cea5992ee83273c6",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\SpaceTaxi-Ultimate.dali.prg": "3cca905193cc8a98063c91a8e40d450d4b224b0919819f1e4ba6540c9f2fa933",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\SpaceTaxi-Ultimate.d64": "f27ef8ee38e4583a4105bd1e4213ceb2be72867344b187ff2783ed33abe26a9e",
+    "C:\\C64\\Tools\\GTK3VICE-3.10-win64\\bin\\x64sc.exe": "b48f9117916e960ca6a59ca32bc63765f9b30f2b6bb3ef056514c8bcce0a7030",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\SpaceTaxi.labels": "7a5f7bbdf826a19c88940405fe0c53257ab1bae6616ff9c505de4548a0e73f01",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\menu.labels": "e182b6a107b7e82b8dd303fa957f17122780c40bcead6c036385c9204d2bebb5"
+  },
+  "sessions": [
+    {
+      "owned_pid": 33844,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 52928,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    }
+  ],
+  "states": [
+    {
+      "tag": "initial-cold-menu",
+      "registers": {
+        "PC": 3567,
+        "A": 22,
+        "X": 12,
+        "Y": 3,
+        "SP": 249,
+        "00": 47,
+        "01": 55,
+        "FL": 35,
+        "LIN": 1,
+        "CYC": 56
+      },
+      "module": "M",
+      "attract": 0,
+      "recording": 0,
+      "pointer": 0,
+      "score_device": 8,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 0,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 0,
+      "DemoStatus": 66,
+      "DemoEnd": 5634
+    },
+    {
+      "tag": "original-title",
+      "registers": {
+        "PC": 18404,
+        "A": 16,
+        "X": 0,
+        "Y": 0,
+        "SP": 253,
+        "00": 47,
+        "01": 55,
+        "FL": 35,
+        "LIN": 105,
+        "CYC": 57
+      },
+      "module": "M",
+      "attract": 0,
+      "recording": 0,
+      "pointer": 0,
+      "score_device": 8,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 0,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 0,
+      "DemoStatus": 66,
+      "DemoEnd": 5634
+    },
+    {
+      "tag": "recording-native-start",
+      "registers": {
+        "PC": 24384,
+        "A": 0,
+        "X": 29,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 55,
+        "FL": 35,
+        "LIN": 223,
+        "CYC": 21
+      },
+      "module": "H",
+      "attract": 1,
+      "recording": 1,
+      "pointer": 2304,
+      "score_device": 8,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 0,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 0,
+      "DemoStatus": 66,
+      "DemoEnd": 5634
+    },
+    {
+      "tag": "original-recording-natural-finish",
+      "registers": {
+        "PC": 18773,
+        "A": 1,
+        "X": 40,
+        "Y": 255,
+        "SP": 255,
+        "00": 47,
+        "01": 55,
+        "FL": 33,
+        "LIN": 253,
+        "CYC": 33
+      },
+      "module": "H",
+      "attract": 1,
+      "recording": 1,
+      "pointer": 2306,
+      "score_device": 8,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 0,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 0,
+      "DemoStatus": 66,
+      "DemoEnd": 5634
+    },
+    {
+      "tag": "after-original-recording-save-return",
+      "registers": {
+        "PC": 18404,
+        "A": 16,
+        "X": 0,
+        "Y": 0,
+        "SP": 253,
+        "00": 47,
+        "01": 55,
+        "FL": 35,
+        "LIN": 219,
+        "CYC": 9
+      },
+      "module": "H",
+      "attract": 0,
+      "recording": 0,
+      "pointer": 2306,
+      "score_device": 8,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 0,
+        "LOAD": 0,
+        "SAVE": 1
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 1,
+      "DemoStatus": 0,
+      "DemoEnd": 2308
+    },
+    {
+      "tag": "fresh-cold-menu",
+      "registers": {
+        "PC": 3567,
+        "A": 22,
+        "X": 12,
+        "Y": 3,
+        "SP": 249,
+        "00": 47,
+        "01": 55,
+        "FL": 35,
+        "LIN": 22,
+        "CYC": 14
+      },
+      "module": "M",
+      "attract": 0,
+      "recording": 0,
+      "pointer": 0,
+      "score_device": 8,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 0,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 0,
+      "DemoStatus": 66,
+      "DemoEnd": 5634
+    },
+    {
+      "tag": "original-title",
+      "registers": {
+        "PC": 18404,
+        "A": 16,
+        "X": 0,
+        "Y": 0,
+        "SP": 253,
+        "00": 47,
+        "01": 55,
+        "FL": 35,
+        "LIN": 106,
+        "CYC": 10
+      },
+      "module": "M",
+      "attract": 0,
+      "recording": 0,
+      "pointer": 0,
+      "score_device": 8,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 0,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 0,
+      "DemoStatus": 66,
+      "DemoEnd": 5634
+    },
+    {
+      "tag": "native-attract-H",
+      "registers": {
+        "PC": 24384,
+        "A": 0,
+        "X": 29,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 55,
+        "FL": 35,
+        "LIN": 296,
+        "CYC": 43
+      },
+      "module": "H",
+      "attract": 1,
+      "recording": 0,
+      "pointer": 2306,
+      "score_device": 8,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 1,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 1,
+      "DemoOperation": 0,
+      "DemoStatus": 64,
+      "DemoEnd": 2308
+    },
+    {
+      "tag": "native-attract-S",
+      "registers": {
+        "PC": 24384,
+        "A": 0,
+        "X": 29,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 55,
+        "FL": 35,
+        "LIN": 277,
+        "CYC": 22
+      },
+      "module": "S",
+      "attract": 1,
+      "recording": 0,
+      "pointer": 2306,
+      "score_device": 8,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 2,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 0,
+      "DemoStatus": 66,
+      "DemoEnd": 5634
+    },
+    {
+      "tag": "native-attract-T",
+      "registers": {
+        "PC": 24384,
+        "A": 0,
+        "X": 29,
+        "Y": 0,
+        "SP": 255,
+        "00": 47,
+        "01": 55,
+        "FL": 35,
+        "LIN": 278,
+        "CYC": 54
+      },
+      "module": "T",
+      "attract": 1,
+      "recording": 0,
+      "pointer": 2306,
+      "score_device": 8,
+      "score_tainted": 0,
+      "io_counts": {
+        "OPEN": 3,
+        "LOAD": 0,
+        "SAVE": 0
+      },
+      "DemoReadValid": 0,
+      "DemoOperation": 0,
+      "DemoStatus": 66,
+      "DemoEnd": 5634
+    }
+  ],
+  "inputs": [
+    {
+      "tag": "cold trainer menu neutral",
+      "bits": 0,
+      "PC": 3567
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu DOWN",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu DOWN",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu RIGHT row 16",
+      "bits": 8,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu RIGHT row 16",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "title DOWN original instructions",
+      "bits": 2,
+      "PC": 18404
+    },
+    {
+      "tag": "release instructions DOWN",
+      "bits": 0,
+      "PC": 21930
+    },
+    {
+      "tag": "record UP+LEFT naturally into wall",
+      "bits": 9,
+      "PC": 24384
+    },
+    {
+      "tag": "recording returned title neutral",
+      "bits": 0,
+      "PC": 18404
+    },
+    {
+      "tag": "cold trainer menu neutral",
+      "bits": 0,
+      "PC": 3567
+    }
+  ],
+  "matrix": [
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "RETURN"
+      ],
+      "keyarr": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "000-cold menu RETURN-down-before.vsf",
+      "after": "000-cold menu RETURN-down-matrix.vsf",
+      "before_sha256": "a07681d4f706f572439e893649f755d494ae446fb2b68a36e039f230de4f61ce",
+      "after_sha256": "6e73a95286282d8e68f5ce6ef421c559fa3b4ab1866fb7c556edb37acca31285",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "cold menu RETURN-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "001-cold menu RETURN-up-before.vsf",
+      "after": "001-cold menu RETURN-up-matrix.vsf",
+      "before_sha256": "584cfc66084078b446d233c082a69b6e96c3074d199848a9c63abda2df476c6f",
+      "after_sha256": "0475fc7b2bc33fa5a169012778ea578561937485f3ee5f5b80f8df04558fdd1a",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 1,
+      "kernal_c6_before_scanning": 0,
+      "tag": "cold menu RETURN-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "STAR"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200655,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "002-original secret menu STAR-down-before.vsf",
+      "after": "002-original secret menu STAR-down-matrix.vsf",
+      "before_sha256": "921414a66ed09e12a9b154ee8ed762f71230fa183e618afe60b646e67b66810d",
+      "after_sha256": "cefc047bd52d1d4d3120112a5651c80e323e46fef0d14ec716b036e822369a46",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "original secret menu STAR-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200655,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "003-original secret menu STAR-up-before.vsf",
+      "after": "003-original secret menu STAR-up-matrix.vsf",
+      "before_sha256": "8ffca6ac763e84eac59f0866cda9c276dd0dcb7fe780d0d02b8d4c5fa162b1c6",
+      "after_sha256": "a37d3b649fc8ffb1a77944361a1d526b8799dc99b29861817143b4e9c3c9e83a",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 49,
+      "kernal_c6_before_scanning": 0,
+      "tag": "original secret menu STAR-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "1"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200659,
+        200695
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "004-original record option 1-down-before.vsf",
+      "after": "004-original record option 1-down-matrix.vsf",
+      "before_sha256": "0983d2c73d7e674a4d039e4f617766be06212a701eadd78e4f1405bfbf15dbc4",
+      "after_sha256": "165b23e6ca82489d11943ced92552c909d3c27a89f3fca7422e7b5429ab8a264",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 49,
+      "kernal_c6_before_scanning": 0,
+      "tag": "original record option 1-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200659,
+        200695
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "005-original record option 1-up-before.vsf",
+      "after": "005-original record option 1-up-matrix.vsf",
+      "before_sha256": "98db0996bf5c4b7f1ec6b271c74907359262f478683631d57b63b8be584a567f",
+      "after_sha256": "13620d8f9413618fd2a0c0fde70c655413948062acaba50f31f97412a2399250",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 56,
+      "kernal_c6_before_scanning": 0,
+      "tag": "original record option 1-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "H"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200643,
+        200715
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "006-original record screen H-down-before.vsf",
+      "after": "006-original record screen H-down-matrix.vsf",
+      "before_sha256": "4e1bfcb4730df80d987ec0a90807b01f528763f51fc2ef26b6942806965330b4",
+      "after_sha256": "2dee672c1210a906a7c0acb8f82700d7c296cc2fc4c14af2bcffe4d3bfeda0c6",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "original record screen H-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200643,
+        200715
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "007-original record screen H-up-before.vsf",
+      "after": "007-original record screen H-up-matrix.vsf",
+      "before_sha256": "a63fa967f5fd5ef4e9906b03ff746b265a3fedeb8c401a16c39c48b8c91f3abb",
+      "after_sha256": "293919fb36d93a6fba27bdcb1e59da0f47c543e80542dda1f9693218dd6ee180",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 29,
+      "kernal_c6_before_scanning": 0,
+      "tag": "original record screen H-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "RETURN"
+      ],
+      "keyarr": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "008-cold menu RETURN-down-before.vsf",
+      "after": "008-cold menu RETURN-down-matrix.vsf",
+      "before_sha256": "7f619aa5529de71c133f3af9a4c2857485e8e32d5570d3b9fed670ceff0b3d22",
+      "after_sha256": "d43c4b337a4932ddde9ed79042540d32e9ab41ed12362edb261bcbec1a00cd38",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "cold menu RETURN-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "009-cold menu RETURN-up-before.vsf",
+      "after": "009-cold menu RETURN-up-matrix.vsf",
+      "before_sha256": "56582de24ea9acb5c2ff67dbdb848b5ebf57447024506fa02f20da4087590a4d",
+      "after_sha256": "ba002b73f761cd4577d9d92a0ddf6390b4d748aee1a0d8c1870942defa4fe727",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 1,
+      "kernal_c6_before_scanning": 0,
+      "tag": "cold menu RETURN-up"
+    }
+  ],
+  "checks": [],
+  "demos": [
+    {
+      "module": "H",
+      "file_payload_bytes_exact": 2,
+      "payload_sha256": "0b9d755ba9f50860200eba866cfe6416e7f553be2f49102a985808403b574678",
+      "twenty_original_game_loop_iterations": true,
+      "state": {
+        "tag": "native-attract-H",
+        "registers": {
+          "PC": 24384,
+          "A": 0,
+          "X": 29,
+          "Y": 0,
+          "SP": 255,
+          "00": 47,
+          "01": 55,
+          "FL": 35,
+          "LIN": 296,
+          "CYC": 43
+        },
+        "module": "H",
+        "attract": 1,
+        "recording": 0,
+        "pointer": 2306,
+        "score_device": 8,
+        "score_tainted": 0,
+        "io_counts": {
+          "OPEN": 1,
+          "LOAD": 0,
+          "SAVE": 0
+        },
+        "DemoReadValid": 1,
+        "DemoOperation": 0,
+        "DemoStatus": 64,
+        "DemoEnd": 2308
+      }
+    },
+    {
+      "module": "S",
+      "file_payload_bytes_exact": 375,
+      "payload_sha256": "f4815ca66858a388e44a47ba7e6b5d0ef60042de7a69963458fd0e4507d295a3",
+      "twenty_original_game_loop_iterations": true,
+      "state": {
+        "tag": "native-attract-S",
+        "registers": {
+          "PC": 24384,
+          "A": 0,
+          "X": 29,
+          "Y": 0,
+          "SP": 255,
+          "00": 47,
+          "01": 55,
+          "FL": 35,
+          "LIN": 277,
+          "CYC": 22
+        },
+        "module": "S",
+        "attract": 1,
+        "recording": 0,
+        "pointer": 2306,
+        "score_device": 8,
+        "score_tainted": 0,
+        "io_counts": {
+          "OPEN": 2,
+          "LOAD": 0,
+          "SAVE": 0
+        },
+        "DemoReadValid": 0,
+        "DemoOperation": 0,
+        "DemoStatus": 66,
+        "DemoEnd": 5634
+      }
+    },
+    {
+      "module": "T",
+      "file_payload_bytes_exact": 565,
+      "payload_sha256": "510fde9b4e1e778b865a8b8f6d935b9832723ee451af43ab6b65ce71746c4dce",
+      "twenty_original_game_loop_iterations": true,
+      "state": {
+        "tag": "native-attract-T",
+        "registers": {
+          "PC": 24384,
+          "A": 0,
+          "X": 29,
+          "Y": 0,
+          "SP": 255,
+          "00": 47,
+          "01": 55,
+          "FL": 35,
+          "LIN": 278,
+          "CYC": 54
+        },
+        "module": "T",
+        "attract": 1,
+        "recording": 0,
+        "pointer": 2306,
+        "score_device": 8,
+        "score_tainted": 0,
+        "io_counts": {
+          "OPEN": 3,
+          "LOAD": 0,
+          "SAVE": 0
+        },
+        "DemoReadValid": 0,
+        "DemoOperation": 0,
+        "DemoStatus": 66,
+        "DemoEnd": 5634
+      }
+    }
+  ],
+  "full_playthrough_claim": false,
+  "no_game_code_RAM_register_GETIN_writes": true,
+  "elapsed_seconds": 508.032,
+  "disk_before_sha256": "f27ef8ee38e4583a4105bd1e4213ceb2be72867344b187ff2783ed33abe26a9e",
+  "disk_file_names_before": [
+    "SPACE TAXI",
+    "TAXI DOCS",
+    "TAXI-HISCORES"
+  ],
+  "recording_finish_buffer": "890e5d44a9008daf0ea9ff8db0a909006a15d08d21d0a9062092a200bdc50e9dba040b0f2805a2108a06112707a90cba09d805d928da913adbe8d0d7a227a9079d28d89dd0daca10f7a9728d890da9048d8a0950a29eabd89faac4b1e4ae05e3bdd0080a187d09aaadb91dc9d57a058a186909aaa0d1b381eb99ffffe8c8c003d0f432cd241de8d00aa905a02728788810fa18ad9fe96928a88e9003ee1b829e839ebfb1eead94ab101cc54af84401a316f0034c6b0d204b4020e4ffc90df06fc920f02ec911f055c991f045ad00dccdb0f0e268047a2910f054ad0ca8012f2a0282345c0cc90cf0c4aeafe07e1de015f0064901d00bf009186901c9039002c87def1a084c0d0dceaf0e1016b215789c0feeaff82d5be7d89005b8ed3a89ce0785c6ade508f00aa260c901f007a2f0d003aee6088e1398ade3932903209c4fade4933910a902203c03a56a5b9d5e8d64558d6555ade208f008a9018de70820675a6000ff00000e0f201905a50489011514363538381313100103052014011809202015102f040f170e2013050c050314831f06091205ef193712178a4312011f0e0512133a80b93d672e14091605202fa1283d0b3b19200409a302ba690466fb3127c9079f5b1609142fc000eb4f33be9f06a54bef056715e1c04ebc35a59c0b051a05a71b01b3ed0d09859ef8819e609003010213379b2aa30df30cdfe4cc3e5b20f3ee3647f74ef938def6030fa3057c090f0eee0a313c3bcb88102d84b95916b00b10fd9e4cb30e5177cfdd85f4a60b22010eef141309f7f9ae4e1b09323ec20e81e70f4d0506060bb28550ffdd4eb0e316f7e757c7e55d562f139ef30b370ad8300d0fdcefe5e1999e6b160d6ef84ba7df0e07df4f1f84607e2b3df34d898566d2cc08a16e9e9e12373c2d642c13bcdf104c1d8cc91014220caf2f15110d27ee7c3a73742f122f99d0cf030801170d29e52ab501f7139d1fdcff89aee2159c17cf3ef62d097636380f124e1fb9b58704f566d363ee130b4cf1dd8bc3615ee04e09dd04050dd9bc3a561c7ce9e73c1ac3b11cceb30055c0002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000205d44a9008daf0ea9ff8db00ea9008d15d08d21d0a9068d20d0a200bdc50e9d0004bdc50f9d0005bdc5109d0006bdc5119d0007a90c9d00d89d00d99d00da9d00dbe8d0d7a227a9079d28d89dd0daca10f7a9728d890da9048d8a0da9508d9e0da9d88d9f0da9008db10eaeb10ebdd0080a187dd008aaadb10ec915d0058a186909aaa000bdb30e990a08e8c8c003d0f4adb10ecdaf0ed00aa905a02799e8db8810fa18ad890d69288d890d9003ee8a0d18ad9e0d69288d9e0d9003ee9f0deeb10eadb10ec910d01c18ad890d69288d890d9003ee8a0d18ad9e0d69288d9e0d9003ee9f0dadb10ec916f0034c6b0d204b4020e4ffc90df06fc920f02ec911f055c991f045ad00dccdb00ef0e28db00e2910f054adb00e2901f02fadb00e2902f034adb00e290cc90cf0c4aeaf0ebdd008e015f0064901d00bf009186901c9039002a9009dd0084c0d0dceaf0e1016a9158daf0ed00feeaf0eadaf0ec9169005a9008daf0e4c0d0d205d44a90085c6ade508f00aa260c901f007a2f0d003aee6088e1398ade308f003209c4fade408f010a902203c03a9008d9d5e8d64558d6555ade208f008a9018de70820675a60101f16000e0f2019051319051301151436353838353813100103052014011809202015102f040f170e2013050c0503142020060912052013140112142020141201090e0512133a201905133d010314091605202f200e0f3d0b05192004091301020c050420200631200e0f2007120116091419202020202020202020202020202020202020202020202020202020063320090e06090e091405200615050c202020202020202020202020202020202020202020202020063520061205051a0520060112052014090d051220202020202020202020202020202020202020200c2020090e06090e09140520030102132020202020202020202020202020202020202020202020200d2020130d010c0c201401180920202020202020202020202020202020202020202020202020202006202006120505200615050c202020202020202020202020202020202020202020202020202020200320200e0f20030f0c0c0913090f0e132020202020202020202020202020202020202020202020203120200f0e05200601120520100512200c0516050c202020202020202020202020202020202020201020200e0f20060112052010050e010c1409051320202020202020202020202020202020202020200b202003010e0e0f14200b090c0c20060112051320202020202020202020202020202020202020200920200e0f20030f0e14120f0c2005060605031413202020202020202020202020202020202020200520200e0f20050e1609120f0e0d050e1420050606050314132020202020202020202020202020201320200e0f201310050504200d0f0409060905121320202020202020202020202020202020202020162020061205051a05200d0f16090e07201405121201090e20202020202020202020202020202020033d20120506090c0c200615050c20080f140b0519202020202020202020202020202020202020203c2d200c0516050c20130b091020080f140b051920202020202020202020202020202020202020200f1014090f0e13202f201514090c09140905133a200c2f122f1310010305200308010e07052020202a20200501131920130503120514200d050e15202020202020202020202020202020202020202020130503120514200c0516050c20090e2013050c0503140f122020202020202020202020202020202013050520050e0420060912131420202020202020202020202020202020202020202020202020202012051305142013030f1205132020202020202020202020202020202020202020202020202020202012051305142004050d0f2006090c051320202020202020202020202020202020202020202020202013090420131005050308200d0f040520202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "recording_finish_pointer": 2306,
+  "recording_returned_to_original_title_ten_iterations": true,
+  "disk_file_names_after": [
+    "SPACE TAXI",
+    "TAXI DOCS",
+    "TAXI-HISCORES",
+    "TAXI-DEMO-H"
+  ],
+  "disk_after_sha256": "875b10341dcfe30ca0af2954d000a8db671a4596c84fdd1fa096f1bd715add95",
+  "saved_demo": {
+    "name": "TAXI-DEMO-H",
+    "bytes": 4,
+    "sha256": "0b9d755ba9f50860200eba866cfe6416e7f553be2f49102a985808403b574678",
+    "hex": "0209890e"
+  },
+  "error": "TimeoutError(\"Checkpoints $5F40 timed out; live registers {'PC': 16462, 'A': 118, 'X': 255, 'Y': 255, 'SP': 249, '00': 47, '01': 55, 'FL': 33, 'LIN': 0, 'CYC': 0}\")",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\C64\\Source\\Space_Taxi\\UltimateFixes\\tests\\vice_binary.py\", line 103, in _receive_exact\n    chunk = self.sock.recv(count-len(data))\nsocket.timeout: timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"C:\\C64\\Source\\Space_Taxi\\UltimateFixes\\tests\\vice_binary.py\", line 200, in resume_until_any\n    response, error, request_id, body = self.receive(deadline)\n  File \"C:\\C64\\Source\\Space_Taxi\\UltimateFixes\\tests\\vice_binary.py\", line 112, in receive\n    header = self._receive_exact(12, deadline)\n  File \"C:\\C64\\Source\\Space_Taxi\\UltimateFixes\\tests\\vice_binary.py\", line 105, in _receive_exact\n    raise TimeoutError(\"VICE response timeout\") from error\nTimeoutError: VICE response timeout\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_native.py\", line 463, in run\n    self.attract({'H': saved})\n  File \"C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_native.py\", line 296, in attract\n    self.v.resume_until(0x5f40, timeout=180)\n  File \"C:\\C64\\Source\\Space_Taxi\\UltimateFixes\\tests\\vice_binary.py\", line 186, in resume_until\n    return self.resume_until_any([address],timeout)\n  File \"C:\\C64\\Source\\Space_Taxi\\UltimateFixes\\tests\\vice_binary.py\", line 204, in resume_until_any\n    raise TimeoutError(\"Checkpoints {} timed out; live registers {}\".format(wanted,registers)) from error\nTimeoutError: Checkpoints $5F40 timed out; live registers {'PC': 16462, 'A': 118, 'X': 255, 'Y': 255, 'SP': 249, '00': 47, '01': 55, 'FL': 33, 'LIN': 0, 'CYC': 0}\n",
+  "capture_hashes": {
+    "fresh-automatic-menu.png": "5b41a3dacc2609feb4a74f1ad8de81f0c4191bec9d68170a23a522dbc482a144",
+    "initial-automatic-menu.png": "110fff87107debb7713bdcc9475dc30b089aa98617c184ee6f81624d8899c53d",
+    "native-attract-H.png": "c2eb1d6a917015e64276357dbd948b805917b13d0108eae6912a74edb3b76e8e",
+    "native-attract-S.png": "74e62ceff202e56193c95519bd770450b69048e383b277b1fa6bdf9b3dfd7793",
+    "native-attract-T.png": "323acb9aa9df14327ffac2442d3ebedf36e28fb9deab7652d796ef6de504a22f",
+    "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533",
+    "record-screen-selector.png": "2e8ff3b2db8a78e13140823c4db471ad49480c2f43bd4bb3e63d26618deb36a7",
+    "recording-natural-finish.png": "7c853474267543938c708cc8700a058728913825f91076767a737055dd23031d",
+    "title-after-record-save.png": "8563629c63f39a4fcc5d08f9315b1afa438715ea984a85b3935d5700ce7cd75d"
+  }
+}

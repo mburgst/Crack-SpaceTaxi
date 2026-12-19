@@ -1,0 +1,90 @@
+{
+  "source": "D64/taxi-voc.prg",
+  "source_sha256": "caa11cce41b3badfac85a2110861531f02da2df313d6c6dcefb1b4902cbc15a7",
+  "load_address": "9B00",
+  "descriptors": [
+    {
+      "id": "50",
+      "sample_pointer": "9B40"
+    },
+    {
+      "id": "31",
+      "sample_pointer": "9D73"
+    },
+    {
+      "id": "3F",
+      "sample_pointer": "9F18"
+    },
+    {
+      "id": "32",
+      "sample_pointer": "A023"
+    },
+    {
+      "id": "33",
+      "sample_pointer": "A204"
+    },
+    {
+      "id": "34",
+      "sample_pointer": "A3D4"
+    },
+    {
+      "id": "35",
+      "sample_pointer": "A510"
+    },
+    {
+      "id": "36",
+      "sample_pointer": "A737"
+    },
+    {
+      "id": "37",
+      "sample_pointer": "A947"
+    },
+    {
+      "id": "38",
+      "sample_pointer": "AC3E"
+    },
+    {
+      "id": "39",
+      "sample_pointer": "ADC0"
+    },
+    {
+      "id": "48",
+      "sample_pointer": "AFAC"
+    },
+    {
+      "id": "54",
+      "sample_pointer": "B1B5"
+    },
+    {
+      "id": "21",
+      "sample_pointer": "B42E"
+    },
+    {
+      "id": "55",
+      "sample_pointer": "B6F3"
+    },
+    {
+      "id": "FF",
+      "sample_pointer": "0000"
+    },
+    {
+      "id": "FF",
+      "sample_pointer": "00FF"
+    }
+  ],
+  "configuration": "A<9 sets98A2 delayfactor and returns; original startupA4. This is not spokenaudio.",
+  "actual_utterances": {
+    "48": "H; Hey from natural H/HT phrase",
+    "50": "P; Pad from natural PX/PX? phrase"
+  },
+  "natural_phrase_pointer_examples": {
+    "6C6C": "HT",
+    "6C72": "PX?",
+    "6C76": "!",
+    "6C78": "H",
+    "6C7A": "PX",
+    "6C7D": "U"
+  },
+  "speech_caller": "6C7F loops stringbytes through9802 untilzero",
+  "reproduction": "Initialize original bank and A4 delayfactor, verify descriptors, capture H48/P50 undereach actualreadback SIDmodel. No foreigngamecode/assets."
+}

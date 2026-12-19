@@ -1,0 +1,44 @@
+ORIGINAL ADDRESSES AND INJECTION PURPOSES
+
+$5FB2 main frame JSR $70B1 -> TrainerFrame
+       One key event per normal frame; preserves registers/flags and invokes
+       the original extra-life check. Level skip unwinds exactly its caller.
+$6159 gravity JSR $4072 -> TrainerGravity
+       Guards only the signed level-gravity contribution; keeps movement.
+$5FA9 normal fare JSR $43E5 -> TrainerFare
+       Shared decimal math and fuel-pad costs are retained.
+$6EB0 fuel DEC $71C7 -> JMP TrainerFuel
+       Consumption countdown only; pad refuelling remains functional.
+$6BBC crash LDX $7214 -> TrainerLives
+       Compensates the original life decrement for the current cabbie.
+$52DE setup menu JSR $445D -> TrainerMenuHelp
+       Two unused rows show controls, then original fire-release wait.
+$68F2 original full-gauge initialization -> called for F7
+       $71C9=11; $07A6-$07B1=$66; $71C7=$7D60; $71C8 reset separately.
+$6BFD original level exit -> used for N
+       SID reset, score saving in RAM, player/shift cycling and ending rules.
+
+$621F original level loader -> JMP MemoryLoadLevel
+       Dali original levels into $7530, optional sprites into $2000,
+       attract demos into $0902; no KERNAL LOAD/READST/error/drive path.
+$5EB6 fixed-asset startup -> StartupFixedResident at $4C03
+       Assets are already resident; original initial module/demo/speech setup.
+$5EB3 drive-validation activation -> three NOPs
+$5EB9 high-score LOAD -> three NOPs; table embedded at $4A89
+$5F07 obsolete disk checksum gate -> JMP $5F18; normal menu start stays playable
+$4E11 high-score SAVE -> RTS; original table updates remain resident
+$4962 demo SAVE -> JMP $498C; original recording-mode reset/title return
+$4924 recording appends -> RecordingFrame; hard bound before $1604
+
+RECLAIMED ROUTINE LOCATIONS
+
+TrainerStart=$7227, TrainerEnd=$73E5 (exclusive), flags follow help text.
+DaliDepack=$73E5; combined main-tail code ends at $74EB.
+MemoryLoadLevel=$6F55, combined loader/helpers end at $703C.
+RecordingFrame=$701D; ResidentNMI is immediately before it.
+Asset directories=$C000-$C095; original live music begins at $C160.
+
+Exact current symbols: build/SpaceTaxi.labels.
+Exact original opcodes and trainer contracts: tools/trainer_patches.json.
+Every engine byte outside the declared replacement ranges/hooks is compared
+with original taxi-cmd.prg by tools/verify_build.py.

@@ -1,0 +1,44 @@
+[
+  {
+    "path": "Analysis\\full-playthrough-20261012\\menu-attempt-11\\trajectory.jsonl",
+    "bytes": 218185331,
+    "sha256": "1fa0230033cd5d10d46cfa569116b9ba76c46400187c8425bd688f78d0ccc2d7",
+    "reason": "Large trajectory or native/test snapshot/disk omitted from compact source ZIP"
+  },
+  {
+    "path": "Analysis\\updated-d64-playthrough-20261017\\full-d64-01\\input-before.vsf",
+    "bytes": 200845,
+    "sha256": "b22d84b40f3badb8575d27b41bad2681bebd55fbfd437abb1416f887767f5d6b",
+    "reason": "Large trajectory or native/test snapshot/disk omitted from compact source ZIP"
+  },
+  {
+    "path": "Analysis\\updated-d64-playthrough-20261017\\full-d64-01\\input-matrix.vsf",
+    "bytes": 200845,
+    "sha256": "705680af9bec5c7f3f0552b10ca2522b001d6d1bb9edb1d101b3dbc38200136b",
+    "reason": "Large trajectory or native/test snapshot/disk omitted from compact source ZIP"
+  },
+  {
+    "path": "Analysis\\updated-d64-playthrough-20261017\\full-d64-01\\natural-ending-entry.vsf",
+    "bytes": 200847,
+    "sha256": "2e091bdd0881b5f21eb530a509586ddf6094ba6ca4aabdbc4e39690dcd0f633b",
+    "reason": "Large trajectory or native/test snapshot/disk omitted from compact source ZIP"
+  },
+  {
+    "path": "Analysis\\updated-d64-playthrough-20261017\\full-d64-01\\SpaceTaxi-Ultimate-played.d64",
+    "bytes": 174848,
+    "sha256": "ace35377cbb1aa5ce5cd4bf2e755add74677ee554b2f992cb7035c7a91c1f5de",
+    "reason": "Large trajectory or native/test snapshot/disk omitted from compact source ZIP"
+  },
+  {
+    "path": "Analysis\\updated-d64-playthrough-20261017\\full-d64-01\\trajectory.jsonl",
+    "bytes": 107461669,
+    "sha256": "741301e04ea00cb67fe867b7c77d609f3d91792d4f41da0eb5e1c07f744f0f07",
+    "reason": "Large trajectory or native/test snapshot/disk omitted from compact source ZIP"
+  },
+  {
+    "path": "Analysis\\updated-d64-playthrough-20261017\\saved-score-ui\\native-01\\SpaceTaxi-saved-score-ui.d64",
+    "bytes": 174848,
+    "sha256": "ace35377cbb1aa5ce5cd4bf2e755add74677ee554b2f992cb7035c7a91c1f5de",
+    "reason": "Large trajectory or native/test snapshot/disk omitted from compact source ZIP"
+  }
+]

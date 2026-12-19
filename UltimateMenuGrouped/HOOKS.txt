@@ -1,0 +1,54 @@
+SPACE TAXI ORIGINAL-ONLY HOOK MAP
+All hook inputs are asserted against D64/taxi-cmd.prg.
+
+$476A  209552 -> jsr TrainerMenuEntry [$0833]
+$51D4  AD7F4B -> jsr TrainerSecretLevelGate [$08AC]
+$55B9  20E4FF -> jsr TrainerInstructionKey [$0877]
+$57CB  AD7D4B -> jsr TrainerSecretGate [$0890]
+$5C21  20F25C -> jsr TrainerEndingFinish [$089C]
+$5F24  20186F -> jsr ExtrasNewTurn [$8206]
+$5F8E  206C7D -> jsr ExtrasLevelCallback [$8241]
+$5F97  209342 -> jsr MiniTaxiDisplay [$5D3D]
+$5F9D  206F7D -> jsr ExtrasPostCallback [$82C3]
+$5FA9  20E543 -> jsr TrainerFare [$7340]
+$5FB2  20B170 -> jsr TrainerFrame [$7248]
+$6048  20727D -> jsr ExtrasControl [$80FB]
+$6079  AD917D -> jsr ExtrasHorizontalLo [$814B]
+$60AB  AD8F7D -> jsr ExtrasVerticalLo [$8162]
+$60F2  207240 -> jsr ExtrasWind [$810F]
+$6159  207240 -> jsr ExtrasGravity [$8123]
+$61D9  20A543 -> jsr ExtrasFarePenalty [$8179]
+$6533  20A543 -> jsr ExtrasFarePenalty [$8179]
+$6537  AE097D -> jmp ExtrasChoosePad [$81E6]
+$691A  209342 -> jsr MiniTaxiDisplay [$5D3D]
+$69B4  AD6371 -> jmp ExtrasFareCollision [$81B6]
+$69EE  20F343 -> jsr ExtrasCashPenalty [$818D]
+$6A2B  A9CC8D9771 -> jmp ExtrasCrash ; append 2 NOP bytes [$81CD]
+$6BBC  AE1472 -> jsr TrainerLives [$7374]
+$6C82  209342 -> jsr MiniTaxiDisplay [$5D3D]
+$6E48  200B44 -> jsr ExtrasFreeFuelCost [$81A1]
+$6EB0  CEC771 -> jmp TrainerFuel [$7357]
+
+LIVE ACTIVE FLAGS (YES starts1; key toggles only when permitted)
+$73BB TrainerNoGravity
+$73BC TrainerUnlimitedFuel
+$73BD TrainerFreezeFare
+$73BE TrainerUnlimitedLives
+$73BF TrainerSmallTaxi
+$82FE ExtrasFreeFuel
+$82F6 ExtrasNoCollisions
+$82F7 ExtrasOneFare
+$82F8 ExtrasNoFarePenalties
+$82F9 ExtrasCannotKillFares
+$82FA ExtrasNoControl
+$82FB ExtrasNoEnvironment
+$82FC ExtrasNoSpeed
+$82FD ExtrasNoMovingEnvironment
+
+$08D2 TrainerPermissions[22], menu configuration/key permissions
+$73C5 TrainerCommodoreHeld (028D bit1 rising edge)
+
+Cold startup0810. Runtime trainer7227..73C5. Extras80E8..82FF.
+Modal code0D00..128B in demo workspace; 4packed fragments stage0902..0BDD.
+Always-visible helpers081D..08E9; 08EA starts protected packed sprite data.
+DaliFEF4..FFF9 only runs with01=34. FFD5 there is RAM code, not ROM LOAD.

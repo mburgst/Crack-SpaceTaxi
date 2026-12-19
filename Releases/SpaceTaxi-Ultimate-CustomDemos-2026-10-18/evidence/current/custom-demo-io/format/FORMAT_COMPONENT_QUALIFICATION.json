@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "scope": "97 py65 component cases; actual6502 Dali with explicit NMOSLAXzero-page support and bank-aware IO/RAM shadow mapping, plus declared KERNAL file stubs. Separate native VICE tests required.",
+  "case_count": 97,
+  "receipts": {
+    "DEMO_IO_COMPONENT_REVIEW.json": {
+      "sha256": "244011b4dae0051fb4162e0bb9e126601877470e541ed09c1bd6da1dae64d12a",
+      "case_count": 29
+    },
+    "DEMO_PLAYBACK_COMPONENT_REVIEW.json": {
+      "sha256": "55af2ccfdbeff7ff96fb7341be3a101de6c4b1d0939fb8a694f3e613bece0259",
+      "case_count": 16
+    },
+    "DEMO_COLD_INSTALL_COMPONENT_REVIEW.json": {
+      "sha256": "7aa929fd517623f9cce96e7ce14d60ef397e19bde27108e0480aa246771b659a",
+      "case_count": 12
+    },
+    "FINAL_DALI_RECONSTRUCTION_REVIEW.json": {
+      "sha256": "4d97bf7f90f5996ecb0404f189099cbab57787ac50109ea23f2d324af2e22ea3",
+      "case_count": 40
+    }
+  },
+  "main_prg": {
+    "bytes": 63483,
+    "sha256": "4e8baf5bc1bf93ad85fac879d1954c4fdaaecc33a4ee7843dc08702c2473a7e2"
+  },
+  "all_256_CIA_input_values_normalized": true,
+  "all_four_original_demo_streams_exactly_bounded": true,
+  "d011_live_raster_msb_zero_and_one_fixtures_preserve_original_compare252": true,
+  "original_only_format_receipt": {
+    "path": "ORIGINAL_DEMO_FORMAT.json",
+    "sha256": "8de332a55955e61c6b958608c67827f78a339bf92671dfedb4704d76347852aa"
+  },
+  "limits": [
+    "No complete VIC/CIA hardware, timing or real IEC behavior is simulated by these component cases.",
+    "Native VICE game/file checks and reader qualification are separate reports."
+  ]
+}

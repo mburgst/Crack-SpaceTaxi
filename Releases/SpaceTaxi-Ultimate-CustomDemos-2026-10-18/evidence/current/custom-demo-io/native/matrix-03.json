@@ -1,0 +1,115 @@
+{
+  "status": "passed",
+  "scope": "Run independent private-media custom-demo components in two owned lanes.",
+  "workers": 2,
+  "producer_sha256": "7e26aeb644076d6a1a0ba9e9ff7acf98083dd93d8066c7e7c44c1f6ea292d4e3",
+  "wrapper_sha256": "8d9760aec60cfa81d5fc5f87a0a935087c0b3adae08b3997ef1ba8bba9d7bd4b",
+  "dependent_producers": {
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_warp_v2.py": "8d9760aec60cfa81d5fc5f87a0a935087c0b3adae08b3997ef1ba8bba9d7bd4b",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_native.py": "6366ff419b38a27792409ea5a58d046071df8489ed05b631cea5992ee83273c6",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_demo_overwrite_native.py": "ee6455a5628adee469c7284a8ad1cf11dbef6a37bb4443c5f4b6b4f16f9ede5a"
+  },
+  "results": [
+    {
+      "case": "missing",
+      "status": "passed",
+      "returncode": 0,
+      "error": null,
+      "elapsed_seconds": 310.297,
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\missing-03\\qualification.json",
+      "receipt_sha256": "254978b20b3a7eb36daf6949e4f23a65a0daae12d5157b19289566fbfb771c43"
+    },
+    {
+      "case": "valid-slots",
+      "status": "passed",
+      "returncode": 0,
+      "error": null,
+      "elapsed_seconds": 310.922,
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\valid-slots-03\\qualification.json",
+      "receipt_sha256": "29470b3a8746171d5cc221c3c4d966f989086c3f7b15b14c3e66ec4b3b5c795a"
+    },
+    {
+      "case": "bad-controls",
+      "status": "passed",
+      "returncode": 0,
+      "error": null,
+      "elapsed_seconds": 272.156,
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\bad-controls-03\\qualification.json",
+      "receipt_sha256": "883ecd441bf83bd237597d57a891857d8e7ed3d9704c3edb1d793872d5887268"
+    },
+    {
+      "case": "malformed",
+      "status": "passed",
+      "returncode": 0,
+      "error": null,
+      "elapsed_seconds": 290.156,
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\malformed-03\\qualification.json",
+      "receipt_sha256": "f2a647bacfea446ac9672c2bca47f71d6c41db37f788c03fef2eb57c27bcbee9"
+    },
+    {
+      "case": "end-guard",
+      "status": "passed",
+      "returncode": 0,
+      "error": null,
+      "elapsed_seconds": 117.235,
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\end-guard-03\\qualification.json",
+      "receipt_sha256": "43759e9d118b554aaf51a9acd796ff9d8adc7a06ff90e18214209aa1bf49c19c"
+    },
+    {
+      "case": "max-size",
+      "status": "passed",
+      "returncode": 0,
+      "error": null,
+      "elapsed_seconds": 151.922,
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\max-size-03\\qualification.json",
+      "receipt_sha256": "0cd09b00dcbdad388664bf7b7b1b973872571c82bcf884df7ce8d31d109805f9"
+    },
+    {
+      "case": "readonly",
+      "status": "passed",
+      "returncode": 0,
+      "error": null,
+      "elapsed_seconds": 84.328,
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\readonly-03\\qualification.json",
+      "receipt_sha256": "59c05398e2215cc733601eea9730a782ea1a882ee06ff13fbd13435e3ec5a212"
+    },
+    {
+      "case": "disk-full",
+      "status": "passed",
+      "returncode": 0,
+      "error": null,
+      "elapsed_seconds": 92.297,
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\disk-full-03\\qualification.json",
+      "receipt_sha256": "8a73a4789eadc87142019763d1d95e279912c468d6f2773dcd2d67ab30ac2cfc"
+    },
+    {
+      "case": "offline",
+      "status": "passed",
+      "returncode": 0,
+      "error": null,
+      "elapsed_seconds": 101.735,
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\offline-03\\qualification.json",
+      "receipt_sha256": "d24569fc5806665115864c5848de1d9fa5c94223beeecc2d9e79831df1f50f0d"
+    },
+    {
+      "case": "overwrite",
+      "status": "passed",
+      "returncode": 0,
+      "error": null,
+      "elapsed_seconds": 306.828,
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\overwrite-03\\qualification.json",
+      "receipt_sha256": "ae947252a4d5d54cc82e98380a9449d0380682b4de2502925dfbe86f8673af18"
+    },
+    {
+      "case": "overwrite-readonly",
+      "status": "passed",
+      "returncode": 0,
+      "error": null,
+      "elapsed_seconds": 326.906,
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\overwrite-readonly-03\\qualification.json",
+      "receipt_sha256": "dce8156565b6611315cf60f2e7210c3ac312efc7ddd3697b25783a283989227b"
+    }
+  ],
+  "elapsed_seconds": 1218.765,
+  "dependent_producers_unchanged": true
+}

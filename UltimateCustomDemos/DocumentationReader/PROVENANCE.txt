@@ -1,0 +1,104 @@
+SPACE TAXI DOCUMENT COLLECTION - PROVENANCE AND SCOPE
+18 October 2026
+
+This is an independently written C64 reader and guide. It is not another
+group's manual program, retyped manual, reader code, font or artwork.
+
+Original supplied sources
+-------------------------
+Space_Taxi_(Original).d64 and the matching D64/taxi-mod-*.prg contain the
+original game's 25 module title fields. generate_reader.py decodes only those
+fields in standard-shift order. source-bindings.json lists their SHA256 values.
+The supplied original D64/taxi-inst.prg is the original game's instruction
+screen. Its text is identified separately from our project notes when included.
+No original creator attribution is removed.
+
+Our existing project sources
+----------------------------
+UltimateCustomDemos/TRAINER_OPTIONS.txt, README.txt, original-only emitted
+code analysis and the user's chosen controls/persistence policy inform the
+new trainer and project documentation. The custom-demo format audit and new
+independently implemented bounded optional I/O inform the recording notes.
+Newly implemented score persistence
+is described as behavior; this reader does not claim its own test covers the
+game's disk routines. Their current qualification belongs to the game release.
+
+Public documentation located and consulted
+-----------------------------------------
+https://c64games.de/hugo.php?helpfiles=/s/space_taxi_anl.zip
+The already gathered archive is preserved under
+Analysis/full-qualification-independent-20261016/internet-bug-research/.
+Its recorded SHA256 is
+4e591a142e1886ef6513758a770e9e24eb31a9d9b6252723af649c93aae5cc43.
+Its inventory contains an English manual retype, a German PDF, secret-menu
+notes and a John Kutcher interview transcript. The English retype explicitly
+credits Nostalgia. It was read to cross-check basic controls, not copied as
+our document or included in the C64 reader. The German PDF and interview
+are located references, not claimed transcribed, translated or fully inspected.
+
+https://www.c64-wiki.com/wiki/Space_Taxi
+Cross-check of basic controls, original secret features and public references.
+Its wording/artwork are not reproduced. The reader's project notes mostly
+describe our implementation and original engine behavior from local evidence.
+
+https://sceneworld.org/blog/2018/08/06/video-interview-with-john-f.-kutcher/
+Original-author video interview located; not transcribed or packaged here.
+
+https://www.lemon64.com/forum/viewtopic.php?t=38864
+John64's original hardware observations supply unresolved test leads; this
+reader does not claim an 8580/early-VIC hardware correction based on VICE.
+
+Nostalgia release cross-reference
+--------------------------------
+https://www.n0stalgia.org/common/pages/releases.php?id=176&op=showrelease
+https://csdb.dk/release/?id=16458&show=review#review
+https://csdb.dk/release/?id=245773&show=summary#summary
+https://csdb.dk/release/?id=245818&show=summary#summary
+https://csdb.dk/release/?id=245976&show=summary#summary
+The official V1 page explicitly advertises documentation and highscore saving.
+V4's public author summary mentions document corrections, missing information,
+a revised docs displayer, score reset and no-device behavior. Those are feature
+references only, not original-only implementation inputs.
+
+Analysis/docs-reader-20261016/reference-directory-metadata.json records only
+directory names, PRG type bytes, block counts and whole-image hashes from the
+existing reference images. No file chain was followed or PRG content read.
+
+V4's seven entries are: game 156 blocks; separate documentation 30 blocks;
+four numbered companion entries 2,2,2,3 blocks; highscore entry 1 block.
+The original disk has HISCORES/TAXI at 1 block and DEMO/S,H,M,T at 2,2,2,3
+blocks. Matching directory sizes alone do not prove foreign contents/behavior.
+
+Our packaging recommendation is a runnable game first, the independent
+TAXI DOCS reader second, and our supported mutable TAXI-HISCORES data file.
+The four original attract-demo streams remain embedded in the one-file game.
+The independently implemented custom recorder now supports optional
+TAXI-DEMO-H, TAXI-DEMO-M, TAXI-DEMO-S and TAXI-DEMO-T data files. These are
+created by player recording, not copied or renamed from foreign releases.
+Analysis/custom-demo-io-20261018/format/ORIGINAL_DEMO_FORMAT.json records the
+original pair format and original SAVE's unrelated odd trailing byte; the
+new writer saves only complete pairs and the reader bounds and validates
+every optional file. Native game I/O qualification belongs to that release.
+
+The later clean V4 inventory under Analysis/v4-disk-file-audit-20261018
+identified the four numbered reference files as byte-identical to supplied
+original demos. That is comparison evidence, not an input to our build.
+The old directory-only evidence above remains an earlier limited check.
+
+The new score filename is deliberately slash-free. IDEDOS's authored user
+guide (February 2019, printed pages54/195) documents '/' path parsing and
+path-not-found errors for slash filenames unless that behavior is disabled.
+This avoids a documented filename ambiguity; it is not an IDE64 hardware test.
+https://s3.amazonaws.com/com.c64os.resources/weblog/sd2iecdocumentation/manuals/IDE64_Users_Guide.pdf
+
+Reader ownership and build
+--------------------------
+reader-engine.asm and generate_reader.py were written independently. The
+standalone SpaceTaxi-Docs.asm embeds literal screen-code text and tables;
+it has no binary or source includes. Build.cmd needs only that ASM, 64tass
+and Bitbreaker's Dali. The standard C64 ROM charset remains the character
+source. Reader input goes through the normal KERNAL GETIN and CIA scan path.
+No score or disk calls are made by the reader after its initial load.
+
+Original game text/assets remain the work of their original creators.
+This collection does not purport to grant rights in third-party materials.

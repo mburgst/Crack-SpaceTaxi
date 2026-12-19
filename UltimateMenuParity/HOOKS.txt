@@ -1,0 +1,65 @@
+SPACE TAXI ORIGINAL-ONLY HOOK MAP - PARITY SUCCESSOR
+
+Original opcode inputs are asserted against D64/taxi-cmd.prg. Addresses below
+are original call sites; helper targets follow the frozen successor's labels.
+
+$476A  209552       TrainerMenuEntry [$0833]
+$51D4  AD7F4B       TrainerSecretLevelGate [$08AC]
+$55B9  20E4FF       TrainerInstructionKey [$0877]
+$57CB  AD7D4B       TrainerSecretGate [$0890]
+$5C21  20F25C       TrainerEndingFinish [$089C]
+$5F8E  206C7D       ExtrasLevelCallback [$8252]
+$5F97  209342       MiniTaxiDisplay [$5D3D]
+$5F9D  206F7D       ExtrasPostCallback [$82D3]
+$5FA9  20E543       TrainerFare [$7340]
+$5FB2  20B170       TrainerFrame [$7248]
+$6048  20727D       ExtrasControl [$80FB]
+$6079  AD917D       ExtrasHorizontalLo [$815C]
+$60AB  AD8F7D       ExtrasVerticalLo [$8178]
+$60F2  207240       ExtrasWind [$810F]
+$6159  207240       ExtrasGravity [$812F]
+$61D9  20A543       ExtrasFarePenalty [$8194]
+$6533  20A543       ExtrasFarePenalty [$8194]
+$6537  AE097D       ExtrasChoosePad [$8201]
+$691A  209342       MiniTaxiDisplay [$5D3D]
+$69B4  AD6371       ExtrasFareCollision [$81D1]
+$69EE  20F343       ExtrasCashPenalty [$81A8]
+$6A2B  A9CC8D9771   ExtrasCrash [$81E8]
+$6BBC  AE1472       TrainerLives [$7374]
+$6C82  209342       MiniTaxiDisplay [$5D3D]
+$6E2E  CD097D       ExtrasFuelPadCompare [$823B]
+$6E48  200B44       ExtrasFreeFuelCost [$81BC]
+$6EB0  CEC771       TrainerFuel [$7357]
+
+REMOVED PREDECESSOR HOOKS / STATE
+$5F24 retains original JSR $6F18; no ExtrasNewTurn wrapper.
+Mystery Y $7ECD retains its original terrain clock; no runtime Y partition hook.
+No ExtrasSBypassed flag, blanket Fast Break gate erasure or OFF reset wrapper.
+
+One Fare uses virtual limit 1 rather than overwriting $7D09, so Beanstalk's real
+pad growth and runtime OFF remain valid. The initial day-start aboard fare keeps
+Pad1; the first selected pickup Pad1 then uses original UP PLEASE.
+$6E2E uses CMP #1 only while enabled, otherwise original CMP $7D09.
+
+No Environment alone affects G attraction/wind and L gravity. P/R wind stays original.
+Fast Break enters original $7DFA to bypass the speed threshold/bounce, retaining
+original gate state, animation, cells, velocity reset and sound.
+No Moving bypasses only B/T/U moving-terrain callbacks; Y is fully original.
+NoSpeed normalizes parameters only when NoEnvironment is active too: original
+Beach AX17/AY17/gravity1/wind 0. Either flag OFF restores original per-level fields,
+apart from NoEnvironment's own G/L/S behavior. TrainerGravity gives F1 priority.
+
+ACTIVE FLAGS / PERMISSIONS
+TrainerNoGravity, TrainerUnlimitedFuel, TrainerFreezeFare, TrainerUnlimitedLives,
+TrainerSmallTaxi and nine ExtrasFlags are continuous active state. YES starts 1;
+permitted runtime keys toggle. TrainerPermissions[22] is separate configuration.
+Indices 0..13: continuous effects; 14: refill permission; 15: skip permission;
+16..21: secret menu, secret selector, ending preview, scores, demos, SID mode.
+TrainerCommodoreHeld tracks the rising edge of KERNAL modifier $028D bit1.
+
+Runtime trainers $7227..$73C5; Extras $80E8..$82FD (534 bytes). Helpers stay visible at
+$01=$37. Dali $FEF4..$FFF9 runs with $01=$34. FFD5 there is RAM code, not ROM LOAD.
+Modal setup $0D00..$12BE; 43 streams 20497 bytes; 304 audited packed free bytes.
+Frozen packed SHA256:
+1f9472287247ca18f9e154e7f00b68c51355fa33a9b6a664ee00d80a742a0a8f
+Current CPU/native/literal-build verification is recorded in separate receipts.

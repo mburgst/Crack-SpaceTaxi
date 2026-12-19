@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "raw_prg_sha256": "4e8baf5bc1bf93ad85fac879d1954c4fdaaecc33a4ee7843dc08702c2473a7e2",
+  "accepted_raw_baseline_sha256": "5da18d16d5f6e859ed07a770fe3f0a2d7a4786dcb203162068ef97a3add4635e",
+  "score_initial_runtime_bytes": 192,
+  "score_initial_runtime_byte_identical": true,
+  "cold_reader_overlay_start": "0x33c",
+  "cold_reader_overlay_end_exclusive": "0x3a9",
+  "cold_reader_overlay_bytes": 109,
+  "live_score_save_start": "0x3b6",
+  "cold_installer_end_exclusive": "0xa7c",
+  "cold_score_read_occurs_before_demo_install_and_startup_asset_load": true,
+  "stage_bank_and_irq_save_restore_verified": true,
+  "demo_io_staging_bytes": 368,
+  "D011_live_raster_MSB_cleared_before_saving_display_state": true,
+  "builtin_demo_bounds_match_original_complete_pairs": {
+    "H": "0xa50",
+    "M": "0xa2a",
+    "S": "0xa78",
+    "T": "0xb36"
+  },
+  "recorded_controls_normalized_before_original_encoder": true,
+  "demo_io_output_bytes": 438,
+  "all_eight_stage_fragments_match_packed_overlay": true,
+  "compact_ui_bytes_match_independently_qualified_v2": true,
+  "packed_chunks": 51,
+  "packed_bytes": 20869,
+  "slab_capacity": 21061,
+  "all_chunks_match_emitted_bytes_and_exclude_live_regions": true,
+  "limits": "Static emitted-byte/layout audit. Native KERNAL/media behavior is separately qualified."
+}

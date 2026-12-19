@@ -1,0 +1,33 @@
+{
+  "original_instruction_screen_and_level_names": {
+    "D64\\taxi-mod-q.prg": "a39fab30a2b19bcf39edc406e5468d041e29720471235c650304e17deacad87c",
+    "D64\\taxi-mod-o.prg": "7145e29f0e5b4c7575c5ddf457696c0199e177d1adbe05b2d40557f52a20bb64",
+    "D64\\taxi-mod-i.prg": "eb2e7871124834ad851bc6551b2f8c67a8bfabe7e9e51dd984d6876bb57459a4",
+    "D64\\taxi-mod-a.prg": "4ae1d77aee443aad4c4b2f3921afdedb1f5756f76a2d8d779a87aec4ec439b60",
+    "D64\\taxi-mod-x.prg": "6c60e4a857fc4d7ae88817d09ca3d3d932be3b95d3e24a3c7295d7b76447d1fc",
+    "D64\\taxi-mod-e.prg": "3e136d742b4980755a1e422dfeb1517742cc7ce331ee50f4052b9859efb09a53",
+    "D64\\taxi-mod-w.prg": "bd73a1bcc284e0a1d90010668c3d19900b00892ae435fcebdb2859eb5d5556a1",
+    "D64\\taxi-mod-m.prg": "9eddfbdde70f068e590f058eb1411a4f6ea56d7b67ab2bcd85e4766382d4c68b",
+    "D64\\taxi-mod-c.prg": "b5dcff6fd7393a3ec18720accc54c254c11a26b111968b66d9a6f1c705aaa21f",
+    "D64\\taxi-mod-f.prg": "4fe31d2d85d0cdae4e054a8e54d5a82b9e91767f146fac80282e04592e4a1fa2",
+    "D64\\taxi-mod-l.prg": "dcf673596dc3d84f80f68914c64ed7fd9e7ca3ed13fe6ee430e052693d21e82b",
+    "D64\\taxi-mod-g.prg": "fa38b04862d621aaa604c819dfca24aec47a60337ca7d5b2b57ecfad1741f7c0",
+    "D64\\taxi-mod-v.prg": "abf56cc33ba9cd39fba61876a1067d33eaa6d1543ab311250cdf1d3ad34a4d84",
+    "D64\\taxi-mod-n.prg": "9c9d7858d28d298bbae5f5238988627cbe74d923c3043b82a2a2b43573f8e186",
+    "D64\\taxi-mod-b.prg": "e690e0075e5cea770c12abea9dde0116faf958042d20c6860fb305edd892bae0",
+    "D64\\taxi-mod-p.prg": "68119d687abd10c1a85d365c424d85c539ad9b6a1254080dfb57ac717195f9f1",
+    "D64\\taxi-mod-k.prg": "a205cbef555bae99e3bdcfa05f39ff66354de6f61d1cbc2e4ba7e7840d4d774f",
+    "D64\\taxi-mod-d.prg": "ac9d20773085e6289a907ac4a1d993e0db89e41da23d619421f6b0c794e2c480",
+    "D64\\taxi-mod-j.prg": "02ebd8a53448f4488bcd9d7e7a096e1d4a91c250f3a6c96a72125b74c214f272",
+    "D64\\taxi-mod-s.prg": "bac1520f8385218a163677c3ecd43eb84b1458b6653c5f798000248faa810434",
+    "D64\\taxi-mod-r.prg": "8720b2a86897a223b5e2d8f5180946fa458098d6c01affe2a827fa75bfb2cf04",
+    "D64\\taxi-mod-u.prg": "1ea5e060aff52c7228a31f84de3570647793dec0ce5f5030bec124f2de9059b1",
+    "D64\\taxi-mod-h.prg": "008b37fe227af6a75fc478943ef9fff0a9f491c6f54b720d2d7e0c79f6071fac",
+    "D64\\taxi-mod-t.prg": "7923ee86dc612350b5642c0f7b913dfa300075640ec5b579157f2534bc1e1e3f",
+    "D64\\taxi-mod-y.prg": "4104d94d0a7c08acce569ea4579105576a6401f29033a93fc005af3bddd2a250",
+    "D64\\taxi-inst.prg": "612eeab5a2407d598f024e388196a77b9d33e986cff99ea877de58322da2c2c3"
+  },
+  "foreign_binary_inputs": [],
+  "topics": 10,
+  "body_lines": 905
+}

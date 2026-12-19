@@ -1,0 +1,424 @@
+{
+  "status": "passed",
+  "scope": "Consolidate the final03 original-only custom-demo native components.",
+  "packed_PRG_sha256": "780b7a399b485a7c8f372f2e1d5c8fa8ba5f2a9c7e95f0fc10908f972bff9fd8",
+  "no_full_game_playthrough_claim": true,
+  "sd2iec_hardware_claim": false,
+  "producer_sha256": "f9410ebb4b0a910590d7d77cf4ba8f3130e910216d2c3158641584ee75d3436a",
+  "cases": [
+    {
+      "case": "roundtrip-04",
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\roundtrip-04\\qualification.json",
+      "receipt_sha256": "a11cd07f9ad308b093ee2f2422e492935815247c2fffad6e409f3cfce4fc711c",
+      "elapsed_seconds": 389.406,
+      "checks": [
+        "Real original recording created one custom file; fresh process reloaded it exactly and ran native playback"
+      ],
+      "input_only": true,
+      "closed_sessions": 2,
+      "capture_hashes": {
+        "fresh-automatic-menu.png": "d5959949834e51185bfc5bc38f108b13ab0bee32b3a82c7828a71a9c0fe209a5",
+        "initial-automatic-menu.png": "7fd23e2f716836dd58ff0b758be533949db0e697a8a4d26b90e76562e83096f6",
+        "native-attract-H.png": "c2eb1d6a917015e64276357dbd948b805917b13d0108eae6912a74edb3b76e8e",
+        "native-attract-M.png": "02b0099a82b8e2bc2a3b0dbdd7db3f9c69c6df87133e71788f6e81313f27ef49",
+        "native-attract-S.png": "74e62ceff202e56193c95519bd770450b69048e383b277b1fa6bdf9b3dfd7793",
+        "native-attract-T.png": "323acb9aa9df14327ffac2442d3ebedf36e28fb9deab7652d796ef6de504a22f",
+        "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533",
+        "record-screen-selector.png": "6b81ccd62bbc66ae9b3788c6f8637f493709ad44674f04567715555b285ba6f1",
+        "recording-natural-finish.png": "7c853474267543938c708cc8700a058728913825f91076767a737055dd23031d",
+        "title-after-record-save.png": "8563629c63f39a4fcc5d08f9315b1afa438715ea984a85b3935d5700ce7cd75d"
+      }
+    },
+    {
+      "case": "missing-03",
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\missing-03\\qualification.json",
+      "receipt_sha256": "254978b20b3a7eb36daf6949e4f23a65a0daae12d5157b19289566fbfb771c43",
+      "elapsed_seconds": 310.297,
+      "checks": [
+        "Four original attract screens loaded and ran; all expected demo payload bytes match"
+      ],
+      "input_only": true,
+      "closed_sessions": 1,
+      "capture_hashes": {
+        "initial-automatic-menu.png": "7fd23e2f716836dd58ff0b758be533949db0e697a8a4d26b90e76562e83096f6",
+        "native-attract-H.png": "c2eb1d6a917015e64276357dbd948b805917b13d0108eae6912a74edb3b76e8e",
+        "native-attract-M.png": "f319c935dec8f15b07766fed86f8c49e15e8504b8e050c4987ec132f5d0e11fd",
+        "native-attract-S.png": "ae9b92e375f4a5a74cdcb7eb01a484e73ce990a3f457795ba0a318b244fd5531",
+        "native-attract-T.png": "f59252a884ca605abb8341d0f0ebb5b4cf55684e76adeaa79220ca7f794876f9",
+        "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533"
+      }
+    },
+    {
+      "case": "valid-slots-03",
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\valid-slots-03\\qualification.json",
+      "receipt_sha256": "29470b3a8746171d5cc221c3c4d966f989086c3f7b15b14c3e66ec4b3b5c795a",
+      "elapsed_seconds": 310.922,
+      "checks": [
+        "Four original attract screens loaded and ran; all expected demo payload bytes match"
+      ],
+      "input_only": true,
+      "closed_sessions": 1,
+      "capture_hashes": {
+        "initial-automatic-menu.png": "69fda3f163a5e5c8b8d38f05bc046b04b6fbac5a2fb259000fe56f0748fcf445",
+        "native-attract-H.png": "c2eb1d6a917015e64276357dbd948b805917b13d0108eae6912a74edb3b76e8e",
+        "native-attract-M.png": "f319c935dec8f15b07766fed86f8c49e15e8504b8e050c4987ec132f5d0e11fd",
+        "native-attract-S.png": "ae9b92e375f4a5a74cdcb7eb01a484e73ce990a3f457795ba0a318b244fd5531",
+        "native-attract-T.png": "f59252a884ca605abb8341d0f0ebb5b4cf55684e76adeaa79220ca7f794876f9",
+        "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533"
+      }
+    },
+    {
+      "case": "malformed-03",
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\malformed-03\\qualification.json",
+      "receipt_sha256": "f2a647bacfea446ac9672c2bca47f71d6c41db37f788c03fef2eb57c27bcbee9",
+      "elapsed_seconds": 290.156,
+      "checks": [
+        "Four original attract screens loaded and ran; all expected demo payload bytes match"
+      ],
+      "input_only": true,
+      "closed_sessions": 1,
+      "capture_hashes": {
+        "initial-automatic-menu.png": "d91178fba297a1b06cc62ec7b8ca3faf98c921023c2233d7e8da98be8f85b317",
+        "native-attract-H.png": "c2eb1d6a917015e64276357dbd948b805917b13d0108eae6912a74edb3b76e8e",
+        "native-attract-M.png": "f319c935dec8f15b07766fed86f8c49e15e8504b8e050c4987ec132f5d0e11fd",
+        "native-attract-S.png": "ae9b92e375f4a5a74cdcb7eb01a484e73ce990a3f457795ba0a318b244fd5531",
+        "native-attract-T.png": "f59252a884ca605abb8341d0f0ebb5b4cf55684e76adeaa79220ca7f794876f9",
+        "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533"
+      }
+    },
+    {
+      "case": "bad-controls-03",
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\bad-controls-03\\qualification.json",
+      "receipt_sha256": "883ecd441bf83bd237597d57a891857d8e7ed3d9704c3edb1d793872d5887268",
+      "elapsed_seconds": 272.156,
+      "checks": [
+        "Four original attract screens loaded and ran; all expected demo payload bytes match"
+      ],
+      "input_only": true,
+      "closed_sessions": 1,
+      "capture_hashes": {
+        "initial-automatic-menu.png": "49be50c5b88535ce789fde8195084b564830dbfd875000c8f3aee39fafe8ecee",
+        "native-attract-H.png": "c2eb1d6a917015e64276357dbd948b805917b13d0108eae6912a74edb3b76e8e",
+        "native-attract-M.png": "f319c935dec8f15b07766fed86f8c49e15e8504b8e050c4987ec132f5d0e11fd",
+        "native-attract-S.png": "ae9b92e375f4a5a74cdcb7eb01a484e73ce990a3f457795ba0a318b244fd5531",
+        "native-attract-T.png": "f59252a884ca605abb8341d0f0ebb5b4cf55684e76adeaa79220ca7f794876f9",
+        "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533"
+      }
+    },
+    {
+      "case": "end-guard-03",
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\end-guard-03\\qualification.json",
+      "receipt_sha256": "43759e9d118b554aaf51a9acd796ff9d8adc7a06ff90e18214209aa1bf49c19c",
+      "elapsed_seconds": 117.235,
+      "checks": [
+        "Four minimum-size custom streams exhausted safely and returned to title through the original engine",
+        "Four original attract screens loaded and ran; all expected demo payload bytes match"
+      ],
+      "input_only": true,
+      "closed_sessions": 1,
+      "capture_hashes": {
+        "initial-automatic-menu.png": "e5a2d9beb440a833d1d9cef05bdb59f4d0b7ee12a4f97e3e670412230d4924a6",
+        "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533"
+      }
+    },
+    {
+      "case": "max-size-03",
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\max-size-03\\qualification.json",
+      "receipt_sha256": "0cd09b00dcbdad388664bf7b7b1b973872571c82bcf884df7ce8d31d109805f9",
+      "elapsed_seconds": 151.922,
+      "checks": [
+        "Four original attract screens loaded and ran; all expected demo payload bytes match"
+      ],
+      "input_only": true,
+      "closed_sessions": 1,
+      "capture_hashes": {
+        "initial-automatic-menu.png": "288cb3ba669bedc76917624fa0cdaa38bea4afd9c659ead3b9f9500f0e9cb740",
+        "native-attract-H.png": "c2eb1d6a917015e64276357dbd948b805917b13d0108eae6912a74edb3b76e8e",
+        "native-attract-M.png": "02b0099a82b8e2bc2a3b0dbdd7db3f9c69c6df87133e71788f6e81313f27ef49",
+        "native-attract-S.png": "ae9b92e375f4a5a74cdcb7eb01a484e73ce990a3f457795ba0a318b244fd5531",
+        "native-attract-T.png": "323acb9aa9df14327ffac2442d3ebedf36e28fb9deab7652d796ef6de504a22f",
+        "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533"
+      }
+    },
+    {
+      "case": "readonly-03",
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\readonly-03\\qualification.json",
+      "receipt_sha256": "59c05398e2215cc733601eea9730a782ea1a882ee06ff13fbd13435e3ec5a212",
+      "elapsed_seconds": 84.328,
+      "checks": [
+        "After failed/omitted demo SAVE, physical menus started a clean ordinary game and ran 100 genuine engine loops",
+        "Native original record/save failure returned safely; all preexisting file payloads unchanged"
+      ],
+      "input_only": true,
+      "closed_sessions": 1,
+      "capture_hashes": {
+        "gameplay-after-failed-demo-save.png": "5c46b427aae1a1fd17a38190686eae9817a7e25de3af7a030647db1b367054ea",
+        "initial-automatic-menu.png": "ebeac58d7cd27013d9ba00ef9f4c1cfb58e5d04025f6ade34079ed9faeb69517",
+        "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533",
+        "record-screen-selector.png": "6b81ccd62bbc66ae9b3788c6f8637f493709ad44674f04567715555b285ba6f1",
+        "recording-natural-finish.png": "7c853474267543938c708cc8700a058728913825f91076767a737055dd23031d",
+        "title-after-record-save.png": "8563629c63f39a4fcc5d08f9315b1afa438715ea984a85b3935d5700ce7cd75d"
+      }
+    },
+    {
+      "case": "disk-full-03",
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\disk-full-03\\qualification.json",
+      "receipt_sha256": "8a73a4789eadc87142019763d1d95e279912c468d6f2773dcd2d67ab30ac2cfc",
+      "elapsed_seconds": 92.297,
+      "checks": [
+        "After failed/omitted demo SAVE, physical menus started a clean ordinary game and ran 100 genuine engine loops",
+        "Native original record/save failure returned safely; all preexisting file payloads unchanged"
+      ],
+      "input_only": true,
+      "closed_sessions": 1,
+      "capture_hashes": {
+        "gameplay-after-failed-demo-save.png": "c4c9654aed66fd7c13d87134648f88de8cb9acf4ad609ce74498015767c400d9",
+        "initial-automatic-menu.png": "3de5d4370f7ae460053667b6477bf227f0142610a91e57bd436ff01f159af291",
+        "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533",
+        "record-screen-selector.png": "6b81ccd62bbc66ae9b3788c6f8637f493709ad44674f04567715555b285ba6f1",
+        "recording-natural-finish.png": "7c853474267543938c708cc8700a058728913825f91076767a737055dd23031d",
+        "title-after-record-save.png": "8563629c63f39a4fcc5d08f9315b1afa438715ea984a85b3935d5700ce7cd75d"
+      }
+    },
+    {
+      "case": "offline-03",
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\offline-03\\qualification.json",
+      "receipt_sha256": "d24569fc5806665115864c5848de1d9fa5c94223beeecc2d9e79831df1f50f0d",
+      "elapsed_seconds": 101.735,
+      "checks": [
+        "After failed/omitted demo SAVE, physical menus started a clean ordinary game and ran 100 genuine engine loops",
+        "Native original record/save failure returned safely; all preexisting file payloads unchanged"
+      ],
+      "input_only": true,
+      "closed_sessions": 1,
+      "capture_hashes": {
+        "gameplay-after-failed-demo-save.png": "c27dd5398e787c2e5806e5ba16924b5a9e92797f2445c2afcb41cb3b0b1c48a0",
+        "initial-automatic-menu.png": "7fd23e2f716836dd58ff0b758be533949db0e697a8a4d26b90e76562e83096f6",
+        "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533",
+        "record-screen-selector.png": "6b81ccd62bbc66ae9b3788c6f8637f493709ad44674f04567715555b285ba6f1",
+        "recording-natural-finish.png": "7c853474267543938c708cc8700a058728913825f91076767a737055dd23031d",
+        "title-after-record-save.png": "8563629c63f39a4fcc5d08f9315b1afa438715ea984a85b3935d5700ce7cd75d"
+      }
+    },
+    {
+      "case": "no-device-03",
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\no-device-03\\qualification.json",
+      "receipt_sha256": "5858bbf712082fe2ffa42da4dd206c2eaca3480f3fcfb3294c2481ee966771ee",
+      "elapsed_seconds": 39.594,
+      "checks": [
+        "After failed/omitted demo SAVE, physical menus started a clean ordinary game and ran 100 genuine engine loops",
+        "RAM PRG without media completed native original recording and returned safely"
+      ],
+      "input_only": true,
+      "closed_sessions": 1,
+      "capture_hashes": {
+        "gameplay-after-failed-demo-save.png": "3d4a6b7f12c3579e8bf88035d7429176a2110801a7f486d1f6fabb916c9c3a51",
+        "initial-automatic-menu.png": "b1116701e75ed8329756ab3955d9b4c6841ad8405b5e5600f96ad738277ce153",
+        "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533",
+        "record-screen-selector.png": "859f7bcdd7e33fd1971c67b24a9905c43da3962b39a0a8099d5803d6f04ad2a2",
+        "recording-natural-finish.png": "7c853474267543938c708cc8700a058728913825f91076767a737055dd23031d",
+        "title-after-record-save.png": "8563629c63f39a4fcc5d08f9315b1afa438715ea984a85b3935d5700ce7cd75d"
+      }
+    },
+    {
+      "case": "overwrite-03",
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\overwrite-03\\qualification.json",
+      "receipt_sha256": "ae947252a4d5d54cc82e98380a9449d0380682b4de2502925dfbe86f8673af18",
+      "elapsed_seconds": 306.828,
+      "checks": [
+        "Physical original record/save safely replaced the existing H file",
+        "Fresh real-1541 boot reloaded the persisted H stream exactly and ran all four attract screens"
+      ],
+      "input_only": true,
+      "closed_sessions": 2,
+      "capture_hashes": {
+        "fresh-existing-automatic-menu.png": "d5959949834e51185bfc5bc38f108b13ab0bee32b3a82c7828a71a9c0fe209a5",
+        "initial-existing-automatic-menu.png": "d5959949834e51185bfc5bc38f108b13ab0bee32b3a82c7828a71a9c0fe209a5",
+        "native-attract-H.png": "c2eb1d6a917015e64276357dbd948b805917b13d0108eae6912a74edb3b76e8e",
+        "native-attract-M.png": "02b0099a82b8e2bc2a3b0dbdd7db3f9c69c6df87133e71788f6e81313f27ef49",
+        "native-attract-S.png": "74e62ceff202e56193c95519bd770450b69048e383b277b1fa6bdf9b3dfd7793",
+        "native-attract-T.png": "323acb9aa9df14327ffac2442d3ebedf36e28fb9deab7652d796ef6de504a22f",
+        "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533",
+        "record-screen-selector.png": "6b81ccd62bbc66ae9b3788c6f8637f493709ad44674f04567715555b285ba6f1",
+        "recording-natural-finish.png": "7c853474267543938c708cc8700a058728913825f91076767a737055dd23031d",
+        "title-after-record-save.png": "8563629c63f39a4fcc5d08f9315b1afa438715ea984a85b3935d5700ce7cd75d"
+      }
+    },
+    {
+      "case": "overwrite-readonly-03",
+      "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\overwrite-readonly-03\\qualification.json",
+      "receipt_sha256": "dce8156565b6611315cf60f2e7210c3ac312efc7ddd3697b25783a283989227b",
+      "elapsed_seconds": 326.906,
+      "checks": [
+        "After failed/omitted demo SAVE, physical menus started a clean ordinary game and ran 100 genuine engine loops",
+        "Physical original record/save returned safely and preserved the existing write-protected H file",
+        "Fresh real-1541 boot reloaded the persisted H stream exactly and ran all four attract screens"
+      ],
+      "input_only": true,
+      "closed_sessions": 2,
+      "capture_hashes": {
+        "fresh-existing-automatic-menu.png": "d5959949834e51185bfc5bc38f108b13ab0bee32b3a82c7828a71a9c0fe209a5",
+        "gameplay-after-failed-demo-save.png": "5c46b427aae1a1fd17a38190686eae9817a7e25de3af7a030647db1b367054ea",
+        "initial-existing-automatic-menu.png": "e02707d1976bde7aab22dccc8eba3cbe32cf6d991c389825ea8ed5a575bad8a9",
+        "native-attract-H.png": "c2eb1d6a917015e64276357dbd948b805917b13d0108eae6912a74edb3b76e8e",
+        "native-attract-M.png": "f319c935dec8f15b07766fed86f8c49e15e8504b8e050c4987ec132f5d0e11fd",
+        "native-attract-S.png": "ae9b92e375f4a5a74cdcb7eb01a484e73ce990a3f457795ba0a318b244fd5531",
+        "native-attract-T.png": "f59252a884ca605abb8341d0f0ebb5b4cf55684e76adeaa79220ca7f794876f9",
+        "original-title.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533",
+        "record-screen-selector.png": "6b81ccd62bbc66ae9b3788c6f8637f493709ad44674f04567715555b285ba6f1",
+        "recording-natural-finish.png": "7c853474267543938c708cc8700a058728913825f91076767a737055dd23031d",
+        "title-after-record-save.png": "8563629c63f39a4fcc5d08f9315b1afa438715ea984a85b3935d5700ce7cd75d"
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "owned_pid": 24620,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 29636,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 48340,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 51088,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 29108,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 29056,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 20720,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 3308,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 21836,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 37172,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 3256,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 46204,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 52268,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 484,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 18396,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 40704,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    }
+  ],
+  "orchestrator_receipt": {
+    "path": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\matrix-03.json",
+    "sha256": "9c3d4f5d184a0c570d36d0050c5a889395fcadde7979f92f61674903f60e3a21"
+  },
+  "accepted_case_count": 13,
+  "normally_closed_owned_VICE_sessions": 16,
+  "historical_diagnostics": [
+    {
+      "folder": "roundtrip-01",
+      "classification": "Fixed original raw joystick high bits: canonical recording now masks the low five bits and sets bit7"
+    },
+    {
+      "folder": "roundtrip-02",
+      "classification": "Fixed D011 raster-high readback during I/O restore; final03 also bounds each built-in event stream exactly"
+    },
+    {
+      "folder": "roundtrip-03",
+      "classification": "Pre-game host harness only: unsupported WarpMode resource; replaced by supported Speed setting"
+    }
+  ]
+}

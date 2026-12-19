@@ -1,0 +1,345 @@
+{
+  "kind": "original-only mini taxi art; runtime qualification is separate",
+  "source": "C:\\C64\\Source\\Space_Taxi\\D64\\taxi-spri.prg",
+  "source_sha256": "4b59e43f63ff6b52c5786551a933f59585a90eb5275cc9119b0bb7b81847a663",
+  "generator_sha256": "efe6994bae670cca2f0f40ba1eefda69db545300222c81163cef20035253e265",
+  "sprite_bytes": 768,
+  "sprite_start_hex": "23C0",
+  "sprite_end_inclusive_hex": "26BF",
+  "sprite_payload_sha256": "4bee2acd388bc7213d844c0df66e894bbe8efe99f1421ceea20b787a9a07cf1a",
+  "pointer_mapping": [
+    {
+      "original_pointer_hex": "C0",
+      "original_address_hex": "3000",
+      "mini_pointer_hex": "8F",
+      "mini_address_hex": "23C0",
+      "role": "body",
+      "original_bounds": {
+        "left": 0,
+        "right": 19,
+        "top": 4,
+        "bottom": 10
+      },
+      "mini_bounds": {
+        "left": 4,
+        "right": 15,
+        "top": 6,
+        "bottom": 10
+      },
+      "original_sha256": "77ff8146e7934968593cae0a668dce219ccedcae709b57c7d80eec3848427715",
+      "mini_sha256": "e3f516d4c5ba995593735612f936e8d03fe8ecd8997feddc640ec26a90d9f33a",
+      "palette_codes": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "original_pointer_hex": "C1",
+      "original_address_hex": "3040",
+      "mini_pointer_hex": "90",
+      "mini_address_hex": "2400",
+      "role": "body",
+      "original_bounds": {
+        "left": 0,
+        "right": 19,
+        "top": 4,
+        "bottom": 13
+      },
+      "mini_bounds": {
+        "left": 4,
+        "right": 15,
+        "top": 7,
+        "bottom": 13
+      },
+      "original_sha256": "516c55e1edfb739d1b0014b2e493577772878a7145cc3f0869a91cae254b69a6",
+      "mini_sha256": "928d89a48713e10e54779d6cb8af9ef1a58f9425b21eb90259ece279b25a6203",
+      "palette_codes": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "original_pointer_hex": "DC",
+      "original_address_hex": "3700",
+      "mini_pointer_hex": "91",
+      "mini_address_hex": "2440",
+      "role": "body",
+      "original_bounds": {
+        "left": 0,
+        "right": 19,
+        "top": 4,
+        "bottom": 10
+      },
+      "mini_bounds": {
+        "left": 4,
+        "right": 15,
+        "top": 6,
+        "bottom": 10
+      },
+      "original_sha256": "e1de65f818c83b205b7edbd44aa73d3f9bdfb0f61efad1372533a6110b7783e3",
+      "mini_sha256": "1f3575279f5717b56bdc17f5db81d66c683b63d72573b77a2e3094b6a2cc1359",
+      "palette_codes": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "original_pointer_hex": "DD",
+      "original_address_hex": "3740",
+      "mini_pointer_hex": "92",
+      "mini_address_hex": "2480",
+      "role": "body",
+      "original_bounds": {
+        "left": 0,
+        "right": 19,
+        "top": 4,
+        "bottom": 13
+      },
+      "mini_bounds": {
+        "left": 4,
+        "right": 15,
+        "top": 7,
+        "bottom": 13
+      },
+      "original_sha256": "df838aca4e75769dd534ccba7624e92415edf73b0bcc9d398d6eb0128eea45f9",
+      "mini_sha256": "cbe24fd687f615a264c6951aeaf9ee87c0b7aa3eef93dd64b6f594ecfc4f3378",
+      "palette_codes": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "original_pointer_hex": "D1",
+      "original_address_hex": "3440",
+      "mini_pointer_hex": "93",
+      "mini_address_hex": "24C0",
+      "role": "flame",
+      "original_bounds": {
+        "left": 10,
+        "right": 23,
+        "top": 2,
+        "bottom": 8
+      },
+      "mini_bounds": {
+        "left": 10,
+        "right": 19,
+        "top": 5,
+        "bottom": 10
+      },
+      "original_sha256": "72b63ff9e1042e6778292c11015a13031727df100b0b28de6d3a29c947888706",
+      "mini_sha256": "01fb49fb199169c722a27e61a817ec144fc9f41933d6f796be9759fae09bfe48",
+      "palette_codes": [
+        1
+      ]
+    },
+    {
+      "original_pointer_hex": "D2",
+      "original_address_hex": "3480",
+      "mini_pointer_hex": "94",
+      "mini_address_hex": "2500",
+      "role": "flame",
+      "original_bounds": {
+        "left": 10,
+        "right": 23,
+        "top": 7,
+        "bottom": 13
+      },
+      "mini_bounds": {
+        "left": 10,
+        "right": 19,
+        "top": 9,
+        "bottom": 13
+      },
+      "original_sha256": "0f5447b1dea422b9b089f4fe8ecc3e5c8f71b8da5d17ff7f3bf67b25620b8b3b",
+      "mini_sha256": "5dca1f59855bdb0f54f3a71680b2d3aec092fd608300b495416bcde8c1ed5a91",
+      "palette_codes": [
+        1,
+        3
+      ]
+    },
+    {
+      "original_pointer_hex": "D3",
+      "original_address_hex": "34C0",
+      "mini_pointer_hex": "95",
+      "mini_address_hex": "2540",
+      "role": "flame",
+      "original_bounds": {
+        "left": 0,
+        "right": 13,
+        "top": 7,
+        "bottom": 13
+      },
+      "mini_bounds": {
+        "left": 4,
+        "right": 13,
+        "top": 9,
+        "bottom": 13
+      },
+      "original_sha256": "562c77e90227fa9fa2af528464230871468e62643b33b434c42437aadfe048f1",
+      "mini_sha256": "fc7a7ed97401079dd5b171b3edda5d79ca8ced486b1bfbcbf8eadb9a353beddc",
+      "palette_codes": [
+        1,
+        3
+      ]
+    },
+    {
+      "original_pointer_hex": "D4",
+      "original_address_hex": "3500",
+      "mini_pointer_hex": "96",
+      "mini_address_hex": "2580",
+      "role": "flame",
+      "original_bounds": {
+        "left": 10,
+        "right": 13,
+        "top": 2,
+        "bottom": 3
+      },
+      "mini_bounds": {
+        "left": 10,
+        "right": 13,
+        "top": 5,
+        "bottom": 6
+      },
+      "original_sha256": "1761f0d1a9d62d93ddf3eed1616267b73d16040472c7c16384e6c05105a056ed",
+      "mini_sha256": "10570a22c6dd8d9b85d28413c91b3a3cc52b286fe5daa8056a7646732c5cb262",
+      "palette_codes": [
+        1
+      ]
+    },
+    {
+      "original_pointer_hex": "D5",
+      "original_address_hex": "3540",
+      "mini_pointer_hex": "97",
+      "mini_address_hex": "25C0",
+      "role": "flame",
+      "original_bounds": {
+        "left": 22,
+        "right": 23,
+        "top": 7,
+        "bottom": 8
+      },
+      "mini_bounds": {
+        "left": 18,
+        "right": 19,
+        "top": 9,
+        "bottom": 10
+      },
+      "original_sha256": "d20579bc1072a60d124c903c5e4187d32cb8307836b16801403d82514c845d76",
+      "mini_sha256": "68cb24b53b20e62dff4e1abcebe300c12e6276afe5abf812cd1b26813812b4ac",
+      "palette_codes": [
+        1
+      ]
+    },
+    {
+      "original_pointer_hex": "D6",
+      "original_address_hex": "3580",
+      "mini_pointer_hex": "98",
+      "mini_address_hex": "2600",
+      "role": "flame",
+      "original_bounds": {
+        "left": 0,
+        "right": 13,
+        "top": 2,
+        "bottom": 8
+      },
+      "mini_bounds": {
+        "left": 4,
+        "right": 13,
+        "top": 5,
+        "bottom": 10
+      },
+      "original_sha256": "5a5fd976c5b4e05197769e710a7b37d6bdd2c6330d24a46108063a539f7a71f4",
+      "mini_sha256": "a02284d906237ec7f668b7d96948671812bb86a4597913115f09c88588b682d0",
+      "palette_codes": [
+        1
+      ]
+    },
+    {
+      "original_pointer_hex": "D7",
+      "original_address_hex": "35C0",
+      "mini_pointer_hex": "99",
+      "mini_address_hex": "2640",
+      "role": "flame",
+      "original_bounds": {
+        "left": 0,
+        "right": 1,
+        "top": 7,
+        "bottom": 8
+      },
+      "mini_bounds": {
+        "left": 4,
+        "right": 5,
+        "top": 9,
+        "bottom": 10
+      },
+      "original_sha256": "5f66e87a4f0d8b1ee613d7548b70693da0eece10727c4a38881c18e2f253ff8d",
+      "mini_sha256": "c16110a5cf18ddd6247edc3d9c5cecbc715432f69b9e6e20aeb1790c1f12f554",
+      "palette_codes": [
+        1
+      ]
+    },
+    {
+      "original_pointer_hex": "D8",
+      "original_address_hex": "3600",
+      "mini_pointer_hex": "9A",
+      "mini_address_hex": "2680",
+      "role": "flame",
+      "original_bounds": {
+        "left": 10,
+        "right": 13,
+        "top": 10,
+        "bottom": 13
+      },
+      "mini_bounds": {
+        "left": 10,
+        "right": 13,
+        "top": 11,
+        "bottom": 13
+      },
+      "original_sha256": "36480ac5fbe0497e77f77319b8558d100dec5f83f44f92c3a9fad4df60e870cf",
+      "mini_sha256": "7ade90bc49be60ac42ba5dd153653563b70c5edeb330e66df61cadcb7ba54ed5",
+      "palette_codes": [
+        1,
+        3
+      ]
+    }
+  ],
+  "body_transform": "Original multicolour-cell cropx0..9; horizontal scale.6 aroundpixelcenter9.5. Gear-up y4..10 ->y6..10 (5rows); gear-downy4..13 ->y7..13 (7rows). Nearest nontransparent categorical source colour within each collapsed cell preserves thin gear.",
+  "flame_transform": "Original nonzero cells ->nearest legal cells under x center11.5 scale.6; y bottom13 scale.7.",
+  "original_contracts": {
+    "taxi_sprite": 0,
+    "flame_sprite": 2,
+    "passenger_sprite": 1,
+    "body_state_pointers": "C0/C1 right, DC/DD left; bit0=gear-down",
+    "taxi_coordinates": "7175/7185 Xlo/MSB;717D Y",
+    "flame_coordinates": "7177/7187 Xlo/MSB=cabX-2;717F Y=cabY",
+    "thrust_pointer_table_hex": "6DB0",
+    "thrust_table_0_through_10_hex": [
+      "00",
+      "D8",
+      "D4",
+      "00",
+      "D5",
+      "D2",
+      "D1",
+      "00",
+      "D7",
+      "D3",
+      "D6"
+    ],
+    "sprite_emission_loop_hex": "42A0",
+    "pointer_load_hex": "42A6",
+    "pointer_store_hex": "42A9"
+  },
+  "limitations": [
+    "Runtime qualification is separate; trainer must gate attract/recording/ending states.",
+    "Prototype does not alter thrust/fuel/collision/landing code or original sprite bytes.",
+    "Palette preview uses original red/yellow with neutral colour for sprite-own code11.",
+    "VIC X/Y expansion must be0 for sprites0/2; preserve original hardware state.",
+    "Crash/ending/passenger/environment sprite pointers must bypass remapping."
+  ]
+}

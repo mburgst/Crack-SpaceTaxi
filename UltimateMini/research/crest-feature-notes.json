@@ -1,0 +1,99 @@
+{
+  "retrieved_date": "2026-10-11",
+  "requested_reference": "https://csdb.dk/release/?id=22580&show=goof#goof",
+  "name_correction": "The referenced group is Crest, and the release is Space Taxi +DTV-Samplefixed, also called Space Taxi 2005.",
+  "release_date": "2005-10-31",
+  "credited_developer": "Crossbow of Crest",
+  "scope": "Public feature research only; separate authorized black-box runs do not inspect or reuse foreign implementation or assets.",
+  "evidence": [
+    {
+      "url": "https://csdb.dk/release/?id=22580&show=review#review",
+      "author": "DeeKay",
+      "date": "2005-11-01",
+      "role": "Crest member involved in publishing and editing the release entry",
+      "paraphrase": "Names the DTV sample correction and mini sprite as features of this release.",
+      "supports": "Existence of a miniature taxi sprite feature.",
+      "does_not_establish": "Key binding, exact dimensions, switching behavior, collision geometry, or changes to motion."
+    },
+    {
+      "url": "https://csdb.dk/release/?id=22580&show=review#review",
+      "author": "DeeKay",
+      "date": "2005-11-03",
+      "paraphrase": "Mentions the miniature sprite and a separate additional no-collision option in the hidden menu.",
+      "supports": "There is a distinct no-collision cheat in addition to the miniature sprite.",
+      "does_not_establish": "Whether mini mode changes collision shape or whether either feature can be toggled during play."
+    },
+    {
+      "url": "https://csdb.dk/release/?id=22580&show=review#review",
+      "author": "HCL",
+      "date": "2005-11-01",
+      "role": "User comment, not release author documentation",
+      "paraphrase": "Informally describes the modified sprite as containing six pixels.",
+      "supports": "A very small sprite was visible to contemporary users.",
+      "does_not_establish": "A six-by-six-pixel sprite, six-pixel width, exact occupied pixel count, or authoritative dimensions."
+    }
+  ],
+  "semantics_known": {
+    "miniature_visual_feature": true,
+    "separate_no_collision_option": true
+  },
+  "semantics_unknown": [
+    "Exact taxi dimensions and outline.",
+    "Whether selecting mini mode changes only graphics, hardware sprite collision, software collision, or landing probes.",
+    "Whether normal and mini modes share a ground contact point.",
+    "Original controls for selecting mini mode and whether it can switch during a running level.",
+    "Thrust, gravity, inertia, wind, magnets, and fuel behavior in mini mode.",
+    "Passenger pickup and delivery offsets, landing-gear behavior, and sprite animation frames."
+  ],
+  "release_goofs": [
+    {
+      "url": "https://csdb.dk/release/?id=22580&show=goof#goof",
+      "reported_by": "Nafcom, confirmed by Steppe",
+      "date": "2005-11-01/02",
+      "paraphrase": "DTV-modified samples sound worse than original samples on a real 6581 C64.",
+      "classification": "A hardware-specific release regression; not evidence that the original samples require this correction."
+    },
+    {
+      "url": "https://csdb.dk/release/?id=22580&show=goof#goof",
+      "reported_by": "Steppe",
+      "date": "2005-11-01",
+      "paraphrase": "The release does not work on MMC64 despite being described as one file."
+    },
+    {
+      "url": "https://csdb.dk/release/?id=22580&show=review#review",
+      "reported_by": "Neo-Rio and Overdoc",
+      "date": "2020-11-06/2024-02-29",
+      "paraphrase": "Report disk or score-file dependence after tape or drive-free loading."
+    }
+  ],
+  "retrieval_limitations": {
+    "public_summary": "No entry.",
+    "public_production_notes": "No entry.",
+    "public_comments": "All 20 comments retrieved through ordinary public HTTPS HTML.",
+    "public_goofs": "All three entries retrieved through ordinary public HTTPS HTML.",
+    "public_screenshot": "Link exists; the web tool could not fetch it. No sprite pixels were inspected or copied.",
+    "controls_documentation": "No authoritative public miniature-mode controls were located.",
+    "release_archive_documentation": "Initially only ZIP directory metadata was read. After explicit user authorization, the official D64 was extracted unmodified into an isolated reference directory for a separate black-box emulator comparison. It contains no standalone text documentation; its game code and sprite assets were not disassembled or extracted."
+  },
+  "original_only_implementation_guidance": [
+    "Treat the public feature description as a user-facing idea, not an implementation specification.",
+    "Derive our compact taxi from the supplied original game's own taxi pixels and define its behavior independently.",
+    "Preserve original motion and thrust unless the user separately selects a motion trainer.",
+    "Specify and test collision, landing, pickup and delivery geometry explicitly; miniature visuals alone do not prove correct small-taxi behavior.",
+    "Keep compact-taxi selection independent from collision immunity, and apply the project's existing key-press edge and toggle feedback rules."
+  ],
+  "reference_download": {
+    "authorized_by_user": true,
+    "manifest": "C:/C64/Source/Space_Taxi/Analysis/reference-downloads/crest22580-manifest.json",
+    "disk": "C:\\C64\\Source\\Space_Taxi\\Analysis\\reference-copies\\crest22580\\spacetaxi-onefiled.d64",
+    "disk_sha256": "00555a2b6c3e0a7f3286908a198764e40e7fd1898ec7074f3683af10fc87e372",
+    "existing_local_disk_sha256": "8d1cd137adc298c84d047f486059c82903c2e173ef73d05a47eca83abed7d7c7",
+    "official_matches_existing_local_disk": false,
+    "black_box_emulator_comparison": "Assigned separately to native_qualification; no foreign binary disassembly or sprite asset extraction."
+  },
+  "metadata_copy": {
+    "source": "C:\\C64\\Source\\Space_Taxi\\Analysis\\research\\creat-feature-notes.json",
+    "source_sha256": "326cde3e1c364c09cc39ad63e9b0242b7d2c60612ec4653a7ac70c97b3898216",
+    "scope": "Metadata-only research copy. Authorized isolated reference execution observes screens and inputs; no foreign game code, patch addresses, sprite assets or compressed payloads are inspected, extracted or reused. No disks, captures or game data are copied here."
+  }
+}

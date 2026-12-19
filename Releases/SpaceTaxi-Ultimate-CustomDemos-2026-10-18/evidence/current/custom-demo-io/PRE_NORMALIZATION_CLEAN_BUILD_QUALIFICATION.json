@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "producer_sha256": "929919718b28375042328a0f0ed7f0071ce2989357995d24d81a08dd27e8cfa4",
+  "command": "cmd /c Analysis\\custom-demo-io-20261018\\clean-build\\Build.cmd",
+  "exit_code": 0,
+  "scope": "Fresh directory containing only literal ASM, Build/Assemble/Run scripts and blank score seed; original D64, Python and Node are not build dependencies.",
+  "tools": {
+    "C:\\C64\\Tools\\64tass-1.60.3243\\64tass.exe": "46920377fde73464068556b1a60f6e3794707966f31d45936741e618f78384b5",
+    "C:\\C64\\Tools\\dali035-win_x64\\dali035.exe": "7845c0809abd05193f1dffab6e7ba665a39355a2946846571f955e20ac1bac4a",
+    "C:\\C64\\Tools\\GTK3VICE-3.10-win64\\bin\\c1541.exe": "34d627aa7733d57447bd89d93993c0dbf04054c0fb687ffe7c762bcfa3204aed"
+  },
+  "inputs": {
+    "Assemble.cmd": "29a311068b54199f3b62efe04fb2348f2b703bf7df434f3274b6c2656dac4848",
+    "Build.cmd": "6d63c2de816bf39ac68b4118d64774f574bfca46b11002afc524191cc95054f1",
+    "Run.cmd": "0cd6eb1f921799479cfee1d718ef01d233cee8694c376bfd92e6e5883e68ec3b",
+    "SpaceTaxi-Standalone.asm": "d8379ec5b685053d8ae44afecab4dcf7cf070c76518654b639c6463adae4a2b2",
+    "TAXI-HISCORES.prg": "80b8cfc8f8af9d5fd121ddafc79873afb48ff260b708015dc0567e1c775416e9",
+    "DocumentationReader\\Build.cmd": "644fdc82654b953e322a20c8da8ec60f439377e8d0af351fb3b2350e973e3057",
+    "DocumentationReader\\SpaceTaxi-Docs.asm": "74d2726318e11ff4a6834a642abd867df87e504e9fd3f550d2fcd166582f46bd"
+  },
+  "outputs": [
+    {
+      "candidate": "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\SpaceTaxi-Ultimate.prg",
+      "clean_output": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\clean-build\\build\\SpaceTaxi-Ultimate.prg",
+      "bytes": 63483,
+      "sha256": "a8b124881a1bb8f98bbcd26fe144665be21b6e14b3c7bf0c7912e45505413ef6",
+      "byte_identical": true
+    },
+    {
+      "candidate": "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\SpaceTaxi-Ultimate.dali.prg",
+      "clean_output": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\clean-build\\build\\SpaceTaxi-Ultimate.dali.prg",
+      "bytes": 40493,
+      "sha256": "c022d79cbba249024ca8c39070b5c5fcc040ff3f2b963142ec15cfb58f6e5ebc",
+      "byte_identical": true
+    },
+    {
+      "candidate": "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\SpaceTaxi-Ultimate.d64",
+      "clean_output": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\clean-build\\build\\SpaceTaxi-Ultimate.d64",
+      "bytes": 174848,
+      "sha256": "3cafa0bcbd3ba74cb4018f4b3ef0bc6b1b8e8f15cd15d936c0ac81e438538858",
+      "byte_identical": true
+    },
+    {
+      "candidate": "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\DocumentationReader\\build\\SpaceTaxi-Docs.prg",
+      "clean_output": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\clean-build\\DocumentationReader\\build\\SpaceTaxi-Docs.prg",
+      "bytes": 44936,
+      "sha256": "1a10504309da48370f2e4ea06e5aa935a2cbb1a2577b016163b4fdee7188c935",
+      "byte_identical": true
+    },
+    {
+      "candidate": "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\DocumentationReader\\build\\SpaceTaxi-Docs.dali.prg",
+      "clean_output": "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\clean-build\\DocumentationReader\\build\\SpaceTaxi-Docs.dali.prg",
+      "bytes": 12644,
+      "sha256": "74503acd1cc771fe44eedb8116032c9090feea6ee9139b1702473487f80bf1f2",
+      "byte_identical": true
+    }
+  ],
+  "previous_release_archive_unchanged": true,
+  "native_playthrough_claim": false
+}

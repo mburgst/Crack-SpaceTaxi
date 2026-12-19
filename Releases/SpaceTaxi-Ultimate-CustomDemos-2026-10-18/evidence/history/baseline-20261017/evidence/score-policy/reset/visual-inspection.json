@@ -1,0 +1,179 @@
+{
+  "status": "passed",
+  "scope": "Decoded native PNG verification and visual inspection clarification.",
+  "images": [
+    {
+      "path": "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\reset\\cold-menu-01\\cold-reloaded-empty-highscores.png",
+      "sha256": "1b4c14432127fd1c2b98df4e4f151552224875ec7c7eb98c8ebf97b800119301",
+      "distinct_colors": 6,
+      "palette_counts": [
+        [
+          62759,
+          [
+            115,
+            133,
+            255
+          ]
+        ],
+        [
+          55544,
+          [
+            126,
+            243,
+            214
+          ]
+        ],
+        [
+          38376,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          458,
+          [
+            44,
+            61,
+            236
+          ]
+        ],
+        [
+          110,
+          [
+            205,
+            205,
+            205
+          ]
+        ],
+        [
+          1,
+          [
+            175,
+            60,
+            88
+          ]
+        ]
+      ],
+      "accepted_as_visual_proof": true,
+      "observation": "Original THE IMMORTAL CABBIES UI, blank score/name rows, SHIFT header and return prompt. All three files byte-identical to the visually confirmed cold-menu capture."
+    },
+    {
+      "path": "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\reset\\tainted-menu-01\\cold-reloaded-empty-highscores.png",
+      "sha256": "1b4c14432127fd1c2b98df4e4f151552224875ec7c7eb98c8ebf97b800119301",
+      "distinct_colors": 6,
+      "palette_counts": [
+        [
+          62759,
+          [
+            115,
+            133,
+            255
+          ]
+        ],
+        [
+          55544,
+          [
+            126,
+            243,
+            214
+          ]
+        ],
+        [
+          38376,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          458,
+          [
+            44,
+            61,
+            236
+          ]
+        ],
+        [
+          110,
+          [
+            205,
+            205,
+            205
+          ]
+        ],
+        [
+          1,
+          [
+            175,
+            60,
+            88
+          ]
+        ]
+      ],
+      "accepted_as_visual_proof": true,
+      "observation": "Original THE IMMORTAL CABBIES UI, blank score/name rows, SHIFT header and return prompt. All three files byte-identical to the visually confirmed cold-menu capture."
+    },
+    {
+      "path": "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\reset\\tainted-original-01\\cold-reloaded-empty-highscores.png",
+      "sha256": "1b4c14432127fd1c2b98df4e4f151552224875ec7c7eb98c8ebf97b800119301",
+      "distinct_colors": 6,
+      "palette_counts": [
+        [
+          62759,
+          [
+            115,
+            133,
+            255
+          ]
+        ],
+        [
+          55544,
+          [
+            126,
+            243,
+            214
+          ]
+        ],
+        [
+          38376,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          458,
+          [
+            44,
+            61,
+            236
+          ]
+        ],
+        [
+          110,
+          [
+            205,
+            205,
+            205
+          ]
+        ],
+        [
+          1,
+          [
+            175,
+            60,
+            88
+          ]
+        ]
+      ],
+      "accepted_as_visual_proof": true,
+      "observation": "Original THE IMMORTAL CABBIES UI, blank score/name rows, SHIFT header and return prompt. All three files byte-identical to the visually confirmed cold-menu capture."
+    }
+  ],
+  "clarification": "The image-viewing tool displayed the duplicate tainted-menu image as black although actual native PNG bytes are identical to the good cold-menu image. No native capture or game display defect exists. Earlier provisional black-capture diagnosis and optional followup rationale are superseded by exact PNG hashes and decoded pixels.",
+  "no_original_capture_changed": true
+}

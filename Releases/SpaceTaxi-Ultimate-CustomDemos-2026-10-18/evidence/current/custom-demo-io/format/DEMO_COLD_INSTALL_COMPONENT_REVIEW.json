@@ -1,0 +1,273 @@
+{
+  "status": "passed",
+  "scope": "py65 cold score-read/install component with KERNAL stubs; actual IEC behavior is outside this report.",
+  "preflight": {
+    "bytes": 63483,
+    "sha256": "31b98c1d8d431e09c4a161c8fe1d4f4e7815dc403b7fbb028853f151d2b8f7cc"
+  },
+  "memory": {
+    "cold_score_reader": "033c..03b5",
+    "live_score_save_and_eligibility": "03b6..03fb",
+    "new_demo_runtime": "033c..03a8",
+    "untouched_gap": "03a9..03b5",
+    "cold_source": "0a00..0a7b",
+    "score_input_write_maximum": "09fd",
+    "old_score_install_source": "0915..09d4"
+  },
+  "case_count": 12,
+  "cases": [
+    {
+      "name": "no-boot-device",
+      "status": "passed",
+      "input_length": 0,
+      "device": 0,
+      "read_bytes": 0,
+      "valid": false,
+      "steps": 446,
+      "calls": 0,
+      "invariants": {
+        "runtime_exact_copy": true,
+        "live_score_save_intact": true,
+        "cold_installer_image_intact": true,
+        "sprite_pointers_preserved": true,
+        "stack_balanced": true,
+        "bounded_score_read": true,
+        "score_device": true,
+        "score_valid": true,
+        "score_table_matches": true
+      }
+    },
+    {
+      "name": "valid-score-file",
+      "status": "passed",
+      "input_length": 252,
+      "device": 8,
+      "read_bytes": 252,
+      "valid": true,
+      "steps": 3751,
+      "calls": 510,
+      "invariants": {
+        "runtime_exact_copy": true,
+        "live_score_save_intact": true,
+        "cold_installer_image_intact": true,
+        "sprite_pointers_preserved": true,
+        "stack_balanced": true,
+        "bounded_score_read": true,
+        "score_device": true,
+        "score_valid": true,
+        "score_table_matches": true
+      }
+    },
+    {
+      "name": "valid-device30",
+      "status": "passed",
+      "input_length": 252,
+      "device": 30,
+      "read_bytes": 252,
+      "valid": true,
+      "steps": 3751,
+      "calls": 510,
+      "invariants": {
+        "runtime_exact_copy": true,
+        "live_score_save_intact": true,
+        "cold_installer_image_intact": true,
+        "sprite_pointers_preserved": true,
+        "stack_balanced": true,
+        "bounded_score_read": true,
+        "score_device": true,
+        "score_valid": true,
+        "score_table_matches": true
+      }
+    },
+    {
+      "name": "invalid-device31",
+      "status": "passed",
+      "input_length": 252,
+      "device": 31,
+      "read_bytes": 0,
+      "valid": false,
+      "steps": 448,
+      "calls": 0,
+      "invariants": {
+        "runtime_exact_copy": true,
+        "live_score_save_intact": true,
+        "cold_installer_image_intact": true,
+        "sprite_pointers_preserved": true,
+        "stack_balanced": true,
+        "bounded_score_read": true,
+        "score_device": true,
+        "score_valid": true,
+        "score_table_matches": true
+      }
+    },
+    {
+      "name": "missing-file-open-error",
+      "status": "passed",
+      "input_length": 0,
+      "device": 8,
+      "read_bytes": 0,
+      "valid": false,
+      "steps": 469,
+      "calls": 5,
+      "invariants": {
+        "runtime_exact_copy": true,
+        "live_score_save_intact": true,
+        "cold_installer_image_intact": true,
+        "sprite_pointers_preserved": true,
+        "stack_balanced": true,
+        "bounded_score_read": true,
+        "score_device": true,
+        "score_valid": true,
+        "score_table_matches": true
+      }
+    },
+    {
+      "name": "missing-file-empty",
+      "status": "passed",
+      "input_length": 0,
+      "device": 8,
+      "read_bytes": 1,
+      "valid": false,
+      "steps": 484,
+      "calls": 8,
+      "invariants": {
+        "runtime_exact_copy": true,
+        "live_score_save_intact": true,
+        "cold_installer_image_intact": true,
+        "sprite_pointers_preserved": true,
+        "stack_balanced": true,
+        "bounded_score_read": true,
+        "score_device": true,
+        "score_valid": true,
+        "score_table_matches": true
+      }
+    },
+    {
+      "name": "bad-header",
+      "status": "passed",
+      "input_length": 252,
+      "device": 8,
+      "read_bytes": 252,
+      "valid": false,
+      "steps": 2749,
+      "calls": 510,
+      "invariants": {
+        "runtime_exact_copy": true,
+        "live_score_save_intact": true,
+        "cold_installer_image_intact": true,
+        "sprite_pointers_preserved": true,
+        "stack_balanced": true,
+        "bounded_score_read": true,
+        "score_device": true,
+        "score_valid": true,
+        "score_table_matches": true
+      }
+    },
+    {
+      "name": "short251-bytes",
+      "status": "passed",
+      "input_length": 251,
+      "device": 8,
+      "read_bytes": 251,
+      "valid": false,
+      "steps": 2734,
+      "calls": 508,
+      "invariants": {
+        "runtime_exact_copy": true,
+        "live_score_save_intact": true,
+        "cold_installer_image_intact": true,
+        "sprite_pointers_preserved": true,
+        "stack_balanced": true,
+        "bounded_score_read": true,
+        "score_device": true,
+        "score_valid": true,
+        "score_table_matches": true
+      }
+    },
+    {
+      "name": "overlong253-bytes",
+      "status": "passed",
+      "input_length": 253,
+      "device": 8,
+      "read_bytes": 252,
+      "valid": false,
+      "steps": 2743,
+      "calls": 510,
+      "invariants": {
+        "runtime_exact_copy": true,
+        "live_score_save_intact": true,
+        "cold_installer_image_intact": true,
+        "sprite_pointers_preserved": true,
+        "stack_balanced": true,
+        "bounded_score_read": true,
+        "score_device": true,
+        "score_valid": true,
+        "score_table_matches": true
+      }
+    },
+    {
+      "name": "open-failure",
+      "status": "passed",
+      "input_length": 252,
+      "device": 8,
+      "read_bytes": 0,
+      "valid": false,
+      "steps": 469,
+      "calls": 5,
+      "invariants": {
+        "runtime_exact_copy": true,
+        "live_score_save_intact": true,
+        "cold_installer_image_intact": true,
+        "sprite_pointers_preserved": true,
+        "stack_balanced": true,
+        "bounded_score_read": true,
+        "score_device": true,
+        "score_valid": true,
+        "score_table_matches": true
+      }
+    },
+    {
+      "name": "chkin-failure",
+      "status": "passed",
+      "input_length": 252,
+      "device": 8,
+      "read_bytes": 0,
+      "valid": false,
+      "steps": 473,
+      "calls": 6,
+      "invariants": {
+        "runtime_exact_copy": true,
+        "live_score_save_intact": true,
+        "cold_installer_image_intact": true,
+        "sprite_pointers_preserved": true,
+        "stack_balanced": true,
+        "bounded_score_read": true,
+        "score_device": true,
+        "score_valid": true,
+        "score_table_matches": true
+      }
+    },
+    {
+      "name": "serial-read-failure",
+      "status": "passed",
+      "input_length": 252,
+      "device": 8,
+      "read_bytes": 110,
+      "valid": false,
+      "steps": 1463,
+      "calls": 226,
+      "invariants": {
+        "runtime_exact_copy": true,
+        "live_score_save_intact": true,
+        "cold_installer_image_intact": true,
+        "sprite_pointers_preserved": true,
+        "stack_balanced": true,
+        "bounded_score_read": true,
+        "score_device": true,
+        "score_valid": true,
+        "score_table_matches": true
+      }
+    }
+  ],
+  "conclusion": "Cold score read returns before demo-helper bytes overwrite dead ScoreLoad; all70 live score SAVE/eligibility bytes remain intact. First resident demo occurs only after this copy by hookorder5eb6/5eb9."
+}

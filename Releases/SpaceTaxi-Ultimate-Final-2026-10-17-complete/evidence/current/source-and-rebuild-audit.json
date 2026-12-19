@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "scope": "Read-only source, original asset, literal rebuild and rollback verification.",
+  "candidate_sha256": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+  "d64_sha256": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+  "literal_source_sha256": "8bac6cded5c5924901adbfa155427f63b199f4432ad12592b0d2198f56612222",
+  "literal_rebuild_byte_exact": true,
+  "original_and_WIP_files_unchanged": 665,
+  "rollback_and_reader_unchanged": {
+    "UltimateDiskEdition/build/SpaceTaxi-Ultimate.dali.prg": "af72bdc61ecee981282f5873f232d10826a5f0f49cce926cfbba3c1e964150ce",
+    "UltimateDiskEdition/build/SpaceTaxi-Ultimate.d64": "8559b4c67e43560ae8eaa2ccc7f79182af60676bdba211a7d874b77e08417ea8",
+    "UltimateDiskEdition/SpaceTaxi-Standalone.asm": "69bed9f0cd9dbb31e8843222c2840b500e8e6e8a70ef790efbf99df3d8abda68",
+    "SpaceTaxi-UltimateDiskEdition-full-playthrough-qualified-source-release.zip": "ea390580c583642620ebf8852de2cd20b26567c19abbd246160989e0c8b28706",
+    "SpaceTaxi-UltimateDiskEdition-source-release.zip": "10f9b7826811dad149e2f2c50f2d1cab7b4a9f21240e3c136a53e036155155d9",
+    "DocumentationReader/build/SpaceTaxi-Docs.dali.prg": "1763e4f8d328a01ba1f1794b7d2507c8b0d8b604cdee3b9e1658eadfd9eb44a9"
+  },
+  "original_compressed_asset_streams_unchanged": 39,
+  "all25_level_payloads_unchanged": [
+    {
+      "module": "a",
+      "sha256": "3ff3fa70e073c63a6fddbc68985ff268698975d00bd13bcb4bb021f72338df71"
+    },
+    {
+      "module": "b",
+      "sha256": "3074122838a6b6f4f4d279590ce09d2bf43e1ca986789c20a0590d955e231a60"
+    },
+    {
+      "module": "c",
+      "sha256": "87314bfcfaaef24b85509e9d8481f25de7920eedd56afcbf649cfff8c0a6d4b0"
+    },
+    {
+      "module": "d",
+      "sha256": "c4bac464883d1517ac49fa2ff6df4c6a499873b49bbef485e9b9ca42319f6f92"
+    },
+    {
+      "module": "e",
+      "sha256": "78116a68697eb5f783c458c3982737011417caa583e9be56070fad62c7c0e066"
+    },
+    {
+      "module": "f",
+      "sha256": "f107ff88916a73434e17c59896169a30fcfc10fbd9e41a34b1de026302257d23"
+    },
+    {
+      "module": "g",
+      "sha256": "4082f2148b4561da660372cf46f9c29d93724ec1b2dc3237d88a4f0287e7078d"
+    },
+    {
+      "module": "h",
+      "sha256": "35f1f631c434ec8c3ef1fc479e63c3c987a4026f279e6439824e918be835e310"
+    },
+    {
+      "module": "i",
+      "sha256": "6cf35fdb325a64c6dbc4b8eaca8f96cae1ac50406e306b0b43583db542290d30"
+    },
+    {
+      "module": "j",
+      "sha256": "8310d4798354ea9e80d9d459d6e54ede4cb64cd05c98b356e3c5c9913be98d63"
+    },
+    {
+      "module": "k",
+      "sha256": "2abac8206420ea34b1f93f220fd29db76d134a07385d0c714a8020d7d7078ef6"
+    },
+    {
+      "module": "l",
+      "sha256": "75e0236abf43cca3322ff7a8e83b03d8886c01b076a67f5b52f2f33fbf861db7"
+    },
+    {
+      "module": "m",
+      "sha256": "f3e380c0a3a222cde0ed17a8bce99db3815d34ba59a138c8eb0b8b131001f2ea"
+    },
+    {
+      "module": "n",
+      "sha256": "2aa66baaf0c0af07c8667f0f25aeaaf4d744ea5c5acf199eb54f7a30d1824153"
+    },
+    {
+      "module": "o",
+      "sha256": "41a9130e151e0495b5bef40ef72f10c75d49857ee4240dd2b7cb6fd1b752060f"
+    },
+    {
+      "module": "p",
+      "sha256": "b2af6e661e7d2c130df08f8ebfb348d5c1e63a2a54d63d380a69e26e9660ae47"
+    },
+    {
+      "module": "q",
+      "sha256": "90613fd1ae5fd27f4c02b4aa240b935cc6ec33666218a825236ebc922c3868c8"
+    },
+    {
+      "module": "r",
+      "sha256": "f1c205108f356532945f9d9b12b89bf499f059770e55eb3739929466b35a8c52"
+    },
+    {
+      "module": "s",
+      "sha256": "f7aaabd4066b56db9b7175416a624679f38f743c443253b79c87e0f3d34fad21"
+    },
+    {
+      "module": "t",
+      "sha256": "0c9a1b2ada8136c7ca2aff7d755214ce7dfe806d36ae77460cde85862884ea99"
+    },
+    {
+      "module": "u",
+      "sha256": "9107f6622291ef08b6e70e47e8fd99d4ab6cc6996df61cdafde4970b6e178e32"
+    },
+    {
+      "module": "v",
+      "sha256": "449735b064733716c33b82d5d0409223c1cd898cf8e202c7ab4e7eac13111908"
+    },
+    {
+      "module": "w",
+      "sha256": "1f16ce7c221742acfd9cbdf0c8a002281f03ecb9d0eb1d5648207b54411c6638"
+    },
+    {
+      "module": "x",
+      "sha256": "d2407970c7e452a53fec24fd55edf83c4d035c0fc0be4b11183a1b5f08ac6619"
+    },
+    {
+      "module": "y",
+      "sha256": "2e69b5948b29891b06016a2a120d30ae7b51d14fd5b28d9691d00abfa498a18f"
+    }
+  ],
+  "gameplay_trainer_score_loader_sources_unchanged": true,
+  "startup_routing_bytes": 40,
+  "reclaimed_original_error_text_range": [
+    24111,
+    24201
+  ],
+  "packed_bytes": 40010,
+  "packed_bytes_saved_vs_rollback": 21,
+  "scope_limit": "Startup successor qualification; old af72 full25 run is not asserted for this new PRG.",
+  "producer_sha256": "009820fce52eaf9fe5b482da464cf0b794c2c8498c4868d83c56fc95aa073c1a"
+}

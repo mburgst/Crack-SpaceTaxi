@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "scope": "Separate independent C64 documentation reader; no game runtime changes.",
+  "topics": 10,
+  "body_lines": 791,
+  "screen_geometry": "40 columns; 38-column body with margins; 20 body rows",
+  "native_receipts": [
+    {
+      "name": "native-reader-current-packed",
+      "path": "Analysis\\docs-reader-20261016\\native-reader-current-packed\\qualification.json",
+      "sha256": "3c6fb6ac7094a64e442db42fd7c8912766515844edbb24592cec5533608ad199",
+      "status": "passed",
+      "screens": 109,
+      "matrix_roundtrips": 218,
+      "required_topics": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "required_body_lines": 791,
+      "exit_key": "Q",
+      "owned_pid": 14728,
+      "normal_owned_process_close": true,
+      "lifecycle_path": "Analysis\\docs-reader-20261016\\native-reader-current-packed\\vice.lifecycle.jsonl",
+      "lifecycle_sha256": "2d733bf3254e887661dbb8b2d4503343ef5be2dde4381a985e208e59069eb002"
+    },
+    {
+      "name": "native-reader-current-raw-score-disk",
+      "path": "Analysis\\docs-reader-20261016\\native-reader-current-raw-score-disk\\qualification.json",
+      "sha256": "0c14d8e759f377822d9db16a5bfcd2acbe025096195210ed71abf260c9f29b97",
+      "status": "passed",
+      "screens": 33,
+      "matrix_roundtrips": 66,
+      "required_topics": [
+        5,
+        6
+      ],
+      "required_body_lines": 154,
+      "exit_key": "STOP",
+      "owned_pid": 2556,
+      "normal_owned_process_close": true,
+      "lifecycle_path": "Analysis\\docs-reader-20261016\\native-reader-current-raw-score-disk\\vice.lifecycle.jsonl",
+      "lifecycle_sha256": "2e37ae1591b0adca623dfe6d47a982510d86bce3dedc8fc32314ea4bcad1f0db"
+    }
+  ],
+  "literal_reproduction": {
+    "path": "Analysis\\docs-reader-20261016\\literal-reproduction-scorefilename\\qualification.json",
+    "sha256": "9efdebd7b4930864911b4ed4f0e93afa4355e49e00d9b62a57ca301411cab3d2"
+  },
+  "files": [
+    {
+      "path": "SpaceTaxi-Docs.asm",
+      "bytes": 200631,
+      "sha256": "e7af690ee432ab58153e86e93636bf56c1a556c72858d4a339a0284ee2341da5"
+    },
+    {
+      "path": "Build.cmd",
+      "bytes": 655,
+      "sha256": "644fdc82654b953e322a20c8da8ec60f439377e8d0af351fb3b2350e973e3057"
+    },
+    {
+      "path": "reader-engine.asm",
+      "bytes": 5906,
+      "sha256": "4733f9d5660bc32a536128fddd43692bf63750c76fa57f71014aebace200e364"
+    },
+    {
+      "path": "generate_reader.py",
+      "bytes": 23858,
+      "sha256": "86081c3077a516d8a58f2815dacd05eb3ef9b41adbba5fc55d60b8bb8f403051"
+    },
+    {
+      "path": "DOCUMENTS.txt",
+      "bytes": 22673,
+      "sha256": "9953ec8dbef4037f427d299d7ff4b2b73ed7d2407544b11a03813c88301c334f"
+    },
+    {
+      "path": "Original-Instructions.txt",
+      "bytes": 1147,
+      "sha256": "49a454619482002d69785e9f139f0a2150de2ef58d84663d49dea868b8ef5fc3"
+    },
+    {
+      "path": "documents.json",
+      "bytes": 22703,
+      "sha256": "87100ff53c36d69cf5c346e9c8f90c7e5b753639b6852e2c508a5f8b1b742382"
+    },
+    {
+      "path": "source-bindings.json",
+      "bytes": 2628,
+      "sha256": "7360c348a252559e21c640b1a0795fdbe4a3afb37ab390f1d6178313977d0833"
+    },
+    {
+      "path": "PROVENANCE.txt",
+      "bytes": 5197,
+      "sha256": "e67997ae5df8b57966aa4262d4c7129773e05b6ab650fd8b9a729984571faf20"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 4330,
+      "sha256": "03a55cb480e97f6e59765aef4452ae749b417982732420565f2606d4d0316362"
+    },
+    {
+      "path": "build/SpaceTaxi-Docs.prg",
+      "bytes": 40376,
+      "sha256": "097e12234bbe3cf9525344925e95dc536dde931b25d4e9c742b51242667a7d82"
+    },
+    {
+      "path": "build/SpaceTaxi-Docs.dali.prg",
+      "bytes": 11280,
+      "sha256": "1763e4f8d328a01ba1f1794b7d2507c8b0d8b604cdee3b9e1658eadfd9eb44a9"
+    },
+    {
+      "path": "build/SpaceTaxi-Docs.labels",
+      "bytes": 1509,
+      "sha256": "55417949c21140c5613a783d1379f9ad1b986ed6a458df60f7847c5562768d74"
+    }
+  ],
+  "reference_directory_metadata": {
+    "path": "Analysis\\docs-reader-20261016\\reference-directory-metadata.json",
+    "sha256": "880262e127ae7cdaaf479ecdde8d30328f7f7ebdd8da43a2c85b8ad7878022f3",
+    "foreign_file_contents_examined": false
+  },
+  "actual_final_D64_reader_load": {
+    "path": "UltimateDiskEdition\\build\\SpaceTaxi-Ultimate.reader-disk-qualification.json",
+    "sha256": "2278bf5c188c872f5fcc70f28230c641d10f05cbb4c142011445d35766fe4614",
+    "disk_sha256": "8559b4c67e43560ae8eaa2ccc7f79182af60676bdba211a7d874b77e08417ea8",
+    "true1541_disk_LOAD_RUN_passed": true,
+    "navigation_1000_cell_states": 33
+  },
+  "foreign_implementation_or_asset_build_inputs": [],
+  "physical_C64_hardware_test": false,
+  "historical_prototype_note": "native-reader-01 exposed Dali SFX caller-stack dependent RTS exit; corrected to BASIC warm start. Earlier receipts remain historical.",
+  "producer_sha256": "80ff6d64c36031e1c1b89e421442b79bcebd752414e268e542e24f31c438d726"
+}

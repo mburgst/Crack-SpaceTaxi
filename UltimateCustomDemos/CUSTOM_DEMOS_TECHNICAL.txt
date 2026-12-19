@@ -1,0 +1,99 @@
+OPTIONAL CUSTOM DEMOS - ORIGINAL-ONLY IMPLEMENTATION
+18 October 2026
+
+Source and entry points
+-----------------------
+SpaceTaxi-Standalone.asm is the complete literal assembly source. The modular
+successor is UltimateCustomDemos; UltimateStartupMenu and the accepted release
+ZIP remain rollback points. tools/build_original.mjs verifies the supplied
+original disk/exports, regenerates the original-derived source and Dali streams,
+and exports the equivalent standalone ASM. No other release supplies code or
+assets. The release Build.cmd needs only literal ASM, 64tass, Dali and c1541.
+
+Original hooks:
+  $48F8 -> DemoPlaybackFrame ($7111), before original pair decoding at $48FD
+  $4924 -> RecordingFrame ($7033), before original recorder at $492C
+  $4962 -> DemoIO operation1, then original recording cleanup at $498C
+  $5EB6 -> ScoreColdLoad ($0A00), cold score read and helper installation
+  $5EB9 -> StartupFixedResident, after the helpers are installed
+  $621F -> MemoryLoadLevel ($6F55), resident game assets and optional demos
+  setup RESET DEMO FILES -> DemoIO operation2, then original flag/counter reset
+
+The recorder normalizes CIA input with AND#$1F / ORA#$80 at $703C. The unused
+upper port bits can otherwise vary with keyboard scanning, e.g. raw$E9 means
+the same joystick controls as canonical$89. Once the pointer reaches $1600,
+the recorder returns neutral input and stops appending. Its last complete
+pair ends at $1601; the first persistent packed asset is at $1604.
+
+Memory lifetimes
+----------------
+ScoreInstall first copies the original-derived192-byte score core to the
+cassette buffer $033C..$03FB. The cold reader uses $0902..$09FD as bounded
+staging. ScoreColdLoad calls that reader once, then copies109 bytes from its
+dead-after-startup image $0A0F..$0A7B over $033C..$03A8. The live score SAVE,
+mark-used and reset routines at $03B6..$03FB remain byte-for-byte unchanged.
+
+After installation, $033C is DemoIO, not a callable score reader. Both names
+appear at that address in the labels because they belong to different startup
+phases. Never call ScoreLoad after the cold installation has completed.
+
+Runtime state:
+  $0361 DemoOperation:0 read,1 save,2 scratch the four custom names
+  $0362 DemoReadValid:1 only after a completely validated read
+  $0363 DemoStatus:last read status or SAVE error/status (diagnostic only)
+  $0364/$0365 DemoEnd:exclusive payload end for the current demo
+  $0366 DemoStageIO:bank-safe gather of eight immutable Dali fragments
+  $7083 ScoreDevice:captured boot device8..30;0 disables optional I/O
+
+The gathered compressed I/O code occupies $0600..$076F and expands to
+$0400..$05B5. Only after decompression consumes that source is $0700..$07F7
+reused to save zero page$02..$F9. Zero page$FA..$FF is saved on the CPU stack.
+Sprite pointers $07F8..$07FF stay intact. The overlay temporarily banks in
+KERNAL/I/O, substitutes the normal KERNAL IRQ vector for the music IRQ, and
+restores zero page, IRQ, flags, bank and display state before returning.
+
+D011 bit7 reads the LIVE raster MSB; it does not read the programmed raster
+compare MSB. The overlay masks that bit before saving/restoring D011, retaining
+the original compare at line252. Restoring the sampled high bit could select
+line508, outside PAL, and freeze the original $404B raster wait.
+
+Screen RAM is temporary only at these boundaries. The original caller of
+MemoryLoadLevel rebuilds the scene; recording completion redraws the title;
+the setup utility returns through the original menu/display path.
+
+Files and bounded playback
+--------------------------
+The four optional names are TAXI-DEMO-H/M/S/T. The boot device is used through
+ordinary KERNAL OPEN/CHRIN/CLOSE and SAVE, without drive code or a fastloader.
+Missing files/devices and failed I/O return to the original engine. Levels,
+sprites, speech, music and all four original demos remain resident.
+
+A file has PRG header$02,$09 and2..3328 payload bytes: complete pairs of
+canonical control$80..$9F and duration1..200. Reads are sequential and bounded
+before each store. Header errors, odd/truncated pairs, invalid values, serial
+errors and oversized streams cause an embedded fallback. EOI must occur on
+a completed pair. A complete valid prefix of a failed replacement is safe
+but cannot be distinguished from an intentionally short recording; this
+original format has no checksum or declared total length.
+
+SAVE uses the recorder's last-pair pointer plus2 as its exclusive end. The
+original SAVE used plus3 and included one unrelated trailing byte. The four
+embedded original PRGs remain intact, with playback bounded to their complete
+pairs: H$0A50, M$0A2A, S$0A78 and T$0B36. Custom DemoEnd comes from validated
+EOF. When the pointer reaches the bound, the guard uses the original death
+dispatcher ($7164=3,$7165=1), which unwinds its own frame and returns to title.
+It never jumps out of a nested frame with an unbalanced CPU stack.
+
+RESET DEMO FILES sends four exact DOS scratch names, then clears the original
+record-mode flag and unlock counters. Failed scratch commands are harmless;
+files that remain can still be loaded. Standard @: replacement is not atomic.
+Highscore taint and reset policy are independent of demo persistence.
+
+Qualification
+-------------
+CUSTOM_DEMO_IO_QUALIFICATION describes the native VICE cases and exact hashes.
+The97 CPU-model cases additionally cover all256 raw input bytes, both live
+D011 raster-MSB states, cold reader failures, full buffers, actual Dali
+decompression of all39 original streams and overlay memory lifetimes.
+Native screenshots are instruction-boundary diagnostics. Host acceleration
+does not constitute a display-cadence or physical C64/sd2iec timing claim.

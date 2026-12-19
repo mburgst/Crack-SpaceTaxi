@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "reachable_instruction_count": 4389,
+  "direct_control_edges_into_replacement_spans": [],
+  "false_label": "j_5647 is an operand alias in disassembled screen-selector data at 527F; it is not a reachable CPU entry",
+  "roots": [
+    16384,
+    16387,
+    16390,
+    16393,
+    16396,
+    16399,
+    16402,
+    16405,
+    16408,
+    16411,
+    16414,
+    16417,
+    16420,
+    16423,
+    16426,
+    16429,
+    16432,
+    16435,
+    24252
+  ]
+}

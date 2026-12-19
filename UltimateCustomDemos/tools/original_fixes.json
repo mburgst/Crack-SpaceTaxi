@@ -1,0 +1,49 @@
+{
+  "provenance": "Derived independently from supplied original engine and SID register behavior. No Nostalgia code or assets reused.",
+  "fixes": [
+    {
+      "id": "sid-reset-volume-click",
+      "reason": "The original reset clears master volume for 93 CPU cycles before restoring 15, producing a measured audio spike. Clear only writable non-volume SID registers while preserving final X=29.",
+      "patches": [
+        {
+          "address": 16543,
+          "expected_hex": "A200",
+          "replacement_hex": "A205",
+          "asm": "ldx #$05 ; preserve final X=$1D while avoiding volume reset"
+        },
+        {
+          "address": 16545,
+          "expected_hex": "A01D",
+          "replacement_hex": "A018",
+          "asm": "ldy #$18 ; clear the 24 writable non-volume SID registers"
+        },
+        {
+          "address": 16547,
+          "expected_hex": "9D00D4",
+          "replacement_hex": "9DFBD3",
+          "asm": "sta $d3fb,x ; X=5..28 addresses $D400..$D417"
+        }
+      ],
+      "cpu_proof": "../Analysis/independent-bugfix-20261012/reset-inplace-cpu.json",
+      "native_audio_proof": "../Analysis/independent-bugfix-20261012/original-audio/config-and-reset-diagnostic.json"
+    },
+    {
+      "id": "automatic-8580-original-speech-gain",
+      "problem": "Original filter-routed pulse speech is substantially weaker on8580.",
+      "implementation": "New96B cold-start adapter recognizes exactOSC3 pair02/0A and changes only original9813 sustain60toF0 before originalA4 freshgate; default6581/unknown uses original60. No extra voice or waveform/sample/timing changes.",
+      "source": "sidfix.asm",
+      "patches": [],
+      "runtime_patch": {
+        "address": 38931,
+        "expected_hex": "60",
+        "replacement_hex": "f0",
+        "only_if": "strict8580 OSC3 latency pair"
+      },
+      "evidence": "tests/evidence/final-audio/qualification.json",
+      "limitations": [
+        "Coldstartup only; requires no pre-existing spriteDMA.",
+        "Native model tests are not physicalSID qualification."
+      ]
+    }
+  ]
+}

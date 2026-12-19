@@ -1,0 +1,57 @@
+SPACE TAXI - FRESH RELEASE EXTRACTION AND FULL PLAYTHROUGH
+Verified: 2026-10-17T13:45:23.677342+00:00
+Result: PASSED
+
+The final release ZIP was extracted into a new clean folder. All 223 packaged
+files were checked against the ZIP and remained unchanged after building.
+The packaged Build.cmd completed with exit code 0 using installed 64tass,
+Dali and c1541. Newly built game, documentation reader and D64 outputs match
+the release hashes. No existing game build directory was reused.
+
+Fresh extraction: C:\C64\Source\Space_Taxi\Analysis\extracted-release-playthrough-20261017\clean extraction\SpaceTaxi-Ultimate-Final-2026-10-17
+Rebuilt D64: C:\C64\Source\Space_Taxi\Analysis\extracted-release-playthrough-20261017\clean extraction\SpaceTaxi-Ultimate-Final-2026-10-17\build\SpaceTaxi-Ultimate.d64
+Clean D64 SHA256: 6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237
+Release ZIP SHA256: 6a89afb00c73618f7afd6f1a9e6563c2eb235350ad41b8b310e533fe80eac917
+
+A writable copy of that newly rebuilt D64 completed all 25 levels in native
+PAL VICE 3.10, including the naturally unlocked Mystery level and original
+ending, then returned through original name entry to the animated title.
+Sequence: QOIAXEWMCFLGVNBPKDJSRUHTY
+Native observations: 88,099. Independent comparisons: 3,435,861.
+Native run elapsed time: 1260.38 seconds.
+
+Input consisted of recorded ordinary joystick actions, produced anew by the
+native game. No cheats, skips, game RAM/code/register/GETIN writes or gameplay
+snapshot restores were used. Official emulator keyboard-buffer startup was
+limited to BASIC LOAD/RUN; name entry used the physical CIA keyboard matrix.
+
+Earned highscore: CODEX - $1032.82 - Shift 4.
+The game performed its original Mystery unlock metadata SAVE and its earned
+highscore SAVE after the ending. A new VICE process loaded all 250 score bytes
+from the played disk through true 1541 emulation with device traps disabled.
+A third new VICE process visibly displayed the exact earned name, score and
+shift in the original highscore screen. The cold startup trainer menu also
+matched all 1,000 expected screen and color cells.
+
+Both pristine and played D64 BAM/file chains are valid. Game and documentation
+payloads remained unchanged; the working disk retains the earned score.
+Played disk: Analysis\extracted-release-playthrough-20261017\full-d64-01\SpaceTaxi-Ultimate-played.d64
+Played disk SHA256: ace35377cbb1aa5ce5cd4bf2e755add74677ee554b2f992cb7035c7a91c1f5de
+
+Independent extraction/build and full-playthrough audits passed. No game or
+release changes were required. The original ZIP and clean rebuilt D64 remain
+unchanged. All three owned VICE processes acknowledged normal QUIT and exited
+with code 0; no forced termination was used. The monitor stayed hidden.
+Final process check: no x64sc processes remain.
+
+Evidence:
+- extraction-and-build.json and fresh-extracted-build.log
+- independent-extraction-build-audit.json
+- full-d64-01/qualification.json and independent-audit.json
+- saved-score-ui/native-01/qualification.json
+- saved-score-ui/native-01/reloaded-highscores-stable.png
+
+This report covers the fresh extraction and full playthrough requested here.
+It does not claim a new trainer-effects/reset matrix run. The package retains
+the separately qualified trainer and score-policy evidence from earlier runs.
+Qualification is for the stated emulator; physical hardware was not tested.

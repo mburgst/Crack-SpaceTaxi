@@ -1,0 +1,17 @@
+CURRENT QUALIFICATION SCOPE
+
+This c77d startup successor has direct native startup, menu, title, four
+attract demos, enabled/disabled hotkeys, later-game menu, ending-preview
+return and true 1541 D64 boot regression checks. All owned sessions
+closed normally with hidden windows and monitors. See root reports.
+
+The prior af72 game completed a full 25-level playthrough, secret level,
+ending and score persistence check. That remains historical evidence for
+the unchanged UltimateDiskEdition rollback, not a new full playthrough
+of this c77d executable. No af72 reports are bundled as current proof.
+
+Native helper scripts are producer evidence, retained with their exact
+workspace paths/import assumptions; the archive promises the standalone
+two-input game build and separate two-input reader build. The unchanged
+reader predates this startup-flow change; root README/TRAINER_OPTIONS
+describe the current automatic trainer-menu entry.

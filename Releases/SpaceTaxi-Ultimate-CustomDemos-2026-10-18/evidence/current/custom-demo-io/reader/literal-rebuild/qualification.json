@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "inputs": [
+    "SpaceTaxi-Docs.asm",
+    "Build.cmd"
+  ],
+  "requires_python": false,
+  "requires_original_disk": false,
+  "files": {
+    "SpaceTaxi-Docs.prg": {
+      "bytes": 44936,
+      "sha256": "1a10504309da48370f2e4ea06e5aa935a2cbb1a2577b016163b4fdee7188c935",
+      "byte_identical": true
+    },
+    "SpaceTaxi-Docs.dali.prg": {
+      "bytes": 12644,
+      "sha256": "74503acd1cc771fe44eedb8116032c9090feea6ee9139b1702473487f80bf1f2",
+      "byte_identical": true
+    }
+  }
+}

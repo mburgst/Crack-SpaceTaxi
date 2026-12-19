@@ -1,0 +1,229 @@
+{
+  "date": "2026-10-12",
+  "status": "completed",
+  "scope": "Two bounded authorized black-box input/output cases for the Nostalgia2004 V1 public8580 option. No foreign game-code/art/patch locations examined or reused. Two successful cases and one explicitly retained failed menu-navigation diagnostic.",
+  "emulator": "C:/C64/Tools/GTK3VICE-3.10-win64/bin/x64sc.exe",
+  "sid_engine_model": 257,
+  "sid_model": "8580",
+  "host_audio_playback": false,
+  "backend": "Primary WAV, normal100%speed, warp disabled; mono44100Hz16-bitPCM. Driver finalized through SoundDeviceName=dummy before ownVICE closure.",
+  "confirmed_behavior": [
+    "OFF menu shows NO8580, ON menu shows YES8580",
+    "Both successful cases reach original title, one-cabbie selection, Morning shift, and active Short-N-Sweet gameplay with visible HEY,TAXI! caption",
+    "Both official sourceD64 hashes unchanged; each runtime uses an isolated disk copy; ownVICE processes closed"
+  ],
+  "inputs": "Identical main game setup and70 successive original-known$5F40 loop checkpoint visits, with one extra RETURN inON case to toggle initialSIDrow before12DOWN andSTART. V1 Return stays on same row, contrary to later trainer UI.",
+  "cases": [
+    {
+      "label": "8580 option OFF",
+      "run": "v1-8580-off",
+      "wav": "v1-8580-off/reference-audio.wav",
+      "whole": {
+        "format": 1,
+        "channels": 1,
+        "rate": 44100,
+        "align": 2,
+        "bits": 16,
+        "bytes": 2011180,
+        "frames": 1005568,
+        "duration_seconds": 22.801995464852606,
+        "measured_seconds": 22.801995464852606,
+        "peak": 9337,
+        "rms": 848.669616507549,
+        "sha256": "945c0d1ce905d8ef827c2daadb4c67b5c4034b866816c3ad920e9a578f4c50b5"
+      },
+      "last2seconds": {
+        "format": 1,
+        "channels": 1,
+        "rate": 44100,
+        "align": 2,
+        "bits": 16,
+        "bytes": 2011180,
+        "frames": 1005568,
+        "duration_seconds": 22.801995464852606,
+        "measured_seconds": 2,
+        "peak": 772,
+        "rms": 161.98257342371903,
+        "sha256": "945c0d1ce905d8ef827c2daadb4c67b5c4034b866816c3ad920e9a578f4c50b5",
+        "mean": 0.3787641723356009,
+        "centered_rms": 161.98213059060643
+      },
+      "evidence": {
+        "folder": "C:/C64/Source/Space_Taxi/Analysis/reference-runs/close-20261012/v1-v2/v1-8580-off",
+        "status": "completed",
+        "source_disk": "C:\\C64\\Source\\Space_Taxi\\Analysis\\reference-copies\\nostalgia16458\\176_SpaceTaxi_1984_Muse.d64",
+        "source_sha256": "f9b8b59a291a2920c1aa00c3ec9f605bb70deb909fa02dc217a42ed1c6c4cb75",
+        "source_unchanged": true,
+        "runtime_disk_sha256": "f9b8b59a291a2920c1aa00c3ec9f605bb70deb909fa02dc217a42ed1c6c4cb75",
+        "command_line": [
+          "C:\\C64\\Tools\\GTK3VICE-3.10-win64\\bin\\x64sc.exe",
+          "-default",
+          "-pal",
+          "+warp",
+          "-speed",
+          "100",
+          "-sidenginemodel",
+          "257",
+          "-sound",
+          "-sounddev",
+          "wav",
+          "-soundarg",
+          "Analysis\\reference-runs\\close-20261012\\v1-v2\\v1-8580-off\\reference-audio.wav",
+          "-soundoutput",
+          "1",
+          "-soundrate",
+          "44100",
+          "-VICIIborders",
+          "1",
+          "-drive8type",
+          "0",
+          "-autostartprgmode",
+          "1",
+          "-binarymonitor",
+          "-binarymonitoraddress",
+          "ip4://127.0.0.1:60108"
+        ],
+        "commands_completed": 179,
+        "captures": [
+          {
+            "file": "01-trainer-8580-off.png",
+            "sha256": "3b3cb1db1f14450a1cd89889379ee5157975038069a4cf46fc4cdd1c3cef023c"
+          },
+          {
+            "file": "02-original-title.png",
+            "sha256": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533"
+          },
+          {
+            "file": "03-one-cabbie.png",
+            "sha256": "16c0870eafa5d6e171572db2043eaef695f27e7e134f2e6c5cd9e0d63c2941d1"
+          },
+          {
+            "file": "04-morning-shift.png",
+            "sha256": "b371fe65e5379eb519bbaa4dc77e44828ee92160264f03ab371b1a7e03663624"
+          },
+          {
+            "file": "05-game-loop-entry.png",
+            "sha256": "e0a06835de6d593ce5b0fd23410b12f97b996e8ce2e8a18c4d7dd3ac5e6555cd"
+          },
+          {
+            "file": "06-live-hey-taxi.png",
+            "sha256": "dba016889e9007289ed40266671042d3c12d4ec0e84191e1a369d28b47ac36e2"
+          }
+        ],
+        "transcript": "C:/C64/Source/Space_Taxi/Analysis/reference-runs/close-20261012/v1-v2/v1-8580-off/commands.jsonl"
+      }
+    },
+    {
+      "label": "8580 option ON",
+      "run": "v1-8580-on-corrected",
+      "wav": "v1-8580-on-corrected/reference-audio.wav",
+      "whole": {
+        "format": 1,
+        "channels": 1,
+        "rate": 44100,
+        "align": 2,
+        "bits": 16,
+        "bytes": 2026284,
+        "frames": 1013120,
+        "duration_seconds": 22.97324263038549,
+        "measured_seconds": 22.97324263038549,
+        "peak": 8950,
+        "rms": 873.8187020003473,
+        "sha256": "5c9388fe6ad1e574d7934a68d1b13be433d934ee0e802ffc9256e0d8b28099b8"
+      },
+      "last2seconds": {
+        "format": 1,
+        "channels": 1,
+        "rate": 44100,
+        "align": 2,
+        "bits": 16,
+        "bytes": 2026284,
+        "frames": 1013120,
+        "duration_seconds": 22.97324263038549,
+        "measured_seconds": 2,
+        "peak": 2340,
+        "rms": 663.6616868323506,
+        "sha256": "5c9388fe6ad1e574d7934a68d1b13be433d934ee0e802ffc9256e0d8b28099b8",
+        "mean": -8.356428571428571,
+        "centered_rms": 663.6090751871102
+      },
+      "evidence": {
+        "folder": "C:/C64/Source/Space_Taxi/Analysis/reference-runs/close-20261012/v1-v2/v1-8580-on-corrected",
+        "status": "completed",
+        "source_disk": "C:\\C64\\Source\\Space_Taxi\\Analysis\\reference-copies\\nostalgia16458\\176_SpaceTaxi_1984_Muse.d64",
+        "source_sha256": "f9b8b59a291a2920c1aa00c3ec9f605bb70deb909fa02dc217a42ed1c6c4cb75",
+        "source_unchanged": true,
+        "runtime_disk_sha256": "f9b8b59a291a2920c1aa00c3ec9f605bb70deb909fa02dc217a42ed1c6c4cb75",
+        "command_line": [
+          "C:\\C64\\Tools\\GTK3VICE-3.10-win64\\bin\\x64sc.exe",
+          "-default",
+          "-pal",
+          "+warp",
+          "-speed",
+          "100",
+          "-sidenginemodel",
+          "257",
+          "-sound",
+          "-sounddev",
+          "wav",
+          "-soundarg",
+          "Analysis\\reference-runs\\close-20261012\\v1-v2\\v1-8580-on-corrected\\reference-audio.wav",
+          "-soundoutput",
+          "1",
+          "-soundrate",
+          "44100",
+          "-VICIIborders",
+          "1",
+          "-drive8type",
+          "0",
+          "-autostartprgmode",
+          "1",
+          "-binarymonitor",
+          "-binarymonitoraddress",
+          "ip4://127.0.0.1:50119"
+        ],
+        "commands_completed": 180,
+        "captures": [
+          {
+            "file": "01-trainer-8580-on.png",
+            "sha256": "a5ffb7842c8454d0a3e6974977c69a5bfe498807a7c7fff033e3b9ed8328e4ab"
+          },
+          {
+            "file": "02-original-title.png",
+            "sha256": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533"
+          },
+          {
+            "file": "03-one-cabbie.png",
+            "sha256": "16c0870eafa5d6e171572db2043eaef695f27e7e134f2e6c5cd9e0d63c2941d1"
+          },
+          {
+            "file": "04-morning-shift.png",
+            "sha256": "b371fe65e5379eb519bbaa4dc77e44828ee92160264f03ab371b1a7e03663624"
+          },
+          {
+            "file": "05-game-loop-entry.png",
+            "sha256": "e0a06835de6d593ce5b0fd23410b12f97b996e8ce2e8a18c4d7dd3ac5e6555cd"
+          },
+          {
+            "file": "06-live-hey-taxi.png",
+            "sha256": "c9d40e18865f6e12340012aa2922ddfc25e640757059b32a64444dc851a13b78"
+          }
+        ],
+        "transcript": "C:/C64/Source/Space_Taxi/Analysis/reference-runs/close-20261012/v1-v2/v1-8580-on-corrected/commands.jsonl"
+      }
+    }
+  ],
+  "tail_energy_comparison": {
+    "centered_rms_difference_dB": 12.248904190774892,
+    "interpretation": "Observed last-two-second gameplay-tail energy increases with optionON. This is not an isolated, identically timed speech-gain measurement."
+  },
+  "limits": [
+    "No audible listening assessment claimed; measurements concernPCM files.",
+    "Full WAVs include loader/intro/title/menu/setup and initial gameplay; whole-file peak/RMS do not isolate speech.",
+    "Final fare timers differ9.69OFF vs11.86ON; exact speech-event windows are not aligned.",
+    "No6581OFF/ON comparison here; no physical-hardware test; no inference about other group code or specific SID register writes.",
+    "SID I/O snapshots are hardware readback only; write-only-register readback must not be interpreted as authoritative stored write values.",
+    "Failed v1-8580-on selectedResetDemos due11DOWN after same-row toggle; this is operator-navigation diagnosis, not a gamebug or audio-correction failure. It is excluded from successful comparison."
+  ],
+  "original_based_project_relevance": "Reference behavior corroborates that the public8580option has practical audio effect. Parent independently analyzes original SID/sample behavior and derives its own correction; reference code/assets are not source inputs."
+}

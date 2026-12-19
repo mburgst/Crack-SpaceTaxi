@@ -1,0 +1,54 @@
+SPACE TAXI - UPDATED STARTUP-MENU D64 FULL PLAYTHROUGH QUALIFICATION
+17 October 2026
+
+Current packed game SHA256: c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55
+Current clean D64 SHA256: 6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237
+Current literal ASM SHA256: 8bac6cded5c5924901adbfa155427f63b199f4432ad12592b0d2198f56612222
+
+A fresh native PAL VICE 3.10 session loaded the distributed D64 with
+ordinary BASIC LOAD"SPACE TAXI",8,1 and RUN in true 1541 mode. The
+automatic trainer menu appeared before the original title; all trainer
+permissions were NO. One cabbie completed the standard 24-hour shift,
+all24 ordinary levels plus the secret Mystery level, then the original
+ending. Natural level order: QOIAXEWMCFLGVNBPKDJSRUHTY.
+
+Only ordinary joystick positions from a previously recorded input
+trajectory were replayed. All current game state, passenger pickups,
+deliveries, level exits and ending were produced anew by VICE. No
+gameplay cheats, level skips, game memory/code/register writes, game
+GETIN feeding or gameplay snapshot restores were used. Original name
+entry used physical CIA key-matrix roundtrips with all RAM/PC unchanged.
+
+Independent streaming audit compared 88,099 native
+observations across 37 state fields, plus loop and joystick values,
+for 3,435,861 identical field/input comparisons. It verified
+all25 geometric exits, natural Mystery completion, original ending,
+name entry and return to the original animated title.
+
+CODEX earned $1032.82. The original game performed one metadata SAVE
+when naturally unlocking Mystery and one earned highscore SAVE after
+the ending. No level-load KERNAL LOAD occurred. The independently
+parsed played D64 contains the exact original-format 250-byte earned
+table; game/reader and other file payloads were preserved.
+A separate fresh VICE process loaded the played D64 and restored every
+one of those250 bytes. An additional fresh, read-only UI session opened
+the original highscore screen and verified visible CODEX and $1032.82,
+then returned to the original title without changing the disk.
+
+All three owned VICE sessions kept their windows/monitors hidden and
+acknowledged normal quit with exit0; none required forced termination.
+True 1541 mode, device traps disabled and drive model1541 were verified.
+The distributed D64 retains its blank original score seed unchanged.
+
+The existing standalone literal game/reader builds and startup/menu
+regression qualification remain included. Independent provenance audit
+also rechecked the original-only code, declared hooks, original assets,
+all25 level reconstructions and all665 original/WIP files. No foreign
+release executable or asset is a build input. Game runtime bytes did
+not change during this full-playthrough qualification.
+
+Large trajectories, input-only keyboard snapshots and played/test D64s
+are omitted from the source ZIP; their file sizes and SHA256 identities
+are recorded in evidence/full-playthrough/OMITTED_FILES.json. Compact
+receipts, producers, lifecycle records and native PNG captures remain.
+This is native emulator qualification, not physical C64 hardware proof.

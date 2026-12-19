@@ -1,0 +1,72 @@
+[
+  {
+    "name": "sprites-c",
+    "old_bytes": 135,
+    "prefix_bytes": 134,
+    "saved_bytes": 1,
+    "log": "dali v0.3.5 - a zx0-reencoder for bitfire by Tobias Bindhammer\r\nunderlying zx0-packer salvador by Emmanuel Marty\r\nCompressing from $0000 to $02c0 = $02c0 bytes\r\noriginal: $0000-$02c0 ($02c0) 100%\r\npacked:   $0000-$0086 ($0086) 19.03%\r\n"
+  },
+  {
+    "name": "sprites-e",
+    "old_bytes": 19,
+    "prefix_bytes": 19,
+    "saved_bytes": 0,
+    "log": "dali v0.3.5 - a zx0-reencoder for bitfire by Tobias Bindhammer\r\nunderlying zx0-packer salvador by Emmanuel Marty\r\nCompressing from $0038 to $00b8 = $0080 bytes\r\noriginal: $0000-$0080 ($0080) 100%\r\npacked:   $0000-$0013 ($0013) 14.84%\r\n"
+  },
+  {
+    "name": "sprites-f",
+    "old_bytes": 383,
+    "prefix_bytes": 381,
+    "saved_bytes": 2,
+    "log": "dali v0.3.5 - a zx0-reencoder for bitfire by Tobias Bindhammer\r\nunderlying zx0-packer salvador by Emmanuel Marty\r\nCompressing from $0000 to $03c0 = $03c0 bytes\r\noriginal: $0000-$03c0 ($03c0) 100%\r\npacked:   $0000-$017d ($017d) 39.69%\r\n"
+  },
+  {
+    "name": "sprites-g",
+    "old_bytes": 180,
+    "prefix_bytes": 179,
+    "saved_bytes": 1,
+    "log": "dali v0.3.5 - a zx0-reencoder for bitfire by Tobias Bindhammer\r\nunderlying zx0-packer salvador by Emmanuel Marty\r\nCompressing from $0000 to $0100 = $0100 bytes\r\noriginal: $0000-$0100 ($0100) 100%\r\npacked:   $0000-$00b3 ($00b3) 69.92%\r\n"
+  },
+  {
+    "name": "sprites-k",
+    "old_bytes": 171,
+    "prefix_bytes": 171,
+    "saved_bytes": 0,
+    "log": "dali v0.3.5 - a zx0-reencoder for bitfire by Tobias Bindhammer\r\nunderlying zx0-packer salvador by Emmanuel Marty\r\nCompressing from $0000 to $0340 = $0340 bytes\r\noriginal: $0000-$0340 ($0340) 100%\r\npacked:   $0000-$00ab ($00ab) 20.55%\r\n"
+  },
+  {
+    "name": "sprites-m",
+    "old_bytes": 48,
+    "prefix_bytes": 47,
+    "saved_bytes": 1,
+    "log": "dali v0.3.5 - a zx0-reencoder for bitfire by Tobias Bindhammer\r\nunderlying zx0-packer salvador by Emmanuel Marty\r\nCompressing from $0038 to $00b8 = $0080 bytes\r\noriginal: $0000-$0080 ($0080) 100%\r\npacked:   $0000-$002f ($002f) 36.72%\r\n"
+  },
+  {
+    "name": "sprites-p",
+    "old_bytes": 229,
+    "prefix_bytes": 228,
+    "saved_bytes": 1,
+    "log": "dali v0.3.5 - a zx0-reencoder for bitfire by Tobias Bindhammer\r\nunderlying zx0-packer salvador by Emmanuel Marty\r\nCompressing from $0000 to $0200 = $0200 bytes\r\noriginal: $0000-$0200 ($0200) 100%\r\npacked:   $0000-$00e4 ($00e4) 44.53%\r\n"
+  },
+  {
+    "name": "sprites-r",
+    "old_bytes": 41,
+    "prefix_bytes": 41,
+    "saved_bytes": 0,
+    "log": "dali v0.3.5 - a zx0-reencoder for bitfire by Tobias Bindhammer\r\nunderlying zx0-packer salvador by Emmanuel Marty\r\nCompressing from $003e to $013e = $0100 bytes\r\noriginal: $0000-$0100 ($0100) 100%\r\npacked:   $0000-$0029 ($0029) 16.02%\r\n"
+  },
+  {
+    "name": "sprites-w",
+    "old_bytes": 74,
+    "prefix_bytes": 74,
+    "saved_bytes": 0,
+    "log": "dali v0.3.5 - a zx0-reencoder for bitfire by Tobias Bindhammer\r\nunderlying zx0-packer salvador by Emmanuel Marty\r\nCompressing from $36f7 to $3837 = $0140 bytes\r\noriginal: $0000-$0140 ($0140) 100%\r\npacked:   $0000-$004a ($004a) 23.13%\r\n"
+  },
+  {
+    "name": "sprites-y",
+    "old_bytes": 117,
+    "prefix_bytes": 116,
+    "saved_bytes": 1,
+    "log": "dali v0.3.5 - a zx0-reencoder for bitfire by Tobias Bindhammer\r\nunderlying zx0-packer salvador by Emmanuel Marty\r\nCompressing from $0000 to $01c0 = $01c0 bytes\r\noriginal: $0000-$01c0 ($01c0) 100%\r\npacked:   $0000-$0074 ($0074) 25.89%\r\n"
+  }
+]

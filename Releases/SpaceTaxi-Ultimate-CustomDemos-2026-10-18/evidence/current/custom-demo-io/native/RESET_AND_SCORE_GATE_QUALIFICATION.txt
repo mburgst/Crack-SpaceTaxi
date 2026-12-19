@@ -1,0 +1,35 @@
+OPTIONAL CUSTOM DEMOS - RESET AND SCORE GATE QUALIFICATION
+18 October 2026
+
+PASS: five focused native PAL VICE cases bind the final corrected game and D64.
+
+RESET: physical setup selection deleted exactly the four optional demo files,
+preserved game/docs/scores, and returned safely to the original title. A fresh
+process ran all four embedded H/S/T/M fallbacks with exact original bytes.
+
+READONLY RESET: failed deletion returned safely and preserved every file.
+A fresh process reloaded all four retained custom demos exactly and ran them.
+
+OFFLINE RESET: the drive was disabled after the actual cold load. Four failed
+scratch attempts returned safely, preserving every file. A fresh enabled drive
+then loaded and ran all four retained custom demos exactly.
+
+NO-DEVICE RESET: RAM-autostarted standalone game, no D64/device. Physical setup
+reset returned safely with I/O disabled and no gameplay data injection.
+
+SCORE GATE: after a real original recording and custom-demo SAVE, declared
+synthetic CPU/stack callers exercised the unchanged score routines. Clean SAVE
+was allowed; a persistent used-cheat latch blocked repeated SAVE even while
+all effect flags were OFF; a new clean game allowed SAVE; force reset allowed
+SAVE and cleared its force flag. All250 score bytes and the score file stayed
+unchanged. This score component is explicitly not an input-only playthrough.
+
+All8 owned VICE processes kept their monitors hidden and closed with QUIT
+acknowledged, return0 and no forced kill. The JSON binds receipts, captures,
+game/D64, producers and tool hashes. Speed10000 is host acceleration, not a
+display-cadence or physical-hardware claim. Older failed reset01/game and
+reset03/host-resource diagnostics are retained separately and never counted
+as passing qualification of this corrected release.
+
+Packed game SHA256: 780b7a399b485a7c8f372f2e1d5c8fa8ba5f2a9c7e95f0fc10908f972bff9fd8
+Clean D64 SHA256: c25bf0d6d873cee82d212c2ad9eaaf94f75c52e1bef8a99aff831baba55750ca

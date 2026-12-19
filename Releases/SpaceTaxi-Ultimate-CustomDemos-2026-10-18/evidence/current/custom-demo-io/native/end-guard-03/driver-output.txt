@@ -1,0 +1,16 @@
+{
+  "case": "end-guard",
+  "status": "passed",
+  "error": null,
+  "elapsed_seconds": 117.235,
+  "sessions": [
+    {
+      "owned_pid": 20720,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    }
+  ]
+}

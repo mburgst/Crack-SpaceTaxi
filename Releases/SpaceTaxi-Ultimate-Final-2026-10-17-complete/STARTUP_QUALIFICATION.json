@@ -1,0 +1,50 @@
+{
+  "status": "passed_startup_and_native_component_regression",
+  "date": "2026-10-17",
+  "candidate_sha256": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+  "final_d64_sha256": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+  "literal_source_sha256": "8bac6cded5c5924901adbfa155427f63b199f4432ad12592b0d2198f56612222",
+  "packed_bytes": 40010,
+  "current_full_25_level_playthrough_claim": false,
+  "current_score_write_test_claim": false,
+  "historical_full25_candidate_sha256": "af72bdc61ecee981282f5873f232d10826a5f0f49cce926cfbba3c1e964150ce",
+  "source_audit_sha256": "16e914198b410e78d62a4c95a7177ada41fb01d2fca257a3f3468c2fb02f6a20",
+  "native_summary_sha256": "84996047253bc18aa0125c32d65fc808e49da2d1fc9fd8b4f36f005dd403e59a",
+  "physical_CIA_keyboard_roundtrips": 100,
+  "native_cases": {
+    "core": {
+      "path": "Analysis\\startup-menu-20261017\\native-core-01",
+      "receipt_sha256": "b11d8ee255cddb4115a81144d371d7f4aa1f324838af24c415d49840acb58199",
+      "owned_pids": [
+        34156
+      ]
+    },
+    "preview": {
+      "path": "Analysis\\startup-menu-20261017\\native-preview-01",
+      "receipt_sha256": "54006f07a205bac18e98e83aedead28c2a31a003e1eac114187db0a085dff84c",
+      "owned_pids": [
+        39992
+      ]
+    },
+    "disk": {
+      "path": "Analysis\\startup-menu-20261017\\native-true1541-01",
+      "receipt_sha256": "f06d4c123308a2bbdbd9a1c396415c0fcda761b03d2dd129a63a71bc727ca5fd",
+      "owned_pids": [
+        37116
+      ]
+    },
+    "fire": {
+      "path": "Analysis\\startup-menu-20261017\\native-FIRE-01",
+      "receipt_sha256": "35dfd151f5a53990f224ea0bd5d7c85ef4b547d75804118807e89eafa63d8c6f",
+      "owned_pids": [
+        6644
+      ]
+    }
+  },
+  "literal_rebuild_byte_exact": true,
+  "original_and_WIP_files_unchanged": 665,
+  "original_compressed_asset_streams_unchanged": 39,
+  "all25_level_payloads_unchanged": true,
+  "all_owned_sessions_hidden_and_normally_closed": true,
+  "report_sha256": "4d8251eedc9beee44c35061bbefb077fb18f1a6d4268033e8dc8e5cc7354a6b0"
+}

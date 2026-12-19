@@ -1,0 +1,96 @@
+{
+  "loop": 88000,
+  "state": {
+    "module": "Y",
+    "level": 25,
+    "cabbie": 1,
+    "cabbies": 1,
+    "demo": 0,
+    "shift": 4,
+    "x": 165.4375,
+    "y": 79.5703125,
+    "vx": 0.84375,
+    "vy": -1.078125,
+    "ax": 0.0703125,
+    "ay": 0.0859375,
+    "gravity": 0.0234375,
+    "wind": 0.0,
+    "gear_down": false,
+    "gear_fire_latch": 0,
+    "landed": 0,
+    "takeoff_latch": 0,
+    "crash": 0,
+    "passenger": 5,
+    "passenger_description": "aboard",
+    "requested_pad": 11,
+    "pickup_pad": 1,
+    "contact_grace": 0,
+    "landing_bounce": 0,
+    "used_pad_count": 3,
+    "passenger_pad_count": 3,
+    "fuel_pad": null,
+    "fuel_tick": 95,
+    "fuel_tick_period": 120,
+    "fuel_gauge_index": 8,
+    "fuel_glyphs": [
+      102,
+      102,
+      102,
+      102,
+      102,
+      102,
+      102,
+      102,
+      123,
+      122,
+      122,
+      122
+    ],
+    "lives": 3,
+    "pads": [
+      {
+        "number": 1,
+        "left": 38,
+        "right": 150,
+        "y": 132,
+        "walk_x": 152,
+        "walking_sprite": 196
+      },
+      {
+        "number": 2,
+        "left": 206,
+        "right": 326,
+        "y": 132,
+        "walk_x": 324,
+        "walking_sprite": 196
+      },
+      {
+        "number": 3,
+        "left": 22,
+        "right": 326,
+        "y": 172,
+        "walk_x": 195,
+        "walking_sprite": 196
+      }
+    ],
+    "cash_screen": [
+      102,
+      113,
+      113,
+      113,
+      119,
+      111
+    ],
+    "fare_screen": [
+      102,
+      102,
+      107,
+      108,
+      119,
+      115,
+      115
+    ],
+    "refill_pacing": 0
+  },
+  "seconds": 1218.359999999986
+}

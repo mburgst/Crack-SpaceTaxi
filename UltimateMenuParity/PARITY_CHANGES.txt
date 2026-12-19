@@ -1,0 +1,55 @@
+SPACE TAXI - OBSERVED V4 PARITY CHANGES
+
+This development successor is independent work from the original game.
+Nostalgia implementation, sprite and charset bytes were not examined or reused.
+UltimateMenuGrouped remains unchanged. Frozen packed successor: 39817 bytes,
+SHA256 1f9472287247ca18f9e154e7f00b68c51355fa33a9b6a664ee00d80a742a0a8f.
+
+CONFIRMED COMPONENT OBSERVATIONS / NEW IMPLEMENTATION
+
+ONE FARE
+V4 retains physical pads but limits passenger selection to 1. Day-start aboard
+fares still request Pad1. A selected Pad1 pickup then requests UP PLEASE.
+Beanstalk keeps growing its terrain while the passenger limit stays 1.
+Our implementation uses a virtual limit, including the fuel-pad comparison,
+without overwriting the live level pad count. OFF resumes original comparisons.
+It replaces the predecessor's immediate exit for any aboard fare.
+
+NO ENVIRONMENT ALONE
+Black Hole: remove variable attraction, leaving gravity 3/256 and wind 0.
+Magnets: downward gravity 1/256. Blizzard/Rebound: original wind retained.
+Fast Break: bypass the slow-upward threshold/bounce while retaining original
+gate state, transition, cells, velocity reset and sound. No blanket gate erase.
+
+NO MOVING ENVIRONMENTS
+Freeze B/Electroids, T/On The Move and U/Shift-O-Rama terrain only.
+Y/Mystery terrain and hostile sprites remain original. Removed the old Y hook.
+Also removed the predecessor's ExtrasNewTurn wrapper and ExtrasSBypassed state.
+
+NO CONTROL
+The Switch's direction remap is bypassed, matching the observed RIGHT-input A/B.
+The short reference Interference window did not independently prove removal
+of its random-control phase; source-based implementation still bypasses it.
+
+NO SPEED MODIFIERS AND NO ENVIRONMENT: CONFIRMED INTERACTION
+Clean independent all-NO V4 menu probes confirmed that both options must be YES
+to normalize physics. Either alone retained Turbo AX64/256, AY70/256 and gravity
+6/256; both together used AX17/256, AY17/256, gravity 1/256 and wind 0. The same
+combined Beach profile was observed on Taxi Trainer, Blizzard, Black Hole and
+Magnets. Our independent original-code implementation intentionally uses AND.
+Turning either effect OFF restores original level fields, apart from E's own
+G/L/S behavior if E stays active. F1 keeps priority over vertical gravity.
+The former fixed Trainer-A17/20 profile has been removed.
+
+EVIDENCE AND LIMITS
+../Analysis/trainer-parity-20261016/reference/qualification.json
+../Analysis/trainer-parity-20261016/reference-environment/qualification.json
+../Analysis/trainer-parity-20261016/reference/speed-independent-qualification.json
+../Analysis/trainer-parity-20261016/reference-speed/combo-PGL-yes-01/qualification.json
+These are black-box component observations with logged original mutable-state
+fixtures, not whole natural-input reference playthroughs. Timing, physical
+landing, sound parity, reset persistence and every combination are not proved.
+Current emitted CPU/native and literal-build verification is recorded separately
+from these reference observations. The earlier full25
+playthrough belongs to baseline packed SHA256:
+fcf7a3980e7c02220840607df296b88c1d5a9cd4c3c72a8d4e39f1b1a2cc2a8d

@@ -1,0 +1,94 @@
+Independent original-only SID portability investigation, 2026-10-12
+
+Status: source-derived diagnostic proposals, not production fixes or hardware
+qualification. Do not change accepted Ultimate/UltimateMini based on this note.
+No foreign game code, sprites, sample data, or fix implementation was inspected.
+
+Provenance
+  ORIGINAL D64/taxi-voice.prg: driver $9800..$98C0.
+  ORIGINAL D64/taxi-voc.prg: descriptors $9B00; H=$48, P=$50 are utterances.
+  Official VICE3.10 source archive (downloaded independently):
+  https://downloads.sourceforge.net/project/vice-emu/releases/vice-3.10.tar.gz
+  SHA256 8e5bac18cbcb9f192380ad3ef881f8790f5b75c41d7b3da65d831985d864d6d1
+  Exact member hashes: official-vice-3.10/resid-provenance.json.
+  Current official mirror for reviewer convenience:
+  https://github.com/VICE-Team/svn-mirror/tree/main/vice/src/resid
+
+Original mechanism
+  The driver uses control $49 (TEST+pulse+GATE), pulse width $FFF, AD=$00,
+  SR=$60, filter modes off ($D418=$0F). It toggles $D417 between0/1 at
+  $98AE EOR#$01 / $98B0 STA$D417. Thus the waveform carrier is constant;
+  filter routing switches it into an unselected filter output or into mixer.
+  It is not a stream of $D418 volume-nibble samples. Keep original voc bytes.
+  Keep the nested delay loop $989E..$98AB and sample marker logic unchanged.
+
+Gain and DC polarity derived from official reSID
+  voice.cc sets wave-zero=$380 (6581), $9E0 (8580).
+  voice.h computes voice=(waveDAC-waveZero)*envelopeDAC.
+  wave.h/wave.cc force a TEST pulse to $FFF. A TEST saw has accumulator0,
+  and hence DAC0, independent of frequency and prior oscillator phase.
+  envelope.cc sustain6=$66 and sustain15=$FF; the8580 DAC is ideal.
+  Therefore original8580 carrier is ($FFF-$9E0)*$66=159834 units.
+  $49/$F0:399585 units,2.5x or+7.96dB.
+  $29/$F0: -644640 units,4.033x absolute or+12.11dB, opposite polarity.
+  Two $29/$F0 carriers predict8.067x or+18.13dB before nonlinear mixing.
+  Root's measured original6581/8580 speech gap was approximately19dB.
+  These estimates are voice-domain predictions, not measured PCM gain;
+  filter/mixer nonlinearity and initial/final transients require native A/B.
+
+Preferred bounded experiment
+  Preserve6581 $49/$60/mask1 exactly.
+  For8580 only, test one voice $29/$F0 first, then two voices0+1 with the
+  same $29/$F0 carrier and routing mask3. Keep voice2 (SID voice3) original:
+  $D41B oscillator noise supplies game randomness at $416A and $44B0.
+  Original speech entry control immediate bytes are $9820 and $986E;
+  SR immediate is $9813; routing EOR immediate is $98AF.
+  Two voices require extra setup for voice1: $D40C=$00, $D40D=$F0,
+  $D409/$D40A=$FF, $D40B=$29. Carrier frequency is irrelevant with TEST.
+  Merely changing EOR#$01 to#$03 costs no extra sample-loop cycles.
+
+Gate/envelope pitfall
+  Original $9802 does not clear $D404 before writing $49. Changing SR from
+  $60 to$F0 while gate already remains1 and envelope is in DECAY_SUSTAIN
+  does not cause attack. Official envelope.h decays whenever counter !=
+  sustain target, so a warm counter$66 can decrease to0 instead of rising
+  to$FF. A valid gain A/B must patch BEFORE first configurationA4 after
+  reset, or insert a real GATE0->1 edge. Call original$4092 first; patch;
+  callA4; allow settling; then actualH/P. A0/A4 alone are configuration,
+  not utterances. Do not compare warm-sustain mutation to clean baseline.
+
+Lifecycle and transient requirements
+  Natural speech$6C7F sets both effect TTLs7216/7217=1 and calls$4320,
+  which turns off the first two voice gates. Natural$6CAA clears$D404,
+  resets$D417=0 and $D418=$0F. It does NOT clear$D40B; an extra carrier
+  must be silenced before routing returns0, on every supported exit.
+  ConfigurationA<9/title path must remain original unless separately tested.
+  Initialize and retire extra voice before next SFX, not only at game reset.
+  Waveform0 is a floating DAC input in official model; control0 alone is not
+  proof of instantaneous silence, so require actual post-speech PCM tail.
+  Test initialization clicks, normal speech, H/T/P/digit/!/U succession,
+  abort/unknownID/FF marker exits, and immediate gear/thrust after speech.
+  Match envelope-ready startup and validate model readback, PCM amplitude,
+  clipping, waveform duration, intelligibility, and quiet-tail behavior.
+
+Independent SID model detector proposal (not yet native-qualified)
+  Mask IRQs, disable VIC display AND sprite DMA during startup. Holding
+  TEST+saw($28) resets accumulator and initializes the8580 saw pipeline.
+  Set voice3 frequency=$FFFF. Release TEST with$20 (saw, no GATE), then:
+      lda #$20
+      sta $d412
+      lda $d41b       ; adjacent4CPU-cycle bus-read gap
+      sta reading0
+      lda $d41b       ; 12CPU cycles after release
+      sta reading1
+  Source predictions:6581 reading0=$03,reading1=$0B;
+                      8580 reading0=$02,reading1=$0A.
+  wave.h single-cycle path exposes one-cycle8580 saw OSC3 latency;
+  sid.cc FAST delta-clock path fakes delayed8580 writes for detection.
+  Uncontrolled badline/sprite steals or IRQs invalidate the timing.
+  Run detector BEFORE original$4092 reinitializes all SID voices and
+  before gameplay RNG use. Native test both exact engines/models and PAL/
+  NTSC. Any unrecognized result defaults to original6581 path. Software
+  detection on emulated models does not establish all physical SID/clones.
+
+No production bytes were modified by this investigation.

@@ -1,0 +1,696 @@
+{
+  "status": "passed",
+  "scope": "Actual6502 Dali decompressor/dispatcher/overlay in py65 with declared KERNAL file stubs, NMOSLAX and bank-aware D000IO/RAM shadow mapping. No native VIC/CIA hardware or IEC timing is simulated.",
+  "main_prg": {
+    "bytes": 63483,
+    "sha256": "4e8baf5bc1bf93ad85fac879d1954c4fdaaecc33a4ee7843dc08702c2473a7e2"
+  },
+  "main_labels_sha256": "fea869dd03fcba964ec630bd63ab52ebcad5ab933116de0bc79efd706cf72099",
+  "case_count": 40,
+  "asset_results": [
+    {
+      "name": "demo-h.prg",
+      "status": "passed",
+      "source": "d000",
+      "destination": "0902",
+      "payload_bytes": 335,
+      "payload_sha256": "7b03be4f9707d5286a8179656d3ee3adcf6c4f79924477cc54b042486122a337",
+      "instructions": 6213,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "demo-m.prg",
+      "status": "passed",
+      "source": "d114",
+      "destination": "0902",
+      "payload_bytes": 297,
+      "payload_sha256": "4d9b1a9d14d850d278dc4a2d7e4f196094e1d5300d7c68adbc42e29f4072ca3a",
+      "instructions": 5458,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "demo-s.prg",
+      "status": "passed",
+      "source": "26ee",
+      "destination": "0902",
+      "payload_bytes": 375,
+      "payload_sha256": "6b0bd3021967f5702108b6d0a09f99a9c2ddace586d7467567c6e45219bc09de",
+      "instructions": 6921,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "demo-t.prg",
+      "status": "passed",
+      "source": "9979",
+      "destination": "0902",
+      "payload_bytes": 565,
+      "payload_sha256": "1ed4719f35163ba91620e8983c127e87d439348555eda831cf4727bbede2adea",
+      "instructions": 10427,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "sprites-c.prg",
+      "status": "passed",
+      "source": "1604",
+      "destination": "2000",
+      "payload_bytes": 704,
+      "payload_sha256": "c5656e00d6836fc0d8508141e813f2ca4138d1c540d93b0254d46677d8f083eb",
+      "instructions": 6333,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "sprites-e.prg",
+      "status": "passed",
+      "source": "3fe8",
+      "destination": "2000",
+      "payload_bytes": 128,
+      "payload_sha256": "cb267325604d9797bf74bd4578e321c9dee6b529a952f1405693d996e9ba0f89",
+      "instructions": 1090,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "sprites-f.prg",
+      "status": "passed",
+      "source": "8300",
+      "destination": "2000",
+      "payload_bytes": 960,
+      "payload_sha256": "8a7333e4cc67822c2ab4f4ad650d7a91ae0d9363ef0d9f73f561655e9c07a9f7",
+      "instructions": 11077,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "sprites-g.prg",
+      "status": "passed",
+      "source": "73d0",
+      "destination": "2000",
+      "payload_bytes": 256,
+      "payload_sha256": "d4b82c019c36953f695e00b2598870ed9e1f6aad64f3730ca0d6e567f67f7159",
+      "instructions": 3889,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "sprites-k.prg",
+      "status": "passed",
+      "source": "7484",
+      "destination": "2000",
+      "payload_bytes": 832,
+      "payload_sha256": "b8282498c425546b90cb97f01537cf71ea7f2dfb8bebf3a535f53395bd261feb",
+      "instructions": 7579,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "sprites-m.prg",
+      "status": "passed",
+      "source": "5828",
+      "destination": "2000",
+      "payload_bytes": 128,
+      "payload_sha256": "d10d80407ada9f5db963aa564cfd0a15b0bbfb24a4e2fd9ff7f4852dc6e51e26",
+      "instructions": 1703,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "sprites-p.prg",
+      "status": "passed",
+      "source": "168b",
+      "destination": "2000",
+      "payload_bytes": 512,
+      "payload_sha256": "75ef6cb0590adcb0d633f15169d1405922123f22a19e2a03b822325e4be3aaa4",
+      "instructions": 6424,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "sprites-r.prg",
+      "status": "passed",
+      "source": "5858",
+      "destination": "2000",
+      "payload_bytes": 256,
+      "payload_sha256": "e9844e2ad5faac5055e0ab0278ac417857562d52de6ff068f486d9908081c340",
+      "instructions": 2108,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "sprites-w.prg",
+      "status": "passed",
+      "source": "cfa5",
+      "destination": "2000",
+      "payload_bytes": 320,
+      "payload_sha256": "8c08c7c0ff36560d6a30c677fcd61ba066f630bf37f5a36b202924d509a30b39",
+      "instructions": 2665,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "sprites-y.prg",
+      "status": "passed",
+      "source": "546e",
+      "destination": "2000",
+      "payload_bytes": 448,
+      "payload_sha256": "bd6e6a304d0333d0045b26fdb39b37b0e3a166629b836ecb11931c055a95eefc",
+      "instructions": 4430,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-a.prg",
+      "status": "passed",
+      "source": "d202",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "3ff3fa70e073c63a6fddbc68985ff268698975d00bd13bcb4bb021f72338df71",
+      "instructions": 23330,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-b.prg",
+      "status": "passed",
+      "source": "847f",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "3074122838a6b6f4f4d279590ce09d2bf43e1ca986789c20a0590d955e231a60",
+      "instructions": 22701,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-c.prg",
+      "status": "passed",
+      "source": "d3f4",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "87314bfcfaaef24b85509e9d8481f25de7920eedd56afcbf649cfff8c0a6d4b0",
+      "instructions": 26807,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-d.prg",
+      "status": "passed",
+      "source": "d6d0",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "c4bac464883d1517ac49fa2ff6df4c6a499873b49bbef485e9b9ca42319f6f92",
+      "instructions": 25741,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-e.prg",
+      "status": "passed",
+      "source": "d91f",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "78116a68697eb5f783c458c3982737011417caa583e9be56070fad62c7c0e066",
+      "instructions": 24895,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-f.prg",
+      "status": "passed",
+      "source": "db7d",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "f107ff88916a73434e17c59896169a30fcfc10fbd9e41a34b1de026302257d23",
+      "instructions": 28791,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-g.prg",
+      "status": "passed",
+      "source": "ded3",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "4082f2148b4561da660372cf46f9c29d93724ec1b2dc3237d88a4f0287e7078d",
+      "instructions": 22602,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-h.prg",
+      "status": "passed",
+      "source": "b866",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "35f1f631c434ec8c3ef1fc479e63c3c987a4026f279e6439824e918be835e310",
+      "instructions": 26009,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-i.prg",
+      "status": "passed",
+      "source": "c75b",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "6cf35fdb325a64c6dbc4b8eaca8f96cae1ac50406e306b0b43583db542290d30",
+      "instructions": 22979,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-j.prg",
+      "status": "passed",
+      "source": "bb24",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "8310d4798354ea9e80d9d459d6e54ede4cb64cd05c98b356e3c5c9913be98d63",
+      "instructions": 25336,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-k.prg",
+      "status": "passed",
+      "source": "e0c6",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "2abac8206420ea34b1f93f220fd29db76d134a07385d0c714a8020d7d7078ef6",
+      "instructions": 26556,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-l.prg",
+      "status": "passed",
+      "source": "869d",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "75e0236abf43cca3322ff7a8e83b03d8886c01b076a67f5b52f2f33fbf861db7",
+      "instructions": 27269,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-m.prg",
+      "status": "passed",
+      "source": "e3e3",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "f3e380c0a3a222cde0ed17a8bce99db3815d34ba59a138c8eb0b8b131001f2ea",
+      "instructions": 30371,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-n.prg",
+      "status": "passed",
+      "source": "8992",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "2aa66baaf0c0af07c8667f0f25aeaaf4d744ea5c5acf199eb54f7a30d1824153",
+      "instructions": 23466,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-o.prg",
+      "status": "passed",
+      "source": "8b79",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "41a9130e151e0495b5bef40ef72f10c75d49857ee4240dd2b7cb6fd1b752060f",
+      "instructions": 24129,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-p.prg",
+      "status": "passed",
+      "source": "e78f",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "b2af6e661e7d2c130df08f8ebfb348d5c1e63a2a54d63d380a69e26e9660ae47",
+      "instructions": 29479,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-q.prg",
+      "status": "passed",
+      "source": "eafe",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "90613fd1ae5fd27f4c02b4aa240b935cc6ec33666218a825236ebc922c3868c8",
+      "instructions": 23898,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-r.prg",
+      "status": "passed",
+      "source": "ecec",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "f1c205108f356532945f9d9b12b89bf499f059770e55eb3739929466b35a8c52",
+      "instructions": 32714,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-s.prg",
+      "status": "passed",
+      "source": "f0c7",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "f7aaabd4066b56db9b7175416a624679f38f743c443253b79c87e0f3d34fad21",
+      "instructions": 24480,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-t.prg",
+      "status": "passed",
+      "source": "f309",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "0c9a1b2ada8136c7ca2aff7d755214ce7dfe806d36ae77460cde85862884ea99",
+      "instructions": 28775,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-u.prg",
+      "status": "passed",
+      "source": "8d84",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "9107f6622291ef08b6e70e47e8fd99d4ab6cc6996df61cdafde4970b6e178e32",
+      "instructions": 27195,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-v.prg",
+      "status": "passed",
+      "source": "c928",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "449735b064733716c33b82d5d0409223c1cd898cf8e202c7ab4e7eac13111908",
+      "instructions": 23079,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-w.prg",
+      "status": "passed",
+      "source": "f622",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "1f16ce7c221742acfd9cbdf0c8a002281f03ecb9d0eb1d5648207b54411c6638",
+      "instructions": 29982,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-x.prg",
+      "status": "passed",
+      "source": "bde3",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "d2407970c7e452a53fec24fd55edf83c4d035c0fc0be4b11183a1b5f08ac6619",
+      "instructions": 23424,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    },
+    {
+      "name": "taxi-mod-y.prg",
+      "status": "passed",
+      "source": "f97b",
+      "destination": "7530",
+      "payload_bytes": 3000,
+      "payload_sha256": "2e69b5948b29891b06016a2a120d30ae7b51d14fd5b28d9691d00abfa498a18f",
+      "instructions": 33691,
+      "dali_bank_observations": [
+        {
+          "pc": "fef4",
+          "bank": "34"
+        }
+      ],
+      "all_51_packed_chunks_preserved": true,
+      "cassette_runtime_preserved": true
+    }
+  ],
+  "overlay_result": {
+    "status": "passed",
+    "compressed_bytes": 361,
+    "staged_padded_bytes": 368,
+    "staging_range": "0600..076f",
+    "overlay_bytes": 438,
+    "overlay_range": "0400..05b5",
+    "depack_instructions": 7295,
+    "dali_bank_observations": [
+      {
+        "pc": "fef4",
+        "bank": "34"
+      }
+    ],
+    "complete_valid_read_and_return": true,
+    "temporal_staging_zp_reuse_safe": true,
+    "all_51_packed_chunks_preserved": true,
+    "zp_bank_irq_display_sprites_stack_restored": true,
+    "live_raster_read_msb_masked": true,
+    "restored_raster_compare_line": 252
+  }
+}

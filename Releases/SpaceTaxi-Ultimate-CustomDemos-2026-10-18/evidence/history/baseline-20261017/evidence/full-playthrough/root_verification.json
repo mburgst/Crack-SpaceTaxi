@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "scope": "Root review of the current full25 native playthrough, independent audit, actual score SAVE/fresh reload and original visible score UI.",
+  "candidate_sha256": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+  "final_d64_sha256": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+  "literal_source_sha256": "8bac6cded5c5924901adbfa155427f63b199f4432ad12592b0d2198f56612222",
+  "native_sequence": "QOIAXEWMCFLGVNBPKDJSRUHTY",
+  "observations": 88099,
+  "earned_score": {
+    "name": "CODEX",
+    "cash": "1032.82",
+    "shift": 4
+  },
+  "receipt_hashes": {
+    "full-d64-01\\qualification.json": "c9b3000d362986d036226592f02f6ec1702140db4aa00cd04347ee0ba1285bdf",
+    "full-d64-01\\independent-audit.json": "ee82219ea6c6458f199551443c798991cc1a732e0e6293b6a72f2601231f2fd3",
+    "saved-score-ui\\native-01\\qualification.json": "d446c13dc6c4256ffdd6866a45fde489e1d37f0a10025b49330e9a0c562b8731"
+  },
+  "visually_inspected_captures": {
+    "full-d64-01/trainer-menu.png": "99afd383c22cbae9646cd2c93ec94261bd1f35c3c8de87624296a00d7860048b",
+    "full-d64-01/level-12-G.png": "616db559d594f3c623aba564857821a8921c2726d86e7621530abb333a6651f6",
+    "full-d64-01/level-25-Y.png": "6c4ae1859086556388b00a4fa32dfbcf717eb94e5803688062abea03aba21f87",
+    "full-d64-01/natural-ending.png": "ab59d76a4a0496f9e63352ca4fd201b9607e4591519d6a49dc9d65e1df98bdf5",
+    "full-d64-01/earned-highscore-name.png": "c67702850c57476408e51374ada53bcbfac6179a9a0f9d854ba4d6adc8909927",
+    "saved-score-ui/native-01/reloaded-highscores-stable.png": "160b61657ca070634c7c578c1c36665c7a90b5b47e0b3787615e19341048965d"
+  },
+  "owned_sessions": [
+    {
+      "owned_pid": 20504,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 10848,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 36024,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    }
+  ],
+  "remaining_x64sc_processes": 0,
+  "runtime_and_prior_release_pins": {
+    "UltimateStartupMenu/build/SpaceTaxi-Ultimate.dali.prg": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+    "UltimateStartupMenu/build/SpaceTaxi-Ultimate.d64": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+    "UltimateStartupMenu/SpaceTaxi-Standalone.asm": "8bac6cded5c5924901adbfa155427f63b199f4432ad12592b0d2198f56612222",
+    "SpaceTaxi-UltimateStartupMenu-source-release.zip": "8d6301bc62b64d0b4ce104bf814870cadca213897605c2db6827cd3adddd6594",
+    "UltimateDiskEdition/build/SpaceTaxi-Ultimate.d64": "8559b4c67e43560ae8eaa2ccc7f79182af60676bdba211a7d874b77e08417ea8"
+  },
+  "no_runtime_bug_found": true,
+  "no_game_code_change_required": true,
+  "physical_hardware_claim": false
+}

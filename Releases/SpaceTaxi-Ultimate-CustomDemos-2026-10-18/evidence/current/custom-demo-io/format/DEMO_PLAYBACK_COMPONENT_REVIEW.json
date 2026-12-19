@@ -1,0 +1,111 @@
+{
+  "status": "passed",
+  "scope": "py65 originalengine plus candidate preflight binary; no VIC/CIA hardware timing simulated.",
+  "preflight": {
+    "bytes": 63483,
+    "sha256": "31b98c1d8d431e09c4a161c8fe1d4f4e7815dc403b7fbb028853f151d2b8f7cc"
+  },
+  "labels": {
+    "DemoPlaybackFrame": "7111",
+    "DemoEnd": "0364",
+    "RecordingFrame": "7033"
+  },
+  "case_count": 16,
+  "cases": [
+    {
+      "name": "ordinary-pair-original-playback",
+      "status": "passed",
+      "steps": 24
+    },
+    {
+      "name": "last-pair-prefetch-safe",
+      "status": "passed",
+      "steps": 34,
+      "unused_prefetch_value": "5a"
+    },
+    {
+      "name": "exclusive-end-schedules-original-dispatch",
+      "status": "passed",
+      "steps": 18
+    },
+    {
+      "name": "original-death-dispatch-balanced-title-return",
+      "status": "passed",
+      "steps": 22,
+      "pc": "5ec4",
+      "sp": "ff"
+    },
+    {
+      "name": "normal-game-input-unchanged",
+      "status": "passed",
+      "steps": 3
+    },
+    {
+      "name": "original-recording-first-pair",
+      "status": "passed",
+      "steps": 35
+    },
+    {
+      "name": "record-full-neutral-0x1600",
+      "status": "passed",
+      "steps": 11
+    },
+    {
+      "name": "record-full-neutral-0x16fe",
+      "status": "passed",
+      "steps": 11
+    },
+    {
+      "name": "record-full-neutral-0x1700",
+      "status": "passed",
+      "steps": 11
+    },
+    {
+      "name": "maximum-buffer-final-pair-and-end",
+      "status": "passed",
+      "steps": 52,
+      "read_ahead": "1603",
+      "endpoint": "1602"
+    },
+    {
+      "name": "all256-raw-CIA-controls-normalized-preserving-low5",
+      "status": "passed",
+      "raw_values": 256
+    },
+    {
+      "name": "builtin-exact-pair-bound-H",
+      "status": "passed",
+      "bound": "0a50",
+      "source_complete_pair_bytes": 334,
+      "steps": 64
+    },
+    {
+      "name": "builtin-exact-pair-bound-M",
+      "status": "passed",
+      "bound": "0a2a",
+      "source_complete_pair_bytes": 296,
+      "steps": 59
+    },
+    {
+      "name": "builtin-exact-pair-bound-S",
+      "status": "passed",
+      "bound": "0a78",
+      "source_complete_pair_bytes": 374,
+      "steps": 54
+    },
+    {
+      "name": "builtin-exact-pair-bound-T",
+      "status": "passed",
+      "bound": "0b36",
+      "source_complete_pair_bytes": 564,
+      "steps": 49
+    },
+    {
+      "name": "builtin-exact-pair-bound-Z",
+      "status": "passed",
+      "bound": "0a50",
+      "source_complete_pair_bytes": 334,
+      "steps": 67
+    }
+  ]
+}

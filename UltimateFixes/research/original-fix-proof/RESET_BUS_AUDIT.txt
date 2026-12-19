@@ -1,0 +1,46 @@
+Original-only $4092 reset patch: hardware bus scope
+2026-10-12, independent source audit. No production bytes changed here.
+
+The four changed operand bytes are $40A0=$05,$40A2=$18,$40A4=$FB,
+$40A5=$D3. Original reset loop becomes STA$D3FB,X for X5..28.
+
+Official VICE3.10 6510core.c opcode$9D invokes STORE_ABS_X. That macro
+dummy-reads ((base+X)&$FF)|(base&$FF00), then stores at base+X. The
+24 candidate dummy-read addresses are exactly $D300..$D317. Corrected
+writes are exactly $D400..$D417. Page crossing does not add another
+cycle to this indexed STORE opcode: each remains five6510CPU cycles.
+
+Standard C64 VIC-II I/O mirrors $D000..$D3FF with register index&$3F.
+Hence candidate dummy reads select $D000..$D017: sprite coordinates,
+X-MSB, control/raster, lightpen, sprite enable, horizontal control,
+and spriteYexpand. These reads do not acknowledge interrupts or clear
+the collision latches. They do not select $D019, $D01E or $D01F, and
+never reach CIA I/O. In the exact x64sc viciisc/vicii-mem.c read handler,
+only cases$1E/$1F in the VIC register range reset collision registers.
+The candidate address range stops seven registers before$1E.
+
+Original STA$D400,X for X0..28 dummy-reads $D400..$D41C. This includes
+four SID readable registers, whose values are discarded. The patch
+omits stores to SID read-only registers$D419..$D41C and the audible
+$D418=0 dip; final volume remains15. Dummy bus traffic is DIFFERENT.
+
+Evidence scope
+  test_reset_inplace.py/reset-inplace-cpu.json proves A/X/Y/P/SP,
+  nonhardware RAM, writable SID final state and nonvolume write order
+  for12,288entry cases. py65 does NOT expose NMOS dummy bus reads;
+  this source audit supplies the read-side-effect argument separately.
+  The reset is60CPU cycles shorter (411->351). It is not a proof of
+  identical raster phase, SID bus-latch value, CPU open-bus value, or
+  every future whole-game execution. Native PCM A/B is root-owned.
+  Scope is a standard C64 VIC-II/6510 mapping; extended VIC-II clones
+  or hardware expansions are not independently qualified here.
+
+Primary sources, exact downloaded VICE3.10 archive:
+  https://downloads.sourceforge.net/project/vice-emu/releases/vice-3.10.tar.gz
+  SHA256 8e5bac18cbcb9f192380ad3ef881f8790f5b75c41d7b3da65d831985d864d6d1
+  Exact member hashes: official-vice-3.10/bus-provenance.json
+  6510core.c d3e33633a64f4761d4073cd1744172dfcc3148c6a780cabad5759f381631f68f
+  viciisc/vicii-mem.c f8e2bdd30fbe8abf60a7e77647723f4615834e5b414f2695698ed28b31857edf
+  Current official mirror for review:
+  https://github.com/VICE-Team/svn-mirror/blob/main/vice/src/6510core.c
+  https://github.com/VICE-Team/svn-mirror/blob/main/vice/src/viciisc/vicii-mem.c

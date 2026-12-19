@@ -1,0 +1,47 @@
+{
+  "status": "failed",
+  "scope": "Native VICE optional custom-demo persistence, original game recording paths.\n\nPrivate media and fresh processes only. D64 sessions use ordinary BASIC\nLOAD/RUN with real 1541 emulation and no traps. The sole snapshot alteration\nis the CIA keyboard matrix; RAM and CPU are verified unchanged. The no-device\ncase uses RAM autostart and records the resulting device state explicitly.\nThere are no game code, data, register or GETIN writes. These are focused\nnative components and attract/recording runs, not a full game playthrough.\n",
+  "case": "reset",
+  "bindings": {
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_native.py": "6366ff419b38a27792409ea5a58d046071df8489ed05b631cea5992ee83273c6",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\SpaceTaxi-Ultimate.dali.prg": "780b7a399b485a7c8f372f2e1d5c8fa8ba5f2a9c7e95f0fc10908f972bff9fd8",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\SpaceTaxi-Ultimate.d64": "c25bf0d6d873cee82d212c2ad9eaaf94f75c52e1bef8a99aff831baba55750ca",
+    "C:\\C64\\Tools\\GTK3VICE-3.10-win64\\bin\\x64sc.exe": "b48f9117916e960ca6a59ca32bc63765f9b30f2b6bb3ef056514c8bcce0a7030",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\SpaceTaxi.labels": "fea869dd03fcba964ec630bd63ab52ebcad5ab933116de0bc79efd706cf72099",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateCustomDemos\\build\\menu.labels": "e182b6a107b7e82b8dd303fa957f17122780c40bcead6c036385c9204d2bebb5",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_warp.py": "817cd0f77b722b9335171d73bf1548269b383adc686c94963721a9f4bdbfcf1f"
+  },
+  "sessions": [
+    {
+      "owned_pid": 22964,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    }
+  ],
+  "states": [],
+  "inputs": [],
+  "matrix": [],
+  "checks": [],
+  "demos": [],
+  "full_playthrough_claim": false,
+  "no_game_code_RAM_register_GETIN_writes": true,
+  "elapsed_seconds": 12.578,
+  "host_timing_override": "Accelerated native PAL wrapper; game CPU and real 1541 remain fully emulated.\n\nThe frozen original component driver requests obsolete Speed=0, which VICE\n3.10 rejects and can clear its launch-time warp state. This wrapper uses\nSpeed=100 followed by WarpMode=1 instead. It makes no display cadence claim.\n",
+  "display_cadence_claim": false,
+  "disk_before_sha256": "ae38d9bde4a53846ea7f8a2c6ed20eea93b89853a01f3115e475ac28fa263a50",
+  "disk_file_names_before": [
+    "SPACE TAXI",
+    "TAXI DOCS",
+    "TAXI-HISCORES",
+    "TAXI-DEMO-H",
+    "TAXI-DEMO-M",
+    "TAXI-DEMO-S",
+    "TAXI-DEMO-T"
+  ],
+  "error": "RuntimeError('VICE command $52 error $8F')",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_native.py\", line 426, in run\n    self.open('initial')\n  File \"C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_warp.py\", line 40, in open\n    super().open(*args, **kwargs)\n  File \"C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_native.py\", line 196, in open\n    resource_integer(self.v, n, val)\n  File \"C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_warp.py\", line 18, in resource_integer\n    _original_resource_integer(v, 'WarpMode', 1)\n  File \"C:\\C64\\Source\\Space_Taxi\\UltimateFixes\\tests\\qualify_keyboard.py\", line 128, in resource_integer\n    vice.request(0x52,bytes([1,len(encoded)])+encoded+b\"\\4\"+struct.pack(\"<I\",value))\n  File \"C:\\C64\\Source\\Space_Taxi\\Analysis\\custom-demo-io-20261018\\native\\qualify_custom_demo_native.py\", line 35, in request\n    return super().request(cmd, body, timeout)\n  File \"C:\\C64\\Source\\Space_Taxi\\Analysis\\startup-menu-20261017\\qualify_startup_native.py\", line 34, in request\n    return super().request(cmd,body,timeout)\n  File \"C:\\C64\\Source\\Space_Taxi\\Analysis\\trainer-menu-20261012\\native-menu\\candidate_paths_v1.py\", line 58, in request\n    return super().request(command, body, timeout)\n  File \"C:\\C64\\Source\\Space_Taxi\\UltimateFixes\\tests\\vice_binary.py\", line 132, in request\n    raise RuntimeError(\"VICE command ${:02X} error ${:02X}\".format(command, error))\nRuntimeError: VICE command $52 error $8F\n",
+  "capture_hashes": {}
+}

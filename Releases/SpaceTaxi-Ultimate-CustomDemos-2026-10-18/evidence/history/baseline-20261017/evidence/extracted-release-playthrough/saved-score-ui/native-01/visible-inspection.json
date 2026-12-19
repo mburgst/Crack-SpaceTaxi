@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "inspection": "Agent viewed native VICE PNG captures after the completed fresh saved-score UI run. Original highscore screen visibly displays THE IMMORTAL CABBIES, $1032.82, CODEX and SHIFT4. Automatic trainer menu visibly displays all gameplay entries NO; SID speech mode AUT. No VICE remains running.",
+  "receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\saved-score-ui\\native-01\\qualification.json",
+  "receipt_sha256": "60cb6b3fce4d444eeeeda81d8b4753ee4217fecb2c2f0cd7c947c17bb5d9cf2b",
+  "captures": {
+    "reloaded-highscores-stable.png": "160b61657ca070634c7c578c1c36665c7a90b5b47e0b3787615e19341048965d",
+    "automatic-trainer-menu-from-earned-D64-stable.png": "99afd383c22cbae9646cd2c93ec94261bd1f35c3c8de87624296a00d7860048b"
+  },
+  "owned_process_close": {
+    "owned_pid": 40024,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  },
+  "all_x64sc_process_count_after_check": 0,
+  "actual_score_from_new_full_playthrough": true,
+  "all250_earned_table_bytes_exact": true,
+  "D64_source_and_copy_unchanged": true,
+  "mapped_ROM_calls_during_UI": {
+    "LOAD": 0,
+    "SAVE": 0
+  }
+}

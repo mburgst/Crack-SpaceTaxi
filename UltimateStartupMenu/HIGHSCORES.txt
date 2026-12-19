@@ -1,0 +1,39 @@
+SPACE TAXI - ORIGINAL-FORMAT SCORE PERSISTENCE
+
+TAXI-HISCORES is a PRG with load header$4A89 and250payloadbytes (252total).
+The first240bytes are ten original24-byte entries; the remaining10 retain
+original metadata. Original comparison, ordering, names, cashout and reset
+format are retained. The distributed D64 contains the original blank payload.
+Tests use separate images and never distribute seeded/earned test scores.
+
+Cold reads use KERNAL OPEN/CHKIN/CHRIN/READST/CLOSE into0902..09FD. Exactly252
+bytes, correctheader and EOI on the last byte are required before copying.
+Missing/short/long/wrong-header/serial-error files cannot overwrite game code.
+Saving uses the original table/end addresses and KERNAL SAVE with overwrite.
+The slash-free13-character name avoids a documented IDEDOS path ambiguity;
+this is not a claim of IDE64/SD2IEC hardware qualification.
+
+Device selection uses cold KERNAL$BA and accepts8..30. Other devices retain
+scores in RAM. Failed writes retain the normal in-RAM table. Keep the disk
+writable/mounted until returning from score entry.
+
+Eligibility covers the whole game/all cabbies. New setup checks all14 active
+continuous settings and original secret sprite-kill state. Permitted gameplay
+keys/refill/skip latch ineligibility, even if switched off later. Denied keys
+do nothing. Manual random selection also latches it. Unused one-shot and secret
+access permissions, SID mode and ending preview alone do not. A new game starts
+new eligibility. Original demos/recording/ending retain their trainer bypass.
+
+The original4D52 entry is gated before comparison/insertion/name entry, so a
+trained game cannot pollute a later clean save. All original4F9C reset routes
+force saving of the cleared normal table even after cheating. Force-reset is
+cleared at the save boundary. Reset retains original unlock metadata behavior.
+
+The192-byte I/O core is cold-copied into cassette buffer033C..03FB. No tape I/O
+is used after loading. Original disk-upload references to this buffer were
+already removed. Original demos/menu may overwrite the temporary0902 image
+after the copy. Gates use reclaimed original disk/score regions. No level data
+was removed to add persistence. Build/native receipts bind the actual bytes.
+
+All game assets remain one-file; optional scores and the requested separate
+documentation reader do not introduce level-loading dependencies.

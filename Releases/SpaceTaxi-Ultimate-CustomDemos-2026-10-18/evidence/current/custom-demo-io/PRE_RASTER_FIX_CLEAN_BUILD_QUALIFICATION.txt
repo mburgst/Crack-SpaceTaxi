@@ -1,0 +1,16 @@
+PASSED - isolated literal-source rebuild
+
+Fresh directory containing only literal ASM, Build/Assemble/Run scripts and blank score seed; original D64, Python and Node are not build dependencies.
+
+C:\C64\Source\Space_Taxi\UltimateCustomDemos\build\SpaceTaxi-Ultimate.prg
+  5580562e69fabd0ba695d7ea3684ae3738295823f20b55b4a9e7b8283c56e1ad
+C:\C64\Source\Space_Taxi\UltimateCustomDemos\build\SpaceTaxi-Ultimate.dali.prg
+  3cca905193cc8a98063c91a8e40d450d4b224b0919819f1e4ba6540c9f2fa933
+C:\C64\Source\Space_Taxi\UltimateCustomDemos\build\SpaceTaxi-Ultimate.d64
+  f27ef8ee38e4583a4105bd1e4213ceb2be72867344b187ff2783ed33abe26a9e
+C:\C64\Source\Space_Taxi\UltimateCustomDemos\DocumentationReader\build\SpaceTaxi-Docs.prg
+  1a10504309da48370f2e4ea06e5aa935a2cbb1a2577b016163b4fdee7188c935
+C:\C64\Source\Space_Taxi\UltimateCustomDemos\DocumentationReader\build\SpaceTaxi-Docs.dali.prg
+  74503acd1cc771fe44eedb8116032c9090feea6ee9139b1702473487f80bf1f2
+
+All five outputs match the candidate byte for byte. The accepted predecessor ZIP is unchanged.

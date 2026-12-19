@@ -1,0 +1,113 @@
+{
+  "retrieved_date": "2026-10-11",
+  "scope": "Public release descriptions only. No other group's game binary, code, patch addresses, or assets were examined or reused.",
+  "release": "Space Taxi +15HD (V4)",
+  "release_date": "2024-09-22",
+  "summary_author": "Fungus",
+  "primary_source": "https://csdb.dk/release/?id=245976&show=summary#summary",
+  "retrieval": "The web browser fetch failed, but a normal urllib HTTPS request returned the public HTML with the author's complete summary.",
+  "classification_caution": "Classification is inferred from the descriptions. The notes do not establish whether the non-trainer defects also exist in the unmodified 1984 original. Original code and native behavior must be checked independently.",
+  "prior_versions_checked": [
+    {
+      "version": 1,
+      "release": "Space Taxi +9DH",
+      "release_date": "2004-12-13",
+      "csdb_id": 16458,
+      "url": "https://csdb.dk/release/?id=16458",
+      "official_group_page": "https://www.n0stalgia.org/common/pages/releases.php?id=176&op=showrelease",
+      "finding": "CSDb has no summary or production notes for this release. The official group page and locally supplied NFO confirm nine trainers, docs, one file and bugfixing credit, but give no sprite or SID correction details. V4 retrospectively labels this as version 1 and lists sprite defects and an 8580 correction."
+    },
+    {
+      "version": 2,
+      "release_date": "2024-09-16",
+      "csdb_id": 245773,
+      "url": "https://csdb.dk/release/?id=245773&show=summary#summary",
+      "finding": "Fungus's September 16 summary matches V4's cumulative V2 list. Comments separately report a multiplayer ending problem. No technical details identify which sprite data was wrong or how the 8580 correction worked. Production notes list tools only."
+    },
+    {
+      "version": 3,
+      "release_date": "2024-09-18",
+      "csdb_id": 245818,
+      "url": "https://csdb.dk/release/?id=245818&show=summary#summary",
+      "finding": "Fungus's September 18 summary adds the multiplayer ending correction and repeats V2's list. Comments redirect readers to V4; no further reproducible symptoms or technical correction details. Production notes list tools only."
+    },
+    {
+      "version": 4,
+      "release_date": "2024-09-22",
+      "csdb_id": 245976,
+      "url": "https://csdb.dk/release/?id=245976&show=summary#summary",
+      "finding": "Complete cumulative author summary retrieved. Four user comments contain no additional technical bug information."
+    }
+  ],
+  "reported_fixes": [
+    {"version": 4, "issue": "Resetting scores could disable scores in the trainer menu.", "category": "trainer/menu regression"},
+    {"version": 4, "issue": "Document spelling and omitted information corrected.", "category": "release documentation"},
+    {"version": 4, "issue": "Single-fare trainer failed during day shift.", "category": "trainer regression"},
+    {"version": 4, "issue": "Loading without a device numbered 8 or higher could crash.", "category": "release device handling"},
+    {"version": 3, "issue": "Multiplayer ending did not run correctly.", "category": "game behavior to audit independently"},
+    {"version": 2, "issue": "Single-fare trainer failed on Beanstalk.", "category": "trainer regression"},
+    {"version": 2, "issue": "Trainers interfered with demo playback and recording.", "category": "trainer regression"},
+    {"version": 2, "issue": "Skipping levels left SID state uncleared and mishandled the secret level.", "category": "trainer regression"},
+    {"version": 2, "issue": "Unlimited-fuel trainer caused a display problem.", "category": "trainer regression"},
+    {"version": 2, "issue": "Multiplayer cabbie number was missing.", "category": "game behavior to audit independently"},
+    {"version": 2, "issue": "Title screen produced clicking.", "category": "game/SID behavior to audit independently"},
+    {"version": 1, "issue": "Sprite defects corrected; no specific sprites or symptoms described.", "category": "underspecified game/art issue"},
+    {"version": 1, "issue": "An 8580 SID correction is listed without technical detail.", "category": "underspecified hardware issue"}
+  ],
+  "reported_additions": [
+    {"version": 4, "feature": "Collision trainer extended to Rebounder."},
+    {"version": 4, "feature": "Environment trainer extended to Fast Break."},
+    {"version": 2, "feature": "Six additional trainers, more level trimming, Exomizer update, device-compatible filenames and broader load/save support."}
+  ],
+  "related_primary_sources": [
+    {
+      "url": "https://csdb.dk/release/?id=16458&show=review#review",
+      "author_comment_date": "2008-11-22",
+      "author": "DeeKay",
+      "paraphrase": "A user points out that the 2004 release is one file and sample-corrected. This corroborates the feature claim but supplies no implementation or original-bug detail."
+    },
+    {
+      "url": "https://csdb.dk/release/?id=16458&show=review#review",
+      "author_comment_date": "2020-11-06",
+      "author": "Neo-Rio",
+      "paraphrase": "Reports the release crashes in score loading after turbotape startup. Fungus replies in September 2023 that tape compatibility is outside their release's intended scope. This is release device handling, not an original game defect."
+    },
+    {
+      "url": "https://csdb.dk/release/?id=245773",
+      "author_comment_date": "2024-09-18",
+      "author": "Fungus",
+      "paraphrase": "Acknowledges Ebster's multiplayer ending report and states V3 addresses it. Ebster's preceding report specifically mentioned final-level corruption for Player 2 and later players. It is a report about the preceding release, not proof of an original-game bug."
+    },
+    {
+      "url": "https://www.lemon64.com/forum/viewtopic.php?t=85509",
+      "author": "Fungus",
+      "paraphrase": "Author's September 2024 discussion confirms device-error handling was amended after no-drive hangs, and discusses single-fare trainer defects and document corrections."
+    },
+    {
+      "url": "https://csdb.dk/release/?id=245976&show=notes#notes",
+      "author_comment_date": "2025-03-13",
+      "author": "Fungus",
+      "paraphrase": "Lists VICE, 64tass, cc1541, Exomizer and anim8 as production tools."
+    }
+  ],
+  "v4_user_comments": {
+    "url": "https://csdb.dk/release/?id=245976&show=review#review",
+    "finding": "The four comments add no technical bug details or reproducible symptoms."
+  },
+  "additional_primary_hardware_reports": [
+    {
+      "url": "https://csdb.dk/release/?id=101212&show=notes#notes",
+      "release": "Space Taxi & Jumpman +2HD by John64, 2011",
+      "author": "Lemming, credited tester",
+      "report_date": "2011-07-23",
+      "paraphrase": "Reports correction of Space Taxi landing-gear sounds for the 8580 and removal of title-screen sparkle affecting original C64A/6569R1 hardware. These are separately attributed issue descriptions, not Nostalgia V1 technical details. No code, assets or patch locations were examined."
+    }
+  ],
+  "priority_checks_for_original_only_project": [
+    "Preserve and verify original multiplayer cabbie-number display for all four player indices.",
+    "Run original ending transitions separately for Players 1 through 4, especially repeated visits after screen/charset changes.",
+    "Check title sound and digitized speech on both 6581 and 8580 SID models before inferring a needed correction.",
+    "Keep demo/recording isolation, fuel gauge state, SID cleanup and secret-level skip behavior covered by native trainer tests.",
+    "Disk-free startup must work with no attached drive and no later LOAD/SAVE dependency."
+  ]
+}

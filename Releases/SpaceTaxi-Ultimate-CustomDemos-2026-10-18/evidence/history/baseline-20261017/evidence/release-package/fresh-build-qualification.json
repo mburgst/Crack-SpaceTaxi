@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "producer_sha256": "09b7f66a8669ea2eae71b685d12d3456d4441b9f455529d738acc4d9be028ab1",
+  "candidate_zip_sha256": "acd873fe680511551cbe34c13bb6a756ad9f303b688e700e83cf7948bec66e8e",
+  "extracted_to": "C:\\C64\\Source\\Space_Taxi\\Analysis\\final-release-package-20261017\\fresh extraction\\SpaceTaxi-Ultimate-Final-2026-10-17",
+  "input_sha256": {
+    "SpaceTaxi-Standalone.asm": "8bac6cded5c5924901adbfa155427f63b199f4432ad12592b0d2198f56612222",
+    "Assemble.cmd": "29a311068b54199f3b62efe04fb2348f2b703bf7df434f3274b6c2656dac4848",
+    "Build.cmd": "6d63c2de816bf39ac68b4118d64774f574bfca46b11002afc524191cc95054f1",
+    "Run.cmd": "0cd6eb1f921799479cfee1d718ef01d233cee8694c376bfd92e6e5883e68ec3b",
+    "SpaceTaxi-Ultimate.d64": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+    "SpaceTaxi-Ultimate.dali.prg": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+    "DocumentationReader/SpaceTaxi-Docs.asm": "e7af690ee432ab58153e86e93636bf56c1a556c72858d4a339a0284ee2341da5",
+    "DocumentationReader/Build.cmd": "644fdc82654b953e322a20c8da8ec60f439377e8d0af351fb3b2350e973e3057"
+  },
+  "runs": [
+    {
+      "number": 1,
+      "exit_code": 0,
+      "log_sha256": "851f2e0f348f7005d13bc68da5d7aa955971960ea23ee413fc11877449d8efd9",
+      "all_outputs_byte_identical_to_qualified_build": true
+    },
+    {
+      "number": 2,
+      "exit_code": 0,
+      "log_sha256": "3ae31eb5835058d95be4b951b7fbabbb212967ef1960436bc3846f2aab575005",
+      "all_outputs_byte_identical_to_qualified_build": true
+    }
+  ],
+  "backup_test_input_earned_disk_sha256": "ace35377cbb1aa5ce5cd4bf2e755add74677ee554b2f992cb7035c7a91c1f5de",
+  "outputs": {
+    "build/SpaceTaxi-Ultimate.prg": {
+      "bytes": 63483,
+      "sha256": "5da18d16d5f6e859ed07a770fe3f0a2d7a4786dcb203162068ef97a3add4635e"
+    },
+    "build/SpaceTaxi-Ultimate.dali.prg": {
+      "bytes": 40010,
+      "sha256": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55"
+    },
+    "build/SpaceTaxi-Ultimate.d64": {
+      "bytes": 174848,
+      "sha256": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237"
+    },
+    "DocumentationReader/build/SpaceTaxi-Docs.dali.prg": {
+      "bytes": 11280,
+      "sha256": "1763e4f8d328a01ba1f1794b7d2507c8b0d8b604cdee3b9e1658eadfd9eb44a9"
+    }
+  },
+  "reader_raw_sha256": "097e12234bbe3cf9525344925e95dc536dde931b25d4e9c742b51242667a7d82",
+  "modified_score_disk_preserved_byte_exact_as_numbered_backup": true,
+  "packaged_root_PRG_D64_source_and_scripts_unchanged": true,
+  "no_parent_project_include_or_binary_inputs": true,
+  "default_installed_tool_paths_work": true,
+  "user_build_requires_no_Python_or_network": true,
+  "build_path_with_spaces_verified": true
+}

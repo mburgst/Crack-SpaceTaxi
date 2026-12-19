@@ -1,0 +1,24 @@
+{
+  "mode": "replace",
+  "status": "passed",
+  "error": null,
+  "elapsed_seconds": 306.828,
+  "sessions": [
+    {
+      "owned_pid": 52268,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 484,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    }
+  ]
+}

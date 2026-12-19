@@ -1,0 +1,73 @@
+SPACE TAXI - INDEPENDENT TRAINERS AND FEEDBACK LIFECYCLE CORRECTION
+
+UltimateMenuFeedbackFix retains the independent effects introduced by
+UltimateMenuIndependent and adds one loader-side feedback lifecycle correction.
+UltimateMenuIndependent, UltimateMenuParity and earlier releases remain unchanged.
+All game code, constants and assets derive from the verified original game;
+no Nostalgia implementation, sprite or charset bytes were examined or reused.
+
+NO SPEED MODIFIERS / S
+With its menu permission YES, S starts active and independently selects original
+Beach AX17/256, AY17/256, gravity 1/256 and wind 0. Its four physics wrappers choose
+normalization from ExtrasNoSpeed alone; gravity/wind still handle E when S is OFF. Momentum and the original movement engine remain intact.
+F1 No Gravity still has priority over the vertical gravity addition.
+
+NO ENVIRONMENT EFFECTS / E
+With its menu permission YES, E starts active. It retains its own Black Hole
+attraction/wind removal, Magnets downward gravity and Fast Break gate behavior.
+Fast Break handling remains available whether S is active or inactive. While S
+is active, its common physics profile takes precedence over level force fields.
+
+RUNTIME COMBINATIONS
+E OFF, S OFF: original live level physics and environment behavior.
+E ON,  S OFF: original live physics with E's Black Hole/Magnets/Fast Break changes.
+E OFF, S ON:  independent Beach physics profile; original environment callbacks.
+E ON,  S ON:  independent Beach physics profile plus E's Fast Break behavior.
+
+S OFF restores original level fields, with E's changes if E remains ON.
+E OFF leaves S active. Neither trainer alters the other's active flag, menu
+permission or original level metadata. A menu-disabled key has no effect;
+permitted keys toggle once per press, with release required before rearming.
+Original attract demos, recording mode and scripted ending bypass both effects.
+
+DELIBERATE DIFFERENCE FROM HISTORICAL V4 OBSERVATIONS
+Clean independent V4 menu probes found that its common Beach profile required
+both No Speed and No Environment. UltimateMenuParity reproduced that behavior.
+This successor intentionally removes the dependency at your request. Historical
+reference receipts remain under Analysis/trainer-parity-20261016 in the workspace.
+They do not qualify the requested independent behavior or supply build inputs.
+
+UNCHANGED FROM ULTIMATEMENUPARITY
+One Fare still uses a virtual one-pad limit, keeps the initial day-start fare,
+selects Pad1 then UP PLEASE, preserves Beanstalk growth and applies the virtual
+fuel-pad comparison. Mystery terrain/hostile sprites remain original. Moving
+terrain B/T/U freezes; control J/K bypasses remain. All grouped menu entries,
+options, keys, original-only cleanup, streams and assets retain their behavior.
+
+FEEDBACK BORDER AT SCENE TRANSITIONS
+The normal eight-loop border flash stored the old scene border. If a natural
+exit initialized the next level before flash expiry, the later expiry could
+restore the old color into the new scene. MemoryLoadLevel now begins with
+JSR TrainerRestoreBorder. The existing helper restores the old color and clears
+the pending timer before original initialization installs the new level colors.
+This three-byte resident-loader change is independent of trainer physics and
+permissions. It uses this project's existing routine and original scene flow;
+no reference implementation or assets were reused.
+
+BUILD AND EVIDENCE
+Packed bytes:39818
+Packed SHA256:
+0d31ae79ecd4e78115073fd3fdd4e30ff7e0e744be09279d75bef52997966e75
+Resident code end:$703F. Extras:524 bytes. All43 packed streams unchanged.
+Fresh build, literal rebuild, CPU, all17 native hotkey paths, border YES/NO,
+independent E/S and eight multiplayer component endings passed under
+Analysis/full-qualification-feedbackfix-20261016. The fresh same-hash cold full
+run also passed all25 standard levels, genuine ending, highscore return and
+33 original title-loop checkpoints. All88099 observations matched every one of
+37 semantic state fields plus loop/joystick buttons. No trainer, skip or gameplay
+state writes/restores were used in that run; mapped ROM LOAD/SAVE calls were0/0
+and VICE closed normally. Full semantic equality is not complete64KB RAM proof.
+Prior da39 full25/ending/title and trainer evidence remains explicitly historical.
+The qualified archive's QUALIFICATION_REPORT.txt identifies current receipts,
+the native/CPU scene-effect split and actual coverage limits.
+No physical C64 hardware qualification is claimed.

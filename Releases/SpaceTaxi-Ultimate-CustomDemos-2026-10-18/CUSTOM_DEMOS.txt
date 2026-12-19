@@ -1,0 +1,43 @@
+SPACE TAXI - OPTIONAL CUSTOM DEMO FILES
+18 October 2026
+
+The original recorder is retained. From the original title, joystick DOWN
+opens Instructions. Enable EASY SECRET MENU in setup, press * in Instructions,
+and choose 1 RECORD YOUR OWN DEMO. At WHICH SCREEN, press H, S, T or M.
+Fly using the original controls. Finishing/crashing the recorded turn returns
+through the original completion path and attempts to save that screen's demo.
+
+Optional PRG names are TAXI-DEMO-H, TAXI-DEMO-M, TAXI-DEMO-S, TAXI-DEMO-T.
+Each is the original $0902 recording format: a two-byte PRG load header and
+bounded control/count pairs. Files are read as data through standard KERNAL
+channels, with explicit header, pair, value and buffer-length validation.
+An invalid, incomplete or oversized stream falls back to the embedded demo.
+Playback has an independent end bound, so even a valid recording ending in
+ordinary flight cannot run past its file into neighboring RAM.
+
+Attract mode checks the matching optional file when it prepares H/M/S/T.
+A missing file uses the original embedded stream. The program and every level
+remain fully playable when launched directly without a D64 or drive attached.
+The device is the startup KERNAL boot device 8..30; other values disable I/O.
+
+Saving overwrites only the matching custom-demo file and uses the recorder's
+bounded actual length. Missing devices, write protection, full media and other
+I/O errors return to the game. The four embedded original demos stay immutable.
+A failed save does not promise persistence. Standard DOS overwrite is not an
+atomic transaction; a failed replacement can leave an absent or partial file.
+Missing or invalid streams use embedded playback. A partial stream that ends
+on complete valid pairs can play that bounded prefix safely; this original
+pair format has no expected-length field or checksum to identify such a prefix.
+
+RESET DEMO FILES in setup attempts to scratch all four optional custom-demo
+names, then clears the original recording mode and demo-unlock counters.
+It does not scratch TAXI-HISCORES or any unrelated file. If the medium is
+read-only or offline, its files may remain and become available again later.
+With no optional files the four built-in demos are used automatically.
+
+Recordings are independent of score persistence. Existing clean-run eligibility
+and the original demo/recording trainer bypass are retained. Keep writable
+media mounted to retain recordings or clean highscores.
+
+The native qualification report states the exact tested devices/backends and
+failure fixtures. No physical sd2iec hardware or timing claim is made.

@@ -1,0 +1,55 @@
+UPDATED D64 NATIVE SCORE RESET QUALIFICATION - 2026-10-17
+
+PASSED: Three independently booted/reset/reloaded copies of the actual earned-
+score D64, with current game c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55
+and distributed D64 6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237.
+No game RAM/code/register/trainer/latch/score-table writes or game input-buffer
+feeding. All menu/cheat/reset actions use original joystick/CIA keyboard paths.
+Zero test fixtures were required. Original assets/code only; runtime unchanged.
+
+1. cold-menu-01: RESET SCORES YES in the automatic startup trainer menu.
+2. tainted-menu-01: NO GRAVITY YES -> actual game -> physical F1 OFF -> RUN/STOP
+   abort -> later trainer menu RESET SCORES YES.
+3. tainted-original-01: NO GRAVITY YES -> actual game -> physical F1 OFF ->
+   RUN/STOP abort -> original instructions -> physical F8 (SHIFT+F7) reset.
+
+Both trained cases retain ScoreTainted=1 after F1 OFF and after abort. At actual
+ScoreSave entry, ScoreForceReset=1, ScoreTainted=1 and all ten original records
+are cleared. Exactly one mapped KERNAL SAVE occurs per explicit reset. This
+explicit user reset is allowed despite previous cheat use; it adds no score.
+
+All ten 24-byte score/name/shift records exactly match the original reset
+pattern. Original metadata bytes240..249 remain 00ff00ff690000970000, including
+natural secret unlock byte244=105. Each reset is reloaded in a new true1541
+VICE session: ScoreReadValid=1, device8, all250 loaded bytes exact. Original
+highscore UI shows ten empty score/name rows. No SAVE occurs during reload/UI.
+All three reset disks are byte-identical SHA256:
+f49a037b5ec44a456cddf0c2d075154a7665a1ef1679a266b1a40cced93a18ce
+Current game and documentation file payloads remain exactly the release copies.
+Original earned disk, production PRG/D64 and all bound sources remain unchanged.
+
+All three native UI PNG files are byte-identical, nonblank, six-color captures:
+1b4c14432127fd1c2b98df4e4f151552224875ec7c7eb98c8ebf97b800119301
+The image-viewing tool sometimes displayed identical repeated images as black;
+actual PNG bytes/pixels are correct. The earlier provisional capture diagnosis
+was false. visual-inspection.json records the corrected decoded verification.
+Two optional followups, no longer needed, failed only in their host harness:
+unknown WarpMode resource and a 16-bit instruction-count limit. Both sessions
+closed normally. Their diagnostic evidence is preserved, not counted as passes.
+
+Six main native sessions and two optional diagnostic sessions all closed
+normally with QUIT acknowledged, returncode0 and no forced termination. Hidden
+window/monitor checks are recorded in each lifecycle journal. Owned PIDs:
+11008,14928,46824,18288,45264,44684 (main); 21260,18884 (optional diagnostics).
+VICE: C:/C64/Tools/GTK3VICE-3.10-win64/bin/x64sc.exe, PAL, reSID256, dummy sound.
+
+Original reset-route clarification: original binary has a single direct JSR
+$4F9C reset reference at$561E (instructions F8). Secret-menu option1 at$58AE
+records a demo (A9018D9D5E8D1C724C5047); it is not a highscore reset. The only
+additional actual reset route is this project's trainer menu utility. The frozen
+scores.asm comment saying "including the secret menu" is inaccurate; no frozen
+runtime/source was changed for a comment-only correction.
+
+Audit: reset-audit.json (passed); native per-case qualification.json receipts;
+original-reset-routes.json; visual-inspection.json. These are native component
+reset tests, not a new full playthrough. No game fix was needed.

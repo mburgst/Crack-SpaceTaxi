@@ -1,0 +1,145 @@
+STARTUP FLOW: The menu opens automatically after loading, before the original
+title. Keyboard UP/DOWN selects, SPACE changes, RETURN accepts; joystick port2
+uses UP/DOWN, LEFT/RIGHT and FIRE. First title FIRE goes directly to cabbie
+setup. Later games offer the menu again. YES effects become active when the
+actual game starts; original attract demos remain unaffected.
+
+SPACE TAXI - TRAINERS AND OPTIONS: INDEPENDENT EFFECTS
+
+All 18 configurable options shown in the Nostalgia V4 menu have independently
+implemented counterparts here. No Nostalgia code or assets were reused.
+Historical black-box component observations refined several scope differences.
+Matching menu names alone do not establish complete parity. No Speed Modifiers
+and No Environment Effects intentionally operate independently here, as requested,
+rather than requiring the interaction observed in the reference release.
+
+The grouped menu has 16 TRAINERS and 6 OPTIONS / UTILITIES. Up/down selects;
+left/right or SPACE changes; FIRE or RETURN accepts the menu. At cold startup
+this continues to the original title; on later games it continues to setup.
+
+TRAINERS
+For the 14 continuous effects, YES starts active and permits the named hotkey.
+NO disables both the effect and its hotkey. An allowed hotkey toggles the effect
+during normal play. Refill and skip are one-shot commands: YES arms their keys,
+without executing a command at startup. Holding a key does not repeat it.
+All cabbies share these settings. Original demos, recording and ending bypass
+trainer effects and runtime trainer keys.
+
+NOSTALGIA V4 ENTRY             OUR MENU ENTRY / KEY
+Infinite Cabs                 INFINITE CABS / L
+Infinite Fuel                 INFINITE FUEL / F3
+Free Fuel                     FREE FUEL / F
+No Collisions                 NO COLLISIONS / C
+1 Fare Per Level              ONE FARE PER LEVEL / 1
+No Fare Penalties             NO FARE PENALTIES / P
+Can't Kill Fare               CANNOT KILL FARES / K
+No Control Effects            NO CONTROL EFFECTS / I
+No Environment Effects        NO ENVIRONMENT EFFECTS / E
+No Speed Modifiers            NO SPEED MODIFIERS / S
+No Moving Environments        FREEZE MOVING TERRAIN / V
+C= For Level Skip             LEVEL SKIP HOTKEY / physical LEFT ARROW
+
+Additional trainer entries beyond that V4 menu:
+NO GRAVITY / F1               Omit level gravity; momentum and thrust remain.
+FREEZE FARE TIMER / F5        Hold the normal fare clock; penalties are separate.
+SMALL TAXI / M                Original-derived 12-pixel body instead of 20 pixels.
+REFILL FUEL HOTKEY / C=       Fill the tank once per Commodore-key press; F7
+                             is a secondary key with the same permission.
+
+OPTIONS / UTILITIES
+NOSTALGIA V4 ENTRY             OUR MENU ENTRY
+Enable Easy Secret Menu       EASY SECRET MENU
+Enable Secret Level           SECRET LEVEL IN SELECTOR
+See End First                 SEE END FIRST
+Reset Scores                  RESET SCORES
+Reset Demo Files              RESET DEMO FILES
+8580 SID                      SID SPEECH MODE: AUT / 658 / 858
+
+START GAME is an action, not a nineteenth configurable option. FIRE or RETURN
+accepts the menu from any selected row. Section headings cannot be selected.
+
+BEHAVIOR AND PARITY LIMITS
+
+ONE FARE PER LEVEL now uses a virtual fare limit of 1, preserving all physical
+pads. An initially aboard day-start fare keeps its original Pad1 destination.
+The first selected pickup is Pad1 and then uses the original UP PLEASE exit.
+Beanstalk may grow its real terrain/pad count while fare selection stays limited
+to 1. Fuel-pad eligibility uses the virtual limit too. The actual level header
+is retained so runtime OFF resumes original comparisons; it does not rewind
+an exit request already made. This replaces the former any-aboard immediate exit.
+
+NO SPEED MODIFIERS independently selects original Beach horizontal thrust
+17/256, vertical thrust 17/256, gravity 1/256 and wind 0. S works with E OFF or ON.
+For example Turbo becomes AX17/256, AY17/256, gravity 1/256 and wind 0 with S alone.
+E retains its separate Fast Break behavior while S is active. Switching S OFF
+restores original level fields, with E's Black Hole/Magnets adjustments if E
+remains active. Switching E OFF leaves S active. F1 gravity-off retains priority.
+Neither effect overwrites live level metadata or clears the other active flag.
+Both hotkeys require their own menu permission; a menu-disabled E or S key has
+no effect even when the other trainer is enabled. A menu YES starts that effect
+active, then its permitted hotkey toggles it during play without key-hold repeats.
+
+Historical V4 probes required E and S together to obtain that Beach profile.
+Our independent behavior deliberately differs at your request. It remains based
+on original Beach constants and the original movement engine only.
+
+NO ENVIRONMENT EFFECTS alone removes Black Hole's attraction, leaving base gravity
+3/256 and wind 0. Magnets uses downward gravity 1/256. Blizzard and Rebound wind
+remain original. In Fast Break it bypasses only the upward-speed threshold
+and bounce, retaining original gate state, transitions, cells, velocity reset
+and sound. It does not erase all gate cells or impose an OFF reset.
+
+FREEZE MOVING TERRAIN freezes Electroids, On The Move and Shift-O-Rama.
+Mystery's terrain and hostile sprites both remain fully original. Beanstalk
+growth, Puzzler switches and Teleport portals remain available for progression.
+
+NO CONTROL EFFECTS bypasses Interference's random controls and The Switch's
+direction remap. NO COLLISIONS retains usable switches/portals and suppresses
+Rebound's bounce handling. Passenger protection remains a separate setting.
+NO FARE PENALTIES omits rough/wrong-landing fare resets and killed-fare cash
+penalties; ordinary fare decay, payments and fuel costs are separate.
+
+SMALL TAXI uses smaller original-derived body/exhaust graphics. The narrower
+opaque sprite reduces real VIC collision contacts, so it is a trainer rather
+than a purely cosmetic option. Original landing limits remain. Switching back
+to the larger taxi beside an obstacle can cause an ordinary crash.
+
+LEFT ARROW means the physical top-left C64 key beside 1, as requested. C= now
+means fuel refill. Skip finishes the current cabbie's turn through the original
+transition; with several cabbies, the level advances after all their turns end.
+
+EASY SECRET MENU permits '*' at the original Instructions screen without its
+usual unlock gate. SECRET LEVEL IN SELECTOR permits Y/Mystery in the original
+manual selector; it does not alter standard-shift progression or disable kills.
+SEE END FIRST previews the original ending before the title at cold startup,
+or before cabbie setup on later games, without spending lives or cashing out
+a turn. These are setup/access options, not runtime toggles.
+
+RESET SCORES clears the original in-RAM ten-entry table and persists the cleared
+normal table to TAXI-HISCORES on the cold load device(8..30), including after a
+trained game. It retains original unlock metadata. RESET DEMO FILES clears RAM
+recording mode; four original embedded demo streams remain immutable. Custom
+recordings are not saved as external files. HIGHSCORES.txt explains the clean-run
+latch, optional disk, original file format and reset behavior.
+
+SID SPEECH MODE uses automatic cold detection or forces the independently
+implemented 6581/8580 speech sustain setting. It is a startup speech option;
+it does not change the physical/emulated SID model while the game runs.
+
+TRAINER FEEDBACK LIFECYCLE
+A green/red/cyan border flash still lasts eight gameplay loops. Before every
+normal level initialization the resident loader completes an outstanding old
+flash and clears its timer, before the new scene sets its own border. The new
+scene color therefore survives a natural transition made immediately after a
+trainer key. Menu permissions, start-active behavior and independent live E/S
+controls are unchanged.
+
+EVIDENCE SCOPE
+Current build reports are STARTUP_QUALIFICATION, FULL_PLAYTHROUGH_QUALIFICATION
+and SCORE_POLICY_QUALIFICATION (TXT/JSON at package root). They cover this exact
+c77 packed game and clean 6ff disk. All25 levels, Mystery, original ending,
+earned score SAVE/fresh reload/UI, trainer cheat-latch guards and reset routes
+passed in PAL VICE3.10. Independent source/build and emitted-byte checks bind
+the results. Native game-over component fixtures and test limits are declared
+in the reports. No physical hardware claim. All game/reader payload bytes are
+unchanged from the qualified build. Other groups supplied no code or assets.

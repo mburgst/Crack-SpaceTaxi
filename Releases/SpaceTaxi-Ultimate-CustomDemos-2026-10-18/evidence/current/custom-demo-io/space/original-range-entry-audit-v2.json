@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "reachable_instruction_count": 4389,
+  "replacement_ranges": [
+    [
+      20053,
+      20121
+    ],
+    [
+      21598,
+      21734
+    ],
+    [
+      22082,
+      22218
+    ],
+    [
+      22506,
+      22659
+    ]
+  ],
+  "direct_control_edges_into_replacement_spans": [
+    {
+      "pc": "0x5339",
+      "target": "0x545e",
+      "instruction": "JMP $545e"
+    }
+  ],
+  "scope": "Original recursive direct control flow from fixed engine roots, excluding sequential fallthrough at each retained original entry. Original indirect engine callback targets audited separately in existing cleanup proof.",
+  "retained_original_entry_edges": [
+    {
+      "pc": "0x5339",
+      "target": "0x545e",
+      "instruction": "JMP $545e"
+    }
+  ],
+  "unsafe_middle_entry_edges": []
+}

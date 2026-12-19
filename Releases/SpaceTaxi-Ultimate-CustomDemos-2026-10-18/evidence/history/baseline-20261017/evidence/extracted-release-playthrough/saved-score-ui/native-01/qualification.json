@@ -1,0 +1,137 @@
+{
+  "status": "passed",
+  "scope": "Fresh true1541 saved-score UI proof for the freshly extracted-and-rebuilt release D64.\n\nRequires a passed current full-playthrough receipt and copies that actual\nearned-score disk. A fresh hidden VICE performs ordinary BASIC LOAD/RUN, then\nthe automatic all-NO trainer menu is accepted by ordinary joystick FIRE.\nThe original title UP command opens the original highscore table. All250\npersisted bytes and the rendered earned score/name cells must match the run.\nNo game RAM/code/register writes, game GETIN feed or snapshot restores occur.\nThe owned VICE process is normally closed and both source/copy disks must stay\nunchanged throughout this read-only UI check. No previous evidence is edited.\n",
+  "candidate_sha256": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+  "final_d64_sha256": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+  "played_disk_sha256": "ace35377cbb1aa5ce5cd4bf2e755add74677ee554b2f992cb7035c7a91c1f5de",
+  "release_zip_sha256": "6a89afb00c73618f7afd6f1a9e6563c2eb235350ad41b8b310e533fe80eac917",
+  "fresh_extraction_and_build_receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\extraction-and-build.json",
+  "expected_menu_image_derivation": {
+    "method": "fresh emitted stage plus real emitted Dali decoder in isolated host CPU",
+    "raw_sha256": "5da18d16d5f6e859ed07a770fe3f0a2d7a4786dcb203162068ef97a3add4635e",
+    "instructions": {
+      "TrainerStageMenu": 2105,
+      "DepackSafe": 18380
+    },
+    "image_sha256": "e2691d17e2e3d04b8c2a0d54fe7160841a4d4c5de65d027981438bfbc751ef90"
+  },
+  "fresh_extracted_build_used": true,
+  "main_receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\full-d64-01\\qualification.json",
+  "main_receipt_sha256": "f82cfd75458e3640e8289b341060ed855668aaae187613c7f9568d0b7d0b60be",
+  "main_full_run_observed_sequence": "QOIAXEWMCFLGVNBPKDJSRUHTY",
+  "source_played_disk": "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\full-d64-01\\SpaceTaxi-Ultimate-played.d64",
+  "working_disk": "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\saved-score-ui\\native-01\\SpaceTaxi-saved-score-ui.d64",
+  "source_bindings": {
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\saved-score-ui\\native_saved_score_ui.py": "9bc8ab8f913a528524a9e698cc599d4a61569efdf69d50ec010526fa3fe64601",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\clean extraction\\SpaceTaxi-Ultimate-Final-2026-10-17\\build\\SpaceTaxi-Ultimate.dali.prg": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\clean extraction\\SpaceTaxi-Ultimate-Final-2026-10-17\\build\\SpaceTaxi-Ultimate.d64": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\clean extraction\\SpaceTaxi-Ultimate-Final-2026-10-17\\build\\SpaceTaxi.labels": "3c6512cb22b1bc3cac55679c095829232ba5470501b48c4581d781815c7d895a",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\clean extraction\\SpaceTaxi-Ultimate-Final-2026-10-17\\evidence\\current\\build\\menu.labels": "a62fa8a7966d12c45b4b2f65037049c1f6c75b2663547cbb59ca05ae6a9b9507",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\final-d64-playthrough-20261016\\play_final_disk_v3.py": "c800d6cab54bba31aea17bfa1b9cfc7859a351c63f4b0ce83d92d7270f41a8a6",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\full-playthrough-20261012\\pilot_live_menu_v10.py": "4f00f3b8dfc2b0dafd08da044ec7cca23672554c97013ede7adeb99027cf4df8",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\clean extraction\\SpaceTaxi-Ultimate-Final-2026-10-17\\build\\SpaceTaxi-Ultimate.prg": "5da18d16d5f6e859ed07a770fe3f0a2d7a4786dcb203162068ef97a3add4635e",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\clean extraction\\SpaceTaxi-Ultimate-Final-2026-10-17\\SpaceTaxi-Standalone.asm": "8bac6cded5c5924901adbfa155427f63b199f4432ad12592b0d2198f56612222",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\clean extraction\\SpaceTaxi-Ultimate-Final-2026-10-17\\Build.cmd": "6d63c2de816bf39ac68b4118d64774f574bfca46b11002afc524191cc95054f1",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\extracted-release-playthrough-20261017\\extraction-and-build.json": "20622c4eb63473b217c1d4011d815a6434485ababd6b2683014fbee923606c5d"
+  },
+  "producer_sha256": "9bc8ab8f913a528524a9e698cc599d4a61569efdf69d50ec010526fa3fe64601",
+  "joystick_inputs": [
+    {
+      "label": "cold trainer menu neutral",
+      "port": 2,
+      "active_low": 255
+    },
+    {
+      "label": "accept all-NO startup trainer menu FIRE",
+      "port": 2,
+      "active_low": 239
+    },
+    {
+      "label": "release startup trainer menu FIRE",
+      "port": 2,
+      "active_low": 255
+    },
+    {
+      "label": "original title UP opens original highscore table",
+      "port": 2,
+      "active_low": 254
+    },
+    {
+      "label": "release title UP",
+      "port": 2,
+      "active_low": 255
+    },
+    {
+      "label": "highscores FIRE returns to original title",
+      "port": 2,
+      "active_low": 239
+    },
+    {
+      "label": "release highscore FIRE",
+      "port": 2,
+      "active_low": 255
+    }
+  ],
+  "startup_commands": [
+    "LOAD\"SPACE TAXI\",8,1\r",
+    "RUN\r"
+  ],
+  "score_rows": [
+    {
+      "record": 0,
+      "row": 4,
+      "cash_ascii": "1032.82",
+      "name_ascii": "CODEX",
+      "name_field_ascii": "CODEX          ",
+      "shift": 4,
+      "actual_screen_score_hex": "313033322e3832",
+      "actual_screen_name_hex": "434f44455820202020202020202020"
+    }
+  ],
+  "no_game_ram_code_PC_register_writes": true,
+  "no_game_GETIN_feeding": true,
+  "no_snapshot_restores": true,
+  "full_playthrough_claim": false,
+  "scores_from_actual_full_run": true,
+  "drive_before_load": {
+    "Drive8TrueEmulation": 1,
+    "TrapDevice8": 0,
+    "Drive8Type": 1541
+  },
+  "ordinary_BASIC_disk_LOAD_payload_bytes_exact": 40008,
+  "cold_loaded_table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+  "all250_loaded_bytes_equal_actual_earned_table": true,
+  "automatic_menu_before_any_original_title_or_cabbies": true,
+  "automatic_menu_all1000_screen_and_color_cells_match": true,
+  "original_score_printer": {
+    "AND_71BB": 255,
+    "OR_71BC": 0
+  },
+  "earned_CODEX_name_and_score_visible_in_original_UI": true,
+  "drive_after_UI": {
+    "Drive8TrueEmulation": 1,
+    "TrapDevice8": 0,
+    "Drive8Type": 1541
+  },
+  "mapped_ROM_calls_during_UI": {
+    "LOAD": 0,
+    "SAVE": 0
+  },
+  "close": {
+    "owned_pid": 40024,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  },
+  "source_and_copy_D64_unchanged": true,
+  "all_disk_file_payloads_unchanged": true,
+  "bound_sources_unchanged": true,
+  "capture_hashes": {
+    "automatic-trainer-menu-from-earned-D64-stable.png": "99afd383c22cbae9646cd2c93ec94261bd1f35c3c8de87624296a00d7860048b",
+    "original-title-after-reloaded-highscores.png": "8563629c63f39a4fcc5d08f9315b1afa438715ea984a85b3935d5700ce7cd75d",
+    "original-title-after-startup-menu.png": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533",
+    "reloaded-highscores-stable.png": "160b61657ca070634c7c578c1c36665c7a90b5b47e0b3787615e19341048965d"
+  }
+}

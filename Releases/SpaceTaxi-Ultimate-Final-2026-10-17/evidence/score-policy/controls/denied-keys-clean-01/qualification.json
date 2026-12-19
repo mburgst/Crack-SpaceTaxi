@@ -1,0 +1,3270 @@
+{
+  "status": "passed",
+  "case": "denied-keys-clean",
+  "scope": "Frozen native score-policy component harness for the updated D64.\n\nReal1541 BASIC LOAD/RUN of a copy of the previous actually earned-score D64.\nOnly input changes plus declared cash/lives/ground-pose fixtures are allowed.\nCode, PC, trainer flags, eligibility latch and score-table writes are denied.\n",
+  "candidate_sha256": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+  "final_d64_sha256": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+  "actual_earned_score_source": "Analysis\\updated-d64-playthrough-20261017\\full-d64-01\\SpaceTaxi-Ultimate-played.d64",
+  "actual_full_receipt_sha256": "c9b3000d362986d036226592f02f6ec1702140db4aa00cd04347ee0ba1285bdf",
+  "working_disk": "Analysis\\updated-score-policy-20261017\\controls\\denied-keys-clean-01\\SpaceTaxi-policy-test.d64",
+  "before_disk_sha256": "ace35377cbb1aa5ce5cd4bf2e755add74677ee554b2f992cb7035c7a91c1f5de",
+  "seed_table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+  "source_bindings": {
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\controls\\qualify_controls.py": "a5a492a848de56e244d7d0f8348d31b51d0a6a5c8618e0760edc482afcb66514",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\policy_common.py": "65da451a011f5001dd459bcfdb1882f327098fba66d12e6ebc9a09f86a40fd8d",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\score-disk-20261016\\native-policy\\qualify_scores_native_v3.py": "9632c016788966d39f4aeeb26768d24ff695b1f423c4b75fb5b90e7703567ba4",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateStartupMenu\\build\\SpaceTaxi-Ultimate.dali.prg": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateStartupMenu\\build\\SpaceTaxi-Ultimate.d64": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateStartupMenu\\build\\SpaceTaxi.labels": "0c50d1ac0af7e7a5506b0c5bd1e7ac2d5ce9632856a494e06ae84b36cb50c434",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateStartupMenu\\build\\menu.labels": "a62fa8a7966d12c45b4b2f65037049c1f6c75b2663547cbb59ca05ae6a9b9507",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-d64-playthrough-20261017\\full-d64-01\\qualification.json": "c9b3000d362986d036226592f02f6ec1702140db4aa00cd04347ee0ba1285bdf"
+  },
+  "fixtures": [
+    {
+      "address": "0x71cf",
+      "hex": "01",
+      "reason": "Selected cabbie last life before genuine original ground crash",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x7c2",
+      "hex": "66666f74777474",
+      "reason": "Qualifying cash fixture; original score comparison/insertion stays untouched",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x7d61",
+      "hex": "00aa0000e1",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x714c",
+      "hex": "00000000",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x7175",
+      "hex": "aa",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x717d",
+      "hex": "e1",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    },
+    {
+      "address": "0x7185",
+      "hex": "00",
+      "reason": "Taxi ground-contact pose only",
+      "PC_preserved": true
+    }
+  ],
+  "matrix": [
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "F1"
+      ],
+      "keyarr": [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200711
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "000-menu-disabled F1-down-before.vsf",
+      "after": "000-menu-disabled F1-down-matrix.vsf",
+      "before_sha256": "0580aab78502133e41ded9db13b51d535c72b83bc09518bf03ba4ec81b3d1269",
+      "after_sha256": "36f4a2ceb77aa7e0da49c22c48a5a1fe0e7d6fa7f877be0d86b91077f921656f",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled F1-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200711
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "001-menu-disabled F1-up-before.vsf",
+      "after": "001-menu-disabled F1-up-matrix.vsf",
+      "before_sha256": "862a5dfd24eddca06894f84b3b048b86396c8a9e8bc3c17946ffc2a9d4adc6bb",
+      "after_sha256": "27dcff8d9af13e4259abf9776fa152068b8fb28382269394249e55965cd1fea0",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 4,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled F1-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "F3"
+      ],
+      "keyarr": [
+        32,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200715
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "002-menu-disabled F3-down-before.vsf",
+      "after": "002-menu-disabled F3-down-matrix.vsf",
+      "before_sha256": "672fa40577c831f2b3c9ebc7a8e8be265907b820c076011af8c79e3db72b14de",
+      "after_sha256": "5e3f9589b3455b08a20217b416d0bc9417c48e06fb72fb2f4640d9b9a94e2cb3",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled F3-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200715
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "003-menu-disabled F3-up-before.vsf",
+      "after": "003-menu-disabled F3-up-matrix.vsf",
+      "before_sha256": "53946a465f11dbe75494d37642775e806fd48559673c07d7a415a5fb9547d060",
+      "after_sha256": "3203784b8e13f07c2b86fb011b54b8fd2da55b31f85f7aabbf3be851cf98b6bb",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 5,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled F3-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "F5"
+      ],
+      "keyarr": [
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200719
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "004-menu-disabled F5-down-before.vsf",
+      "after": "004-menu-disabled F5-down-matrix.vsf",
+      "before_sha256": "bb38b2b43b394309e3d3cd89046154202e01e2a9ff55d8829290c8ed8f348ec9",
+      "after_sha256": "0f73eb794b42cb431611d08841dea7bdc345ea134e075e100b7c420e3fdfb831",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled F5-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200719
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "005-menu-disabled F5-up-before.vsf",
+      "after": "005-menu-disabled F5-up-matrix.vsf",
+      "before_sha256": "8590005b36b4bbe4a47576a3bb7040b4338fe9c731539a89f72d1ed58c927941",
+      "after_sha256": "22be32e46fe1c92ad14e84cc6976a71280c8b61a47b6382b25dd65ce3a9f2179",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 6,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled F5-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "L"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200651,
+        200703
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "006-menu-disabled L-down-before.vsf",
+      "after": "006-menu-disabled L-down-matrix.vsf",
+      "before_sha256": "9a8ef8db115ea27bf751b525128bb075767b59679d1e53ce1bf3577d06f5b032",
+      "after_sha256": "833f4cff16cc5e2841a6d9240fc5c8330828f004fa26b49ca109135d9b48f6fc",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled L-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200651,
+        200703
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "007-menu-disabled L-up-before.vsf",
+      "after": "007-menu-disabled L-up-matrix.vsf",
+      "before_sha256": "e4d2a7e8addd69580d0b75be7d0189d5da27f12a6f90066a5fb6191d390df7ea",
+      "after_sha256": "d8358ea7ced362edddeb9401f94a90289713a76987444e41b6eab8a77ed79279",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 42,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled L-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "M"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200647,
+        200711
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "008-menu-disabled M-down-before.vsf",
+      "after": "008-menu-disabled M-down-matrix.vsf",
+      "before_sha256": "218c915df960d11de9be83b145918564cc896b863884f4c71acc6ae4164b2cfe",
+      "after_sha256": "1742de877f47791a69cf813173c9572c91129f5a2739667a97fc4186ee0f5e0b",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled M-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200647,
+        200711
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "009-menu-disabled M-up-before.vsf",
+      "after": "009-menu-disabled M-up-matrix.vsf",
+      "before_sha256": "55c185d2e180ffd19a8374281fc3b5345972a9b50fc8a65ba5676e4aa4378da7",
+      "after_sha256": "0cb5f9dd6547fc43be80b4f35bfa975cb8450ea43c80e9ca8fa005c3f62b979b",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 36,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled M-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "F"
+      ],
+      "keyarr": [
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200639,
+        200715
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "010-menu-disabled F-down-before.vsf",
+      "after": "010-menu-disabled F-down-matrix.vsf",
+      "before_sha256": "690506d998f73ba3338280d4b1762f7fc8dbad2a8bdae8d7958e0ab631eeeaae",
+      "after_sha256": "595246bc91bfcae15b3d99f6241c87eac35231b1c9b7d0a268e5aae0a41eacc9",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled F-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200639,
+        200715
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "011-menu-disabled F-up-before.vsf",
+      "after": "011-menu-disabled F-up-matrix.vsf",
+      "before_sha256": "ba527826b2a9c413bd876b7abf2b3cd758fc1879b1eba1151c69e05a072edb1e",
+      "after_sha256": "da04457eeb51a9d2fa3f7786bafa76c45ab0b5d77ad0a906bae8ee2ff1511d2e",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 21,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled F-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "C"
+      ],
+      "keyarr": [
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200639,
+        200711
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "012-menu-disabled C-down-before.vsf",
+      "after": "012-menu-disabled C-down-matrix.vsf",
+      "before_sha256": "2fe00291b3cf41bd1a94a93c6de81b7a71acbdfe9efbade9ff1fd742750710ad",
+      "after_sha256": "c77cb0e216daacb247b50f33f0639357b208aec506192e3a9bd5ac280d736758",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled C-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200639,
+        200711
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "013-menu-disabled C-up-before.vsf",
+      "after": "013-menu-disabled C-up-matrix.vsf",
+      "before_sha256": "1ef554ddc9df7e13b0ffd683d49edafc977e38e039297415ec9ccc43baf79a96",
+      "after_sha256": "31f7ef98f0a886e109c2e26dcf8aff3bf5a2b3712ee9bac5496e04bd37b869ee",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 20,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled C-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "1"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200659,
+        200695
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "014-menu-disabled 1-down-before.vsf",
+      "after": "014-menu-disabled 1-down-matrix.vsf",
+      "before_sha256": "0befb5561c9abdaf9249ffe460d6e37fe27e69d2ef1ec12e9e82f0b412646cb4",
+      "after_sha256": "b0f4da34d292d3058cf6c64864d3ef3f89f1c137832a1656df94a721021ce217",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled 1-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200659,
+        200695
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "015-menu-disabled 1-up-before.vsf",
+      "after": "015-menu-disabled 1-up-matrix.vsf",
+      "before_sha256": "a6cd4e513d2e5b4bd063366d38bb0eaaaf2ff100b3d35a351ace40065a731762",
+      "after_sha256": "08ddaed87d6884d58d90a040c2e8ee2406641ebc4acb9301ff38a4a50b917659",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 56,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled 1-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "P"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        32,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200651,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "016-menu-disabled P-down-before.vsf",
+      "after": "016-menu-disabled P-down-matrix.vsf",
+      "before_sha256": "9d6abfa7ab99b96990c81c09bb9fb37a7ada6f5ee5a4f34e94b055e1917ea142",
+      "after_sha256": "6556a64ef115b48658df265fca2b0f965fbe73af69a5101849c8113f0b36db3a",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled P-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200651,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "017-menu-disabled P-up-before.vsf",
+      "after": "017-menu-disabled P-up-matrix.vsf",
+      "before_sha256": "16b7d1a7f9d001cf101afd23bc6da06c040186a2c90822b1e50bea7432f57ee7",
+      "after_sha256": "96297eb21073e38d65b333dff4cfc9ad396ac6d3e67511dad5728cd9a719f778",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 41,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled P-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "K"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200647,
+        200715
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "018-menu-disabled K-down-before.vsf",
+      "after": "018-menu-disabled K-down-matrix.vsf",
+      "before_sha256": "f7b024ce99f4bd0508058ccb67bdeaf739339309f84a44f8654be5d928fdfa3c",
+      "after_sha256": "e19ebe72041b19e6308d735b94ce26da429e6daa7480c665041897c13408d721",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled K-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200647,
+        200715
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "019-menu-disabled K-up-before.vsf",
+      "after": "019-menu-disabled K-up-matrix.vsf",
+      "before_sha256": "251ba2b7c0730565d22c6d627ebed189b361de34df771407c04d51a07d4deda1",
+      "after_sha256": "77709e82daeb38032a2f5d18794b93932054bf32aa079fe98e3106e4841e81f1",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 37,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled K-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "I"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200647,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "020-menu-disabled I-down-before.vsf",
+      "after": "020-menu-disabled I-down-matrix.vsf",
+      "before_sha256": "dfebfd482f2355157ba5c6d2606d5ae130b2d5ca6a858bd6304700d2881d574e",
+      "after_sha256": "cbafb9581ff81f14c21ab6198c1f7a505257c5ea47da850b3dcbd37bc31f1818",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled I-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200647,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "021-menu-disabled I-up-before.vsf",
+      "after": "021-menu-disabled I-up-matrix.vsf",
+      "before_sha256": "bc70c4765ac0acdcf4d5053a5a6b12577e9d2d7ac86627c00ca9a44d2fa5f873",
+      "after_sha256": "62cbec118bdca02e2d33a1fec0dddcee274a54892c94a63cfd20d702dd69ef49",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 33,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled I-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "E"
+      ],
+      "keyarr": [
+        0,
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "changed_byte_offsets": [
+        200635,
+        200719
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "022-menu-disabled E-down-before.vsf",
+      "after": "022-menu-disabled E-down-matrix.vsf",
+      "before_sha256": "bd2961794227a561f53f2760b3f72a25468b4d826409f1e4208802b1a22373f7",
+      "after_sha256": "d17cb5f9a462d07d5c1f0b6d6265816e0e7ddf2cdb31d39b0ed59170a0452b54",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled E-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200635,
+        200719
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "023-menu-disabled E-up-before.vsf",
+      "after": "023-menu-disabled E-up-matrix.vsf",
+      "before_sha256": "317b67490e1a16b51cac5b01a74ee6e61c51618cbe43ef031ee3d8909e0c64b9",
+      "after_sha256": "58e4a5f8c7cc1c43f47cde424aa6701daf9d5bcdd008882077ef62a1258a1d82",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 14,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled E-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "S"
+      ],
+      "keyarr": [
+        0,
+        32,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200635,
+        200715
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "024-menu-disabled S-down-before.vsf",
+      "after": "024-menu-disabled S-down-matrix.vsf",
+      "before_sha256": "79ef3bf12c5f4e129c529a4bdf27d8e4eacbeff1324ac12e9271e0a051343484",
+      "after_sha256": "29e7ee1920f653c33d3a90f92d5255edf7595339d5e377d9be762ec20e7594b7",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled S-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200635,
+        200715
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "025-menu-disabled S-up-before.vsf",
+      "after": "025-menu-disabled S-up-matrix.vsf",
+      "before_sha256": "d2fd738e3cc0a7a7c299f2211fb07eafc9e958637ea824c8622c8ad18c070edb",
+      "after_sha256": "597e164120b1498c7c0eafa8e0af3d89051022b132247f308a7093785c7a7a4b",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 13,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled S-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "V"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      "changed_byte_offsets": [
+        200643,
+        200723
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "026-menu-disabled V-down-before.vsf",
+      "after": "026-menu-disabled V-down-matrix.vsf",
+      "before_sha256": "92fc51feb00da383eca715e32c70b95412e1d2a73dc0109ac1dd57af4661dcdf",
+      "after_sha256": "6f027dc911365570ea73b667d89a51911776683f99e41f848e43b184c5421e43",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled V-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200643,
+        200723
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "027-menu-disabled V-up-before.vsf",
+      "after": "027-menu-disabled V-up-matrix.vsf",
+      "before_sha256": "7c6acc6559f243e84a14ec18c65a0bbfc94682d26eac359704660537ce53dea8",
+      "after_sha256": "5d8c47a8c98a56454a7b4661ef6e6cd6e3dec34afa77de1ecfc1e419217ce6a4",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 31,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled V-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "F7"
+      ],
+      "keyarr": [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200707
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "028-menu-disabled F7-down-before.vsf",
+      "after": "028-menu-disabled F7-down-matrix.vsf",
+      "before_sha256": "317aa61fb29ac9b870c8297079a045e1278602d9d379bc464eeaca2c3c4360e8",
+      "after_sha256": "c300a7731ad4191d67a2cf753c860f859a303fb1b8cf42a46f819c32a7cb7c51",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled F7-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200707
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "029-menu-disabled F7-up-before.vsf",
+      "after": "029-menu-disabled F7-up-matrix.vsf",
+      "before_sha256": "098a9599d3de526e40a98288b69df2e38818919cb4d6e2cd9e2e71e5d0ec4ce5",
+      "after_sha256": "d0d41795206ca8938c2507f37323131632083a6b3c9f99f8dcf4bceba3d58da9",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 3,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled F7-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "CBM"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        128,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200659,
+        200715
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "030-menu-disabled CBM-down-before.vsf",
+      "after": "030-menu-disabled CBM-down-matrix.vsf",
+      "before_sha256": "a70b70f0285815662c93ef81215e48bdc28c240ac49ae8c9f785cd4bff494c57",
+      "after_sha256": "4313d87a1e2f58c293a3bf54c5ff4d4068bd61af4ae85fea2677a6b9be7dc463",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled CBM-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200659,
+        200715
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "031-menu-disabled CBM-up-before.vsf",
+      "after": "031-menu-disabled CBM-up-matrix.vsf",
+      "before_sha256": "899d36dbff20759374be7c84aba9649b5fb527ebaf017c2e1f1c53732e26fc87",
+      "after_sha256": "76d4f042f236b8021f4878c3238f37cc4416b1d7edf3a08e338d92cb211d050a",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled CBM-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "LEFTARROW"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200659,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "032-menu-disabled LEFTARROW-down-before.vsf",
+      "after": "032-menu-disabled LEFTARROW-down-matrix.vsf",
+      "before_sha256": "d7216b899739cda869704051d7ce2bf99009e0fed9bbac922849ed228025128d",
+      "after_sha256": "13d53d462c02f33ec5c00aecbcd2fd9e02d278919a3a5804a12499ba8e754fa4",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled LEFTARROW-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200659,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "033-menu-disabled LEFTARROW-up-before.vsf",
+      "after": "033-menu-disabled LEFTARROW-up-matrix.vsf",
+      "before_sha256": "ea820ef27238f9d891061392a315ea24e95f0625b45c2b54b06f162e88a6fb4c",
+      "after_sha256": "b4f6c434d716b488f900709e88bc942c764316d914c1ede3a0909c9d09c151e7",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 57,
+      "kernal_c6_before_scanning": 0,
+      "tag": "menu-disabled LEFTARROW-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "D"
+      ],
+      "keyarr": [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200639,
+        200703
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "034-name-D-down-before.vsf",
+      "after": "034-name-D-down-matrix.vsf",
+      "before_sha256": "8f8f0d7f053d94fcb5f59781723bfefb3c4fb0a423b9dc951d98d64965328153",
+      "after_sha256": "83b7bb8087706a8b2dbee53c642d8f53dd55cbc3b5177d45bc5ddb007b41ba83",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-D-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200639,
+        200703
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "035-name-D-up-before.vsf",
+      "after": "035-name-D-up-matrix.vsf",
+      "before_sha256": "32f8461d7fd1b966d6070ebf4f290edd0104add07a5dadfd1b8358b4d70060c1",
+      "after_sha256": "3e735fe9c4add4ed0bf3e65f2665182057e7176472f20c1af6e7241eed98469c",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 18,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-D-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "E"
+      ],
+      "keyarr": [
+        0,
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "changed_byte_offsets": [
+        200635,
+        200719
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "036-name-E-down-before.vsf",
+      "after": "036-name-E-down-matrix.vsf",
+      "before_sha256": "0919bdea9d565d3aab487e9d1451d06fc3587a01fd502c073d3cde0523a270a8",
+      "after_sha256": "338ddfa6fd26ab1554d5a31ed9474ea6372f39aa57046d9b6cfa2fa62865f266",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-E-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200635,
+        200719
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "037-name-E-up-before.vsf",
+      "after": "037-name-E-up-matrix.vsf",
+      "before_sha256": "8e11771dbd706fb8a5a71aa2bff481934b622ff34b6d202b644cc23dd4b05ee5",
+      "after_sha256": "60eee12a083a1be59a29372c8db5d293582eea362ef5717027a4efb2aa897085",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 14,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-E-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "N"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16
+      ],
+      "changed_byte_offsets": [
+        200647,
+        200723
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "038-name-N-down-before.vsf",
+      "after": "038-name-N-down-matrix.vsf",
+      "before_sha256": "ec99c73c35c098a4717fac16bb2c1ba11deb65ddd298fbd4b4e3c2c990d46b10",
+      "after_sha256": "6b968eed7a3fc087a216b8d0ecff770c2f96e784dad1fbd760d0bc7e2a20846e",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-N-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200647,
+        200723
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "039-name-N-up-before.vsf",
+      "after": "039-name-N-up-matrix.vsf",
+      "before_sha256": "4853fe6098517a581778bf0349049fc831c9087ea1cf12c938aa7f10e7beda69",
+      "after_sha256": "b09c9ee8839f75512567260df9afe5d8faf324511ffc1c29b52f807728fe65cb",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 39,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-N-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "I"
+      ],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200647,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "040-name-I-down-before.vsf",
+      "after": "040-name-I-down-matrix.vsf",
+      "before_sha256": "cce32a1494f7cf74a4b5f4944008f18341cd325054122e4af24d4340715d8024",
+      "after_sha256": "df3424a4938f22d72f7bbb02ea23dc5674706d5d3e320b6e94a7cdcacf4edfce",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-I-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200647,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "041-name-I-up-before.vsf",
+      "after": "041-name-I-up-matrix.vsf",
+      "before_sha256": "5e37e08f2fc5475ef730004b3e3556dbdd2b5851f3711d19b14e78ab68489aef",
+      "after_sha256": "6680f07efc174b70a42087ba69f337a551ac73acbadd1c070d70d8ffbcba63ef",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 33,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-I-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "E"
+      ],
+      "keyarr": [
+        0,
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "changed_byte_offsets": [
+        200635,
+        200719
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "042-name-E-down-before.vsf",
+      "after": "042-name-E-down-matrix.vsf",
+      "before_sha256": "6eb306712419621e05e59bf18df1bfc8310bda3e2b38361567a13c33dd6e9868",
+      "after_sha256": "eb5d07cb71cc7e17cbc1eef208ddb0bd52819733c3aca599646c83be3348b191",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-E-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200635,
+        200719
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "043-name-E-up-before.vsf",
+      "after": "043-name-E-up-matrix.vsf",
+      "before_sha256": "b14b230d569f43605750930ada917128b4f0257ff05d3248b1d7f6c2fb60b170",
+      "after_sha256": "1b56afbc5361ab34356432e58c0d3ccd6a5d714e175cec697c6c3c51a4650fc4",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 14,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-E-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "D"
+      ],
+      "keyarr": [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200639,
+        200703
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "044-name-D-down-before.vsf",
+      "after": "044-name-D-down-matrix.vsf",
+      "before_sha256": "17f8ba4fffa0e9a66b3df08e7b1c0ef18cda3e3fad36f3fb9ecea9b2c51afb4b",
+      "after_sha256": "0636f290e67f966f56452d0e43852fe1f15bdca08e915bed511985add6f8de09",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-D-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200639,
+        200703
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "045-name-D-up-before.vsf",
+      "after": "045-name-D-up-matrix.vsf",
+      "before_sha256": "51148fec4b3888c1ed628f99813f5c607bfabb9e6472d44cb005ad7cd15eb6d3",
+      "after_sha256": "c2668cf970adac4dd54343f01d6d24b34c529dac70cb2448d79cd166867d6aa8",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 18,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-D-up"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [
+        "RETURN"
+      ],
+      "keyarr": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "046-name-RETURN-down-before.vsf",
+      "after": "046-name-RETURN-down-matrix.vsf",
+      "before_sha256": "b8b6ec9175cce839bc12093f5a3322589476e10447d12591408737487618480f",
+      "after_sha256": "2be0ab19ed808ef37ca186fdc20a4915e5ad2982f7ab02113f3da48bcebbfdba",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 64,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-RETURN-down"
+    },
+    {
+      "module": {
+        "offset": 200609,
+        "size": 118,
+        "major": 1,
+        "minor": 1
+      },
+      "pressed": [],
+      "keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rev_keyarr": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_byte_offsets": [
+        200631,
+        200699
+      ],
+      "other_snapshot_bytes_unchanged": true,
+      "before": "047-name-RETURN-up-before.vsf",
+      "after": "047-name-RETURN-up-matrix.vsf",
+      "before_sha256": "bc759e97d861847901e7c07714d68988065ee7c99ad0221527b213c30ead72da",
+      "after_sha256": "afc853068d6f78fec6981e232f36369bfc7edece638987b9aea5244bba749e9f",
+      "c64_ram_unchanged": true,
+      "pc_unchanged": true,
+      "kernal_c5_before_scanning": 1,
+      "kernal_c6_before_scanning": 0,
+      "tag": "name-RETURN-up"
+    }
+  ],
+  "inputs": [
+    {
+      "tag": "cold menu neutral",
+      "bits": 0,
+      "PC": 3567
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "menu selection",
+      "bits": 2,
+      "PC": 3567
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 3341
+    },
+    {
+      "tag": "accept menu",
+      "bits": 16,
+      "PC": 3567
+    },
+    {
+      "tag": "release menu FIRE",
+      "bits": 0,
+      "PC": 17501
+    },
+    {
+      "tag": "first title FIRE",
+      "bits": 16,
+      "PC": 18404
+    },
+    {
+      "tag": "release first title FIRE",
+      "bits": 0,
+      "PC": 17501
+    },
+    {
+      "tag": "accept cabbies",
+      "bits": 16,
+      "PC": 21239
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 17501
+    },
+    {
+      "tag": "accept shift",
+      "bits": 16,
+      "PC": 21752
+    },
+    {
+      "tag": "joystick",
+      "bits": 0,
+      "PC": 24344
+    },
+    {
+      "tag": "cold menu neutral",
+      "bits": 0,
+      "PC": 3567
+    }
+  ],
+  "states": [
+    {
+      "tag": "cold-automatic-menu",
+      "PC": 3567,
+      "tainted": 0,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 0,
+      "cabbies": 0,
+      "secret_kill": 0,
+      "manual_selector": 0
+    },
+    {
+      "tag": "after-menu-original-cabbie-setup",
+      "PC": 21239,
+      "tainted": 0,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 0,
+      "cabbies": 0,
+      "secret_kill": 0,
+      "manual_selector": 0
+    },
+    {
+      "tag": "before-genuine-last-life-crash",
+      "PC": 24384,
+      "tainted": 0,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f444558202020202020202020200420202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 0,
+      "cabbies": 1,
+      "secret_kill": 0,
+      "manual_selector": 0
+    },
+    {
+      "tag": "after-original-gameover",
+      "PC": 18404,
+      "tainted": 0,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f4445582020202020202020202004202035302e30300044454e4945442020202020202020200120202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 0,
+      "cabbies": 1,
+      "secret_kill": 0,
+      "manual_selector": 0
+    },
+    {
+      "tag": "fresh-reload-menu",
+      "PC": 3567,
+      "tainted": 0,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f4445582020202020202020202004202035302e30300044454e4945442020202020202020200120202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 0,
+      "cabbies": 0,
+      "secret_kill": 0,
+      "manual_selector": 0
+    },
+    {
+      "tag": "fresh-reload-original-score-table",
+      "PC": 3567,
+      "tainted": 0,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "313033322e383200434f4445582020202020202020202004202035302e30300044454e4945442020202020202020200120202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 0,
+      "cabbies": 0,
+      "secret_kill": 0,
+      "manual_selector": 0
+    }
+  ],
+  "checks": [
+    {
+      "disabled_hotkey": "F1",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "F3",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "F5",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "L",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "M",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "F",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "C",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "1",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "P",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "K",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "I",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "E",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "S",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "V",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "F7",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "CBM",
+      "ignored_without_taint": true
+    },
+    {
+      "disabled_hotkey": "LEFTARROW",
+      "ignored_without_taint": true
+    },
+    {
+      "genuine_last_life_crash": true,
+      "score_entry": true,
+      "player": 0,
+      "name": "DENIED"
+    },
+    {
+      "fresh_process_true1541_reload_250_bytes_exact": true
+    }
+  ],
+  "sessions": [
+    {
+      "owned_pid": 46840,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    },
+    {
+      "owned_pid": 39700,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    }
+  ],
+  "no_code_PC_register_flag_latch_table_writes": true,
+  "no_game_GETIN_feed": true,
+  "component_qualification_only": true,
+  "drive_before": {
+    "Drive8TrueEmulation": 1,
+    "TrapDevice8": 0,
+    "Drive8Type": 1541
+  },
+  "all40008_BASIC_payload_bytes_verified": true,
+  "native_call_counts": {
+    "ScoreRunBegin": 1,
+    "ScoreEntryGate": 1,
+    "ScoreSave": 1,
+    "ScoreResetBegin": 0,
+    "ScoreMarkUsed": 0
+  },
+  "mapped_KERNAL_SAVE_calls": 1,
+  "other_disk_files_unchanged": true,
+  "after_disk_sha256": "3da1a9b996aee2c00fd7067ce87415146a95dc339410bd8a16ef52df24da80cb",
+  "drive_reload": {
+    "Drive8TrueEmulation": 1,
+    "TrapDevice8": 0,
+    "Drive8Type": 1541
+  },
+  "final_table": "313033322e383200434f4445582020202020202020202004202035302e30300044454e4945442020202020202020200120202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+  "bound_sources_unchanged": true,
+  "capture_hashes": {}
+}

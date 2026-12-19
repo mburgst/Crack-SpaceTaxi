@@ -1,0 +1,3 @@
+Current scope: existing startup regression plus a fresh current-game
+full25, Mystery/ending, earned score SAVE, fresh disk reload and original
+highscore UI qualification. See the root full-playthrough report.

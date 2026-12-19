@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "date": "2026-10-17",
+  "candidate_sha256": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+  "final_d64_sha256": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+  "literal_source_sha256": "8bac6cded5c5924901adbfa155427f63b199f4432ad12592b0d2198f56612222",
+  "report_sha256": "929f80efaec560fe0da4e17c3cae43d0aa638fc4638cf22b65f4c0d40de83f1c",
+  "report_producer_sha256": "a6eee34374bf5003fa593bc0a984e3601a90562bfe14e8da5e46a9e8484fa0e2",
+  "primary_native_receipts": {
+    "continuous-and-oneshot-01/qualification.json": "433937eb2d5a9f42924551ccf1337442e31d9f34830393f4ff8dbe7a0392f879",
+    "controls/trained-clean-01/qualification.json": "225d13ff03dee8e7a35fe84b16312a36c9a55844c9e239087a1a0991d77be216",
+    "controls/multiplayer-tainted-01/qualification.json": "861908d4e37ba01d75e1a77b0d5d54f4c5214d5deb2ff14d5d5d629c5b950e90",
+    "controls/denied-keys-clean-01/qualification.json": "9e1e0044c75f26fbb49e85bdb74c60c75ee001c624e8b4c6589d5ad71811f813",
+    "controls/original-secret-01/qualification.json": "7757ba8db3a02b196dc9d380bc33f3fb1578b9c956ba49a7c1808ae568bebe1a",
+    "controls/original-manual-01/qualification.json": "0b5a1bd40d54b04bf69efb78bb013096e8b30b79d9927ae3262ce3b0e09ec5e2",
+    "controls/original-unlock-guard-01/qualification.json": "48c13db3823043f6e5a74930685dc215dec304eff89db57ac3e04660cf774fd6",
+    "reset/cold-menu-01/qualification.json": "b210f7e71f8bae657a0d98e4d24508eaacf8752a6af05ff1d53cedba81bb525b",
+    "reset/tainted-menu-01/qualification.json": "f51607355e8d2845cc40e48932318e29bacee736032da8ea2fa6200ecc6b0c71",
+    "reset/tainted-original-01/qualification.json": "72b82af77cefbd46247bc7e0b9f1f19eb9154f75b637cdedbaf7ffa9f73e4727"
+  },
+  "independent_native_audit_sha256": "b6063a05a4c66f17fa6810c13c3826fa404413208ae1e25777aee882393dd5dc",
+  "emitted_code_audit_sha256": "662bc9ccfcf2b66bda3bb46a89d099f2b562936aec1e858bdf7b932fb85ad1d1",
+  "native_passed_receipts": 10,
+  "successful_native_sessions": 20,
+  "diagnostic_sessions": 2,
+  "all22_owned_sessions_closed_normally": true,
+  "remaining_VICE_processes": 0,
+  "runtime_unchanged": true,
+  "no_runtime_fix_required": true,
+  "qualified_source_archive_unchanged_sha256": "64dc76ff35290e8dadf45af67187a6021201611d0beb423d9b10053f2f7d54bc"
+}

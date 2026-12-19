@@ -1,0 +1,4071 @@
+{
+  "status": "passed",
+  "candidate_base_prg_sha256": "5da18d16d5f6e859ed07a770fe3f0a2d7a4786dcb203162068ef97a3add4635e",
+  "cases": 64,
+  "screen_and_colour_bytes_compared": 131072,
+  "replacement_ranges": [
+    {
+      "start": "0x5642",
+      "end_exclusive": "0x569f",
+      "bytes": 93
+    },
+    {
+      "start": "0x57ea",
+      "end_exclusive": "0x57fa",
+      "bytes": 16
+    }
+  ],
+  "new_reusable_holes": [
+    {
+      "start": "0x569f",
+      "end_exclusive": "0x56ca",
+      "bytes": 43
+    },
+    {
+      "start": "0x57fa",
+      "end_exclusive": "0x5883",
+      "bytes": 137
+    }
+  ],
+  "reclaimed_bytes": 180,
+  "rows": [
+    {
+      "seed": 0,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 0,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 1,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 1,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 2,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 2,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 3,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 3,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 4,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 4,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 5,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 5,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 6,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 6,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 7,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 7,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 8,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 8,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 9,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 9,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 10,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 10,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 11,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 11,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 12,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 12,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 13,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 13,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 14,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 14,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 15,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 15,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 16,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 16,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 17,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 17,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 18,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 18,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 19,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 19,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 20,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 20,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 21,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 21,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 22,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 22,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 23,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 23,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 24,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 24,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 25,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 25,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 26,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 26,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 27,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 27,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 28,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 28,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 29,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 29,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 30,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 30,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 31,
+      "screen": "credits",
+      "draws": [
+        {
+          "pointer": 22229,
+          "x": 1,
+          "y": 5,
+          "colour": 0
+        },
+        {
+          "pointer": 22267,
+          "x": 13,
+          "y": 7,
+          "colour": 6
+        },
+        {
+          "pointer": 22283,
+          "x": 13,
+          "y": 9,
+          "colour": 0
+        },
+        {
+          "pointer": 22295,
+          "x": 0,
+          "y": 11,
+          "colour": 0
+        },
+        {
+          "pointer": 22331,
+          "x": 0,
+          "y": 13,
+          "colour": 0
+        },
+        {
+          "pointer": 22366,
+          "x": 0,
+          "y": 15,
+          "colour": 0
+        },
+        {
+          "pointer": 22400,
+          "x": 1,
+          "y": 22,
+          "colour": 0
+        },
+        {
+          "pointer": 22438,
+          "x": 2,
+          "y": 24,
+          "colour": 0
+        }
+      ],
+      "original_steps": 4284,
+      "compact_steps": 4435,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x56ca",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    },
+    {
+      "seed": 31,
+      "screen": "secret",
+      "draws": [
+        {
+          "pointer": 22792,
+          "x": 1,
+          "y": 1,
+          "colour": 1
+        },
+        {
+          "pointer": 22827,
+          "x": 1,
+          "y": 3,
+          "colour": 1
+        },
+        {
+          "pointer": 22850,
+          "x": 1,
+          "y": 5,
+          "colour": 1
+        },
+        {
+          "pointer": 22876,
+          "x": 1,
+          "y": 6,
+          "colour": 1
+        },
+        {
+          "pointer": 22901,
+          "x": 1,
+          "y": 7,
+          "colour": 1
+        },
+        {
+          "pointer": 22935,
+          "x": 1,
+          "y": 8,
+          "colour": 1
+        },
+        {
+          "pointer": 22972,
+          "x": 1,
+          "y": 9,
+          "colour": 1
+        },
+        {
+          "pointer": 23011,
+          "x": 1,
+          "y": 10,
+          "colour": 1
+        },
+        {
+          "pointer": 23035,
+          "x": 1,
+          "y": 11,
+          "colour": 1
+        }
+      ],
+      "original_steps": 4655,
+      "compact_steps": 4826,
+      "screen_and_colour_identical": true,
+      "ending_pc": "0x5883",
+      "ending_sp": "0xd7",
+      "same_ordered_original_draws": true
+    }
+  ],
+  "limits": [
+    "Bounded py65 execution of the draw spans, not native VICE.",
+    "Zero-page 68/69 is advanced past the last string; original following instructions replace input/screen scratch before use.",
+    "A/X/Y/P and dead stack cells need not match at the pre-poll boundary; PC and SP do.",
+    "Only normal original text mode with 71B8=0, 71BB=FF and 71BC=0 is claimed."
+  ]
+}

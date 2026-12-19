@@ -1,0 +1,137 @@
+{
+  "status": "failed",
+  "case": "tainted-menu-reset-visible-UI-followup",
+  "scope": "Read-only fresh VICE UI capture for the already qualified tainted-menu reset.\n\nThe first native receipt's score bytes and screen RAM passed, but its screenshot\nwas black. Preserve that evidence and independently cold boot the actual reset\ndisk again. Disable warp at the visible UI to let native raster capture settle.\nNo game RAM, code, registers, flags or score writes are permitted.\n",
+  "candidate_sha256": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+  "final_d64_sha256": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+  "actual_earned_score_source": "Analysis\\updated-d64-playthrough-20261017\\full-d64-01\\SpaceTaxi-Ultimate-played.d64",
+  "actual_full_receipt_sha256": "c9b3000d362986d036226592f02f6ec1702140db4aa00cd04347ee0ba1285bdf",
+  "working_disk": "Analysis\\updated-score-policy-20261017\\reset\\tainted-menu-ui-followup-01\\SpaceTaxi-policy-test.d64",
+  "before_disk_sha256": "f49a037b5ec44a456cddf0c2d075154a7665a1ef1679a266b1a40cced93a18ce",
+  "seed_table": "20202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+  "source_bindings": {
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\reset\\qualify_empty_ui_followup.py": "0616b8da9e2a657eb8f422c6009c0a92b7f033bf159025f76af45f8b08af878e",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\policy_common.py": "65da451a011f5001dd459bcfdb1882f327098fba66d12e6ebc9a09f86a40fd8d",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\score-disk-20261016\\native-policy\\qualify_scores_native_v3.py": "9632c016788966d39f4aeeb26768d24ff695b1f423c4b75fb5b90e7703567ba4",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateStartupMenu\\build\\SpaceTaxi-Ultimate.dali.prg": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateStartupMenu\\build\\SpaceTaxi-Ultimate.d64": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateStartupMenu\\build\\SpaceTaxi.labels": "0c50d1ac0af7e7a5506b0c5bd1e7ac2d5ce9632856a494e06ae84b36cb50c434",
+    "C:\\C64\\Source\\Space_Taxi\\UltimateStartupMenu\\build\\menu.labels": "a62fa8a7966d12c45b4b2f65037049c1f6c75b2663547cbb59ca05ae6a9b9507",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-d64-playthrough-20261017\\full-d64-01\\qualification.json": "c9b3000d362986d036226592f02f6ec1702140db4aa00cd04347ee0ba1285bdf",
+    "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\reset\\tainted-menu-01\\qualification.json": "f51607355e8d2845cc40e48932318e29bacee736032da8ea2fa6200ecc6b0c71",
+    "Analysis\\updated-score-policy-20261017\\reset\\tainted-menu-01\\SpaceTaxi-policy-test.d64": "f49a037b5ec44a456cddf0c2d075154a7665a1ef1679a266b1a40cced93a18ce"
+  },
+  "fixtures": [],
+  "matrix": [],
+  "inputs": [
+    {
+      "tag": "cold menu neutral",
+      "bits": 0,
+      "PC": 3567
+    },
+    {
+      "tag": "accept allNO startup menu",
+      "bits": 16,
+      "PC": 3567
+    },
+    {
+      "tag": "release startup menu FIRE",
+      "bits": 0,
+      "PC": 17501
+    },
+    {
+      "tag": "original title UP",
+      "bits": 1,
+      "PC": 18404
+    },
+    {
+      "tag": "release UP",
+      "bits": 0,
+      "PC": 19487
+    }
+  ],
+  "states": [
+    {
+      "tag": "cold-automatic-menu",
+      "PC": 3567,
+      "tainted": 0,
+      "force_reset": 0,
+      "read_valid": 1,
+      "device": 8,
+      "flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "permissions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table": "20202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200020202020202020002020202020202020202020202020200000ff00ff690000970000",
+      "cabbie": 0,
+      "cabbies": 0,
+      "secret_kill": 0,
+      "manual_selector": 0
+    }
+  ],
+  "checks": [],
+  "sessions": [
+    {
+      "owned_pid": 21260,
+      "quit_attempted": true,
+      "kill_used": false,
+      "returncode": 0,
+      "process_closed": true,
+      "quit_acknowledged": true
+    }
+  ],
+  "no_code_PC_register_flag_latch_table_writes": true,
+  "no_game_GETIN_feed": true,
+  "component_qualification_only": true,
+  "source_reset_receipt": "C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\reset\\tainted-menu-01\\qualification.json",
+  "source_reset_receipt_sha256": "f51607355e8d2845cc40e48932318e29bacee736032da8ea2fa6200ecc6b0c71",
+  "actual_tested_reset_disk": "Analysis\\updated-score-policy-20261017\\reset\\tainted-menu-01\\SpaceTaxi-policy-test.d64",
+  "source_reset_disk_sha256": "f49a037b5ec44a456cddf0c2d075154a7665a1ef1679a266b1a40cced93a18ce",
+  "earlier_capture_limitation": "Original tainted-menu-01 screenshot was black; screen RAM and reset/reload250 byte checks passed.",
+  "zero_game_RAM_writes": true,
+  "captures": [],
+  "drive_before": {
+    "Drive8TrueEmulation": 1,
+    "TrapDevice8": 0,
+    "Drive8Type": 1541
+  },
+  "all40008_BASIC_payload_bytes_verified": true,
+  "error": "RuntimeError('VICE command $52 error $8F')",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\reset\\qualify_empty_ui_followup.py\", line 41, in main\n    c.resource_integer(h.v,'WarpMode',0)\n  File \"C:\\C64\\Source\\Space_Taxi\\UltimateFixes\\tests\\qualify_keyboard.py\", line 128, in resource_integer\n    vice.request(0x52,bytes([1,len(encoded)])+encoded+b\"\\4\"+struct.pack(\"<I\",value))\n  File \"C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\reset\\qualify_empty_ui_followup.py\", line 18, in request\n    return super().request(cmd,body,timeout)\n  File \"C:\\C64\\Source\\Space_Taxi\\Analysis\\updated-score-policy-20261017\\policy_common.py\", line 52, in request\n    return super().request(cmd,body,timeout)\n  File \"C:\\C64\\Source\\Space_Taxi\\Analysis\\score-disk-20261016\\native-policy\\qualify_scores_native_v3.py\", line 44, in request\n    return super().request(cmd,body,timeout)\n  File \"C:\\C64\\Source\\Space_Taxi\\UltimateFixes\\tests\\vice_binary.py\", line 132, in request\n    raise RuntimeError(\"VICE command ${:02X} error ${:02X}\".format(command, error))\nRuntimeError: VICE command $52 error $8F\n"
+}

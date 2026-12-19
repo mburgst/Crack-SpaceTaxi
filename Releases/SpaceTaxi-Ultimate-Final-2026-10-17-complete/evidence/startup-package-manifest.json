@@ -1,0 +1,288 @@
+{
+  "status": "passed_startup_and_regression_qualification_and_package",
+  "candidate_sha256": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55",
+  "d64_sha256": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237",
+  "literal_source_sha256": "8bac6cded5c5924901adbfa155427f63b199f4432ad12592b0d2198f56612222",
+  "current_full_25_level_playthrough_claim": false,
+  "historical_full25_candidate_sha256": "af72bdc61ecee981282f5873f232d10826a5f0f49cce926cfbba3c1e964150ce",
+  "original_only_game_implementation": true,
+  "foreign_release_code_assets": [],
+  "source_and_WIP_preservation_file_count": 665,
+  "native_receipts": {
+    "core": {
+      "source": "Analysis\\startup-menu-20261017\\native-core-01",
+      "sha256": "b11d8ee255cddb4115a81144d371d7f4aa1f324838af24c415d49840acb58199",
+      "owned_pids": [
+        34156
+      ]
+    },
+    "preview": {
+      "source": "Analysis\\startup-menu-20261017\\native-preview-01",
+      "sha256": "54006f07a205bac18e98e83aedead28c2a31a003e1eac114187db0a085dff84c",
+      "owned_pids": [
+        39992
+      ]
+    },
+    "disk": {
+      "source": "Analysis\\startup-menu-20261017\\native-true1541-01",
+      "sha256": "f06d4c123308a2bbdbd9a1c396415c0fcda761b03d2dd129a63a71bc727ca5fd",
+      "owned_pids": [
+        37116
+      ]
+    },
+    "fire": {
+      "source": "Analysis\\startup-menu-20261017\\native-FIRE-01",
+      "sha256": "35dfd151f5a53990f224ea0bd5d7c85ef4b547d75804118807e89eafa63d8c6f",
+      "owned_pids": [
+        6644
+      ]
+    }
+  },
+  "packager_sha256": "f1060a03a9cb1067bce8d4fcfea6fd25e5e1633dd73910ddc191fbaa716532d3",
+  "archive_payloads": {
+    "Assemble.cmd": {
+      "bytes": 658,
+      "sha256": "29a311068b54199f3b62efe04fb2348f2b703bf7df434f3274b6c2656dac4848"
+    },
+    "DocumentationReader/Build.cmd": {
+      "bytes": 655,
+      "sha256": "644fdc82654b953e322a20c8da8ec60f439377e8d0af351fb3b2350e973e3057"
+    },
+    "DocumentationReader/DOCUMENTS.txt": {
+      "bytes": 22673,
+      "sha256": "9953ec8dbef4037f427d299d7ff4b2b73ed7d2407544b11a03813c88301c334f"
+    },
+    "DocumentationReader/Original-Instructions.txt": {
+      "bytes": 1147,
+      "sha256": "49a454619482002d69785e9f139f0a2150de2ef58d84663d49dea868b8ef5fc3"
+    },
+    "DocumentationReader/PROVENANCE.txt": {
+      "bytes": 5197,
+      "sha256": "e67997ae5df8b57966aa4262d4c7129773e05b6ab650fd8b9a729984571faf20"
+    },
+    "DocumentationReader/README.txt": {
+      "bytes": 4330,
+      "sha256": "03a55cb480e97f6e59765aef4452ae749b417982732420565f2606d4d0316362"
+    },
+    "DocumentationReader/SpaceTaxi-Docs.asm": {
+      "bytes": 200631,
+      "sha256": "e7af690ee432ab58153e86e93636bf56c1a556c72858d4a339a0284ee2341da5"
+    },
+    "DocumentationReader/build/SpaceTaxi-Docs.dali.prg": {
+      "bytes": 11280,
+      "sha256": "1763e4f8d328a01ba1f1794b7d2507c8b0d8b604cdee3b9e1658eadfd9eb44a9"
+    },
+    "HIGHSCORES.txt": {
+      "bytes": 2388,
+      "sha256": "48f57c339eb8cc62719718d93939e70fffc78d6ee570607954ac3b20510caaea"
+    },
+    "HOOKS.txt": {
+      "bytes": 2480,
+      "sha256": "54d5ae899f486ee155e51627c58f378393ffd7b1bfa9d1094044b2131c3c7d3b"
+    },
+    "README.txt": {
+      "bytes": 2028,
+      "sha256": "0b3f725b219fcf7ac3d1054d7f5b0beab37db5f33a9194585eea7ac54e00d248"
+    },
+    "STARTUP_QUALIFICATION.json": {
+      "bytes": 2064,
+      "sha256": "dfd32368c2205bceff2af9b96d9dbd74215774269690c565723361c32a983a1b"
+    },
+    "STARTUP_QUALIFICATION.txt": {
+      "bytes": 3218,
+      "sha256": "4d8251eedc9beee44c35061bbefb077fb18f1a6d4268033e8dc8e5cc7354a6b0"
+    },
+    "SpaceTaxi-Standalone.asm": {
+      "bytes": 476868,
+      "sha256": "8bac6cded5c5924901adbfa155427f63b199f4432ad12592b0d2198f56612222"
+    },
+    "SpaceTaxi-Ultimate.d64": {
+      "bytes": 174848,
+      "sha256": "6ff37b59a03e204b86b3d6b62241a472fff18bc42cf84d39d285d4b0babcb237"
+    },
+    "SpaceTaxi-Ultimate.dali.prg": {
+      "bytes": 40010,
+      "sha256": "c77d1dad79690841750b417241b9d8ea77418bebca8003cce2137efa3fa3de55"
+    },
+    "TAXI-HISCORES.prg": {
+      "bytes": 252,
+      "sha256": "80b8cfc8f8af9d5fd121ddafc79873afb48ff260b708015dc0567e1c775416e9"
+    },
+    "TRAINER_OPTIONS.txt": {
+      "bytes": 8814,
+      "sha256": "f19813365dd0bae7e647a0fda7bbb1ca5d3e098904ec8746c096d82e71b21e11"
+    },
+    "evidence/current/SCOPE.txt": {
+      "bytes": 937,
+      "sha256": "3a30c31cfd6d290b2174c10b8b88ac1ecbfccdd3d74670a91de8412289a302d3"
+    },
+    "evidence/current/audit_native_results.py": {
+      "bytes": 2952,
+      "sha256": "5322c9f1c31ba15ad643b441c0a03e9a55e40cb8b3800494a01c820f997e4c61"
+    },
+    "evidence/current/audit_source_and_rebuild.py": {
+      "bytes": 4630,
+      "sha256": "009820fce52eaf9fe5b482da464cf0b794c2c8498c4868d83c56fc95aa073c1a"
+    },
+    "evidence/current/build/SpaceTaxi-Ultimate.candidate-manifest.json": {
+      "bytes": 37668,
+      "sha256": "5f8188a1c4f92f47417fe42fd0d420107845826b293ea8969094026500ef66a9"
+    },
+    "evidence/current/build/SpaceTaxi.labels": {
+      "bytes": 21248,
+      "sha256": "0c50d1ac0af7e7a5506b0c5bd1e7ac2d5ce9632856a494e06ae84b36cb50c434"
+    },
+    "evidence/current/build/byte-verification.json": {
+      "bytes": 2428,
+      "sha256": "b89e9e4694e3e13918297181c30cd932d1caf7506ff8d890c2ab4cd1a47b1976"
+    },
+    "evidence/current/build/clean-rebuild.json": {
+      "bytes": 601,
+      "sha256": "6f52f2aa5d7971f43f5d3026be3535ec246362b62568600828e3de4c05efb74a"
+    },
+    "evidence/current/build/menu.labels": {
+      "bytes": 762,
+      "sha256": "a62fa8a7966d12c45b4b2f65037049c1f6c75b2663547cbb59ca05ae6a9b9507"
+    },
+    "evidence/current/native-core/cold-menu-all-trainers-yes.png": {
+      "bytes": 6251,
+      "sha256": "2e513adba1d6f7e3faab33978fc10ccfe08debf8bace3e22bfccb85f299fee75"
+    },
+    "evidence/current/native-core/cold-menu.png": {
+      "bytes": 6009,
+      "sha256": "99afd383c22cbae9646cd2c93ec94261bd1f35c3c8de87624296a00d7860048b"
+    },
+    "evidence/current/native-core/later-menu-all-no.png": {
+      "bytes": 6050,
+      "sha256": "8d88a64434597333355ce99fb3213281095ab1710eec82e341583cf1f6e17cd3"
+    },
+    "evidence/current/native-core/original-title-after-RETURN.png": {
+      "bytes": 3859,
+      "sha256": "9ef3706de7d9220bfdd933b15dd8f15ae58fc4c6b03c90156a72d82af3f02976"
+    },
+    "evidence/current/native-core/qualification.json": {
+      "bytes": 124614,
+      "sha256": "b11d8ee255cddb4115a81144d371d7f4aa1f324838af24c415d49840acb58199"
+    },
+    "evidence/current/native-core/second-game-clean.png": {
+      "bytes": 3229,
+      "sha256": "97a1a16df772d69d7cc8daccad29612f2fcbfd6c3133c4702a519c563236b38e"
+    },
+    "evidence/current/native-core/vice.lifecycle.jsonl": {
+      "bytes": 3460,
+      "sha256": "67706489dff7264d131c3f27ee67e6ba76036f43451dab07b4b05d67c6efa8c2"
+    },
+    "evidence/current/native-disk/cold-menu.png": {
+      "bytes": 6009,
+      "sha256": "99afd383c22cbae9646cd2c93ec94261bd1f35c3c8de87624296a00d7860048b"
+    },
+    "evidence/current/native-disk/qualification.json": {
+      "bytes": 7050,
+      "sha256": "f06d4c123308a2bbdbd9a1c396415c0fcda761b03d2dd129a63a71bc727ca5fd"
+    },
+    "evidence/current/native-disk/true1541-clean-game.png": {
+      "bytes": 2919,
+      "sha256": "e0a06835de6d593ce5b0fd23410b12f97b996e8ce2e8a18c4d7dd3ac5e6555cd"
+    },
+    "evidence/current/native-disk/true1541-original-title.png": {
+      "bytes": 4131,
+      "sha256": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533"
+    },
+    "evidence/current/native-disk/vice.lifecycle.jsonl": {
+      "bytes": 3609,
+      "sha256": "8e3c222f22867fbb2cfe46e166d27b0ce14d8d1c631d4ff62c7caefc519a39e6"
+    },
+    "evidence/current/native-fire/menu-held-FIRE.png": {
+      "bytes": 6009,
+      "sha256": "99afd383c22cbae9646cd2c93ec94261bd1f35c3c8de87624296a00d7860048b"
+    },
+    "evidence/current/native-fire/original-cabbies.png": {
+      "bytes": 1484,
+      "sha256": "16c0870eafa5d6e171572db2043eaef695f27e7e134f2e6c5cd9e0d63c2941d1"
+    },
+    "evidence/current/native-fire/qualification.json": {
+      "bytes": 1579,
+      "sha256": "35dfd151f5a53990f224ea0bd5d7c85ef4b547d75804118807e89eafa63d8c6f"
+    },
+    "evidence/current/native-fire/title-after-FIRE-release.png": {
+      "bytes": 4131,
+      "sha256": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533"
+    },
+    "evidence/current/native-fire/vice.lifecycle.jsonl": {
+      "bytes": 3432,
+      "sha256": "ab2b64e1561a25e9537e70cdc956aeefa9f553138268bb47f96b99d35c3bc9cc"
+    },
+    "evidence/current/native-preview/cold-menu-ending-preview-yes.png": {
+      "bytes": 6064,
+      "sha256": "f04cf77668c92f44301245ee2627f467996d556c27eb00b59be76dbce2f63be7"
+    },
+    "evidence/current/native-preview/cold-menu.png": {
+      "bytes": 6009,
+      "sha256": "99afd383c22cbae9646cd2c93ec94261bd1f35c3c8de87624296a00d7860048b"
+    },
+    "evidence/current/native-preview/cold-original-ending-preview.png": {
+      "bytes": 4076,
+      "sha256": "aa7fdfb224a4c25493316ef3a8a1cbfb17f5668c0500a0fc5a43e14f753b4ea4"
+    },
+    "evidence/current/native-preview/preview-return-title.png": {
+      "bytes": 4131,
+      "sha256": "518a34301f252e7f163effef542cc87e6dd27077c8faf0e55d63a7b7166c0533"
+    },
+    "evidence/current/native-preview/qualification.json": {
+      "bytes": 12856,
+      "sha256": "54006f07a205bac18e98e83aedead28c2a31a003e1eac114187db0a085dff84c"
+    },
+    "evidence/current/native-preview/vice.lifecycle.jsonl": {
+      "bytes": 3457,
+      "sha256": "d004e161f561eb78ce61bafa08eb11ba466c23cec2b3137b1fe784b8769c3f25"
+    },
+    "evidence/current/native-qualification-summary.json": {
+      "bytes": 2522,
+      "sha256": "84996047253bc18aa0125c32d65fc808e49da2d1fc9fd8b4f36f005dd403e59a"
+    },
+    "evidence/current/qualify_fire_startup.py": {
+      "bytes": 2669,
+      "sha256": "7be802bce51b67ce5b3de5b73927cc432a0e4bf8bdba5165a54c2d945aeb3ede"
+    },
+    "evidence/current/qualify_startup_native.py": {
+      "bytes": 14492,
+      "sha256": "a469db6907e8a416f11aeb2af45cf6e1c3e1db22ec49ed3f590ee5c72c26b87e"
+    },
+    "evidence/current/root-verification.json": {
+      "bytes": 1593,
+      "sha256": "e4dc5b3896f5155ec055f4d39c5a1b816bf7c56ddc2f261f024dec6c080277ee"
+    },
+    "evidence/current/source-and-rebuild-audit.json": {
+      "bytes": 4850,
+      "sha256": "16e914198b410e78d62a4c95a7177ada41fb01d2fca257a3f3468c2fb02f6a20"
+    },
+    "evidence/native-helper-sources/candidate_paths_v1.py": {
+      "bytes": 2487,
+      "sha256": "ca6f01ebc9cf12e8aab10f48b6c611239d972cb27c9b9ea018341b42da74e844"
+    },
+    "evidence/native-helper-sources/hidden_vice.py": {
+      "bytes": 15079,
+      "sha256": "82fa086d0195514278b6910dc279934921af45bc4f6e3a234f9abd117d084283"
+    },
+    "evidence/native-helper-sources/qualify_keyboard.py": {
+      "bytes": 15280,
+      "sha256": "b5891a7ccb3f3f89bfa9278aafb268acbba7fcf1b7d2c2822038ec6cae957617"
+    },
+    "evidence/native-helper-sources/qualify_native.py": {
+      "bytes": 14826,
+      "sha256": "41dc115884ef136838b373a7948ba96e2fa6fe93700bf45f91fd735c447ae82d"
+    },
+    "evidence/native-helper-sources/qualify_scores_native.py": {
+      "bytes": 14844,
+      "sha256": "a7f40133c4ce91193b4f30c65ad091f7e20f223824abb6e6d419a8f0d0224343"
+    },
+    "evidence/native-helper-sources/vice_binary.py": {
+      "bytes": 14457,
+      "sha256": "4aae0539881e398408a70606eb5d692c01a061a716f2f3e6523eb1031750ab0d"
+    },
+    "release-tools/package_startup_release.py": {
+      "bytes": 20980,
+      "sha256": "f1060a03a9cb1067bce8d4fcfea6fd25e5e1633dd73910ddc191fbaa716532d3"
+    }
+  }
+}

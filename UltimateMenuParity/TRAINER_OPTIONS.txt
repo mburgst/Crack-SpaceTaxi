@@ -1,0 +1,119 @@
+SPACE TAXI - TRAINERS AND OPTIONS: PARITY SUCCESSOR
+
+All 18 configurable options shown in the Nostalgia V4 menu have independently
+implemented counterparts here. No Nostalgia code or assets were reused.
+New black-box component observations refine several former scope differences.
+Matching menu names alone do not establish complete parity. The measured
+No Speed Modifiers/No Environment interaction is now implemented explicitly.
+
+The grouped menu has 16 TRAINERS and 6 OPTIONS / UTILITIES. Up/down selects;
+left/right or SPACE changes; FIRE or RETURN starts the game.
+
+TRAINERS
+For the 14 continuous effects, YES starts active and permits the named hotkey.
+NO disables both the effect and its hotkey. An allowed hotkey toggles the effect
+during normal play. Refill and skip are one-shot commands: YES arms their keys,
+without executing a command at startup. Holding a key does not repeat it.
+All cabbies share these settings. Original demos, recording and ending bypass
+trainer effects and runtime trainer keys.
+
+NOSTALGIA V4 ENTRY             OUR MENU ENTRY / KEY
+Infinite Cabs                 INFINITE CABS / L
+Infinite Fuel                 INFINITE FUEL / F3
+Free Fuel                     FREE FUEL / F
+No Collisions                 NO COLLISIONS / C
+1 Fare Per Level              ONE FARE PER LEVEL / 1
+No Fare Penalties             NO FARE PENALTIES / P
+Can't Kill Fare               CANNOT KILL FARES / K
+No Control Effects            NO CONTROL EFFECTS / I
+No Environment Effects        NO ENVIRONMENT EFFECTS / E
+No Speed Modifiers            NO SPEED MODIFIERS / S
+No Moving Environments        FREEZE MOVING TERRAIN / V
+C= For Level Skip             LEVEL SKIP HOTKEY / physical LEFT ARROW
+
+Additional trainer entries beyond that V4 menu:
+NO GRAVITY / F1               Omit level gravity; momentum and thrust remain.
+FREEZE FARE TIMER / F5        Hold the normal fare clock; penalties are separate.
+SMALL TAXI / M                Original-derived 12-pixel body instead of 20 pixels.
+REFILL FUEL HOTKEY / C=       Fill the tank once per Commodore-key press; F7
+                             is a secondary key with the same permission.
+
+OPTIONS / UTILITIES
+NOSTALGIA V4 ENTRY             OUR MENU ENTRY
+Enable Easy Secret Menu       EASY SECRET MENU
+Enable Secret Level           SECRET LEVEL IN SELECTOR
+See End First                 SEE END FIRST
+Reset Scores                  RESET SCORES
+Reset Demo Files              RESET DEMO FILES
+8580 SID                      SID SPEECH MODE: AUT / 658 / 858
+
+START GAME is an action, not a nineteenth configurable option. FIRE or RETURN
+starts our version from any selected row. Section headings cannot be selected.
+
+BEHAVIOR AND PARITY LIMITS
+
+ONE FARE PER LEVEL now uses a virtual fare limit of 1, preserving all physical
+pads. An initially aboard day-start fare keeps its original Pad1 destination.
+The first selected pickup is Pad1 and then uses the original UP PLEASE exit.
+Beanstalk may grow its real terrain/pad count while fare selection stays limited
+to 1. Fuel-pad eligibility uses the virtual limit too. The actual level header
+is retained so runtime OFF resumes original comparisons; it does not rewind
+an exit request already made. This replaces the former any-aboard immediate exit.
+
+NO SPEED MODIFIERS requires NO ENVIRONMENT EFFECTS to be active too, matching
+clean independent V4 menu probes. Both together use original Beach horizontal
+17/256, vertical 17/256, gravity 1/256 and wind 0. S alone retains original level
+parameters. For example Turbo remains AX64/256, AY70/256 and gravity 6/256 with
+either option alone, but becomes17/17/1 with both active. The combined profile
+was also observed on Taxi Trainer, Blizzard, Black Hole and Magnets.
+Turning either effect OFF restores original level parameters, except for E's
+own G/L/S behavior when E remains active. F1 gravity-off retains priority.
+This deliberate interaction replaces the predecessor's fixed Trainer-A17/20.
+
+NO ENVIRONMENT EFFECTS alone removes Black Hole's attraction, leaving base gravity
+3/256 and wind 0. Magnets uses downward gravity 1/256. Blizzard and Rebound wind
+remain original. In Fast Break it bypasses only the upward-speed threshold
+and bounce, retaining original gate state, transitions, cells, velocity reset
+and sound. It does not erase all gate cells or impose an OFF reset.
+
+FREEZE MOVING TERRAIN freezes Electroids, On The Move and Shift-O-Rama.
+Mystery's terrain and hostile sprites both remain fully original. Beanstalk
+growth, Puzzler switches and Teleport portals remain available for progression.
+
+NO CONTROL EFFECTS bypasses Interference's random controls and The Switch's
+direction remap. NO COLLISIONS retains usable switches/portals and suppresses
+Rebound's bounce handling. Passenger protection remains a separate setting.
+NO FARE PENALTIES omits rough/wrong-landing fare resets and killed-fare cash
+penalties; ordinary fare decay, payments and fuel costs are separate.
+
+SMALL TAXI uses smaller original-derived body/exhaust graphics. The narrower
+opaque sprite reduces real VIC collision contacts, so it is a trainer rather
+than a purely cosmetic option. Original landing limits remain. Switching back
+to the larger taxi beside an obstacle can cause an ordinary crash.
+
+LEFT ARROW means the physical top-left C64 key beside 1, as requested. C= now
+means fuel refill. Skip finishes the current cabbie's turn through the original
+transition; with several cabbies, the level advances after all their turns end.
+
+EASY SECRET MENU permits '*' at the original Instructions screen without its
+usual unlock gate. SECRET LEVEL IN SELECTOR permits Y/Mystery in the original
+manual selector; it does not alter standard-shift progression or disable kills.
+SEE END FIRST previews the original ending before cabbie setup without spending
+lives or cashing out a turn. These are setup/access options, not runtime toggles.
+
+RESET SCORES calls the original in-RAM reset. RESET DEMO FILES resets RAM
+recording mode; all four original demo streams remain embedded and immutable.
+This disk-free version does not persist custom recordings or score changes.
+Those options do not delete or rewrite external files.
+
+SID SPEECH MODE uses automatic cold detection or forces the independently
+implemented 6581/8580 speech sustain setting. It is a startup speech option;
+it does not change the physical/emulated SID model while the game runs.
+
+New observations include paired menus plus original mutable-state component
+fixtures; they do not prove natural landing, whole reference playthroughs,
+sound parity or every trainer combination. Reference implementation and asset
+bytes were neither examined nor reused. Current successor verification is
+recorded separately; earlier full25-level evidence belongs to fcf7a398
+UltimateMenu, not this successor's runtime. Frozen packed SHA256:
+1f9472287247ca18f9e154e7f00b68c51355fa33a9b6a664ee00d80a742a0a8f

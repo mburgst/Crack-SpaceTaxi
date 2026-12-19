@@ -1,0 +1,44 @@
+LATEST FRESH RELEASE EXTRACTION / FULL PLAYTHROUGH
+17 October 2026
+
+EXTRACTED_RELEASE_PLAYTHROUGH_QUALIFICATION.txt/.json is the latest test report.
+It covers a new extraction of the previously sealed final release, running
+its packaged Build.cmd in a clean directory, then completing all 25 levels
+including Mystery and the original ending in native PAL VICE 3.10.
+CODEX $1032.82, Shift 4 was saved, reloaded through true1541 in a fresh process,
+and visibly confirmed in the original score UI in another fresh process.
+The independent audit passed 3,435,861 comparisons over 88,099 observations.
+All monitors stayed hidden and all three VICE processes closed normally.
+
+All 38 new native screenshots are in:
+  evidence/extracted-release-playthrough/full-d64-01/
+  evidence/extracted-release-playthrough/saved-score-ui/native-01/
+SCREENSHOTS.json lists their exact hashes. All 25 level captures, Mystery,
+the ending, earned name entry and reloaded score screen are included.
+The same evidence directory contains original reports, native receipts,
+independent audits, lifecycle receipts, build log and test producers.
+The four earlier root qualification report pairs and their evidence remain.
+
+This complete ZIP changes packaging/documentation only. The tested D64,
+packed PRG, standalone ASM, build scripts, reader and blank score seed retain
+their exact qualified bytes. The root D64 starts with the original blank
+score table; the test's earned score is evidence, not a preloaded score.
+
+The latest reports are preserved byte-for-byte, including original paths
+and the SHA256 of the previously tested 223-file ZIP:
+  6a89afb00c73618f7afd6f1a9e6563c2eb235350ad41b8b310e533fe80eac917
+That is the predecessor archive identity. It is not the identity of this
+new, expanded evidence archive. Its manifest/checksums and README are retained
+under evidence/history/pre-complete-*. The current inventory is the root
+RELEASE_MANIFEST.json and SHA256SUMS.txt. Core runtime/source hashes are equal.
+Historical workspace paths/imports are evidence and are not build dependencies.
+The EXTRACTED_RELEASE_PLAYTHROUGH_QUALIFICATION root pair is an exact copy
+of evidence/extracted-release-playthrough/QUALIFICATION_REPORT.txt/.json.
+Relative paths in those receipts resolve within that evidence directory;
+their recorded absolute workspace paths are intentionally unchanged.
+
+Large native trajectories, temporary snapshots, mutable score-test disks,
+duplicate clean extraction folders and verbose VICE logs are omitted.
+OMITTED_FILES.json records individual omitted diagnostic identities. All
+latest reports, 38 screenshots and normal-close lifecycle receipts are kept.
+No new emulator run was needed to add evidence; no hardware claim is made.
