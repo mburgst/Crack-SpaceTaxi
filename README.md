@@ -29,6 +29,16 @@ UP/DOWN selects, SPACE changes, RETURN accepts (joystick port 2 works too). LEFT
 skips a turn, C=/F7 refills fuel when allowed. Using a cheat disqualifies that game from
 the high-score table.
 
+**Fast-boot disk:** `FastBoot/release/SpaceTaxi-Ultimate-fastboot.d64` holds the same
+three files plus a 17-block boot file (`LOAD"*",8` and `RUN`). It installs Krill's
+loader (r194 with the author's drive fixes, 1541/1570/1571, NTSC-safe), loads the
+unchanged one-file game, uninstalls the loader and starts the game. Other drives fall
+back to the KERNAL. In VICE true-drive emulation the game starts after about 25 seconds
+instead of 102; C64 RAM at entry is byte-identical to a stock load. Build with
+`python FastBoot/build_fastboot.py` (cc65, cc1541 3.0), check with
+`python FastBoot/qualify_fastboot.py`. Checksums and qualification are in
+`FastBoot/release/`.
+
 Earlier releases are kept in `Releases/SpaceTaxi-Ultimate-Final-2026-10-17*/`.
 
 ## Building
