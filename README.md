@@ -29,6 +29,10 @@ UP/DOWN selects, SPACE changes, RETURN accepts (joystick port 2 works too). LEFT
 skips a turn, C=/F7 refills fuel when allowed. Using a cheat disqualifies that game from
 the high-score table.
 
+**New start menu (work in progress):** `UltimateTrainerKit/` puts the shared TrainerMenuKit
+menu in front of the packed game (two pages: trainers, options/utilities); the choices are
+kept for all games. See `UltimateTrainerKit/README.md`.
+
 Earlier releases are kept in `Releases/SpaceTaxi-Ultimate-Final-2026-10-17*/`.
 
 ## Building

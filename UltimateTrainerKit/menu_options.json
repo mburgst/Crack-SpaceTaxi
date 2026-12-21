@@ -1,0 +1,116 @@
+{
+ "name": "spacetaxi-options",
+ "base": "0x0000",
+ "title": [
+  "S P A C E   T A X I",
+  "ULTIMATE - OPTIONS AND UTILITIES"
+ ],
+ "items": [
+  {
+   "type": "toggle",
+   "id": "o0",
+   "text": "EASY SECRET MENU",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "* ON THE TITLE OPENS IT DIRECTLY",
+   "store": {
+    "addr": "0x02d2"
+   },
+   "key": "*"
+  },
+  {
+   "type": "toggle",
+   "id": "o1",
+   "text": "SECRET LEVEL IN SELECTOR",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "THE HIDDEN LEVEL CAN BE PICKED",
+   "store": {
+    "addr": "0x02d3"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "o2",
+   "text": "SEE END FIRST",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "SHOWS THE ENDING BEFORE THE TITLE",
+   "store": {
+    "addr": "0x02d4"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "o3",
+   "text": "RESET SCORES",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "ORIGINAL BLANK TABLE IS SAVED",
+   "store": {
+    "addr": "0x02d5"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "o4",
+   "text": "RESET DEMO FILES",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "CUSTOM DEMO RECORDINGS ARE CLEARED",
+   "store": {
+    "addr": "0x02d6"
+   }
+  },
+  {
+   "type": "choice",
+   "id": "sid",
+   "text": "SID SPEECH MODE",
+   "choices": [
+    "AUTO",
+    "6581",
+    "8580"
+   ],
+   "help": "AUTO USES THE DETECTED SID",
+   "store": {
+    "addr": "0x02d7"
+   }
+  },
+  {
+   "type": "separator",
+   "text": ""
+  },
+  {
+   "type": "action",
+   "id": "page",
+   "text": "BACK TO TRAINERS",
+   "key": "B",
+   "return": 2,
+   "help": "THE SIXTEEN TRAINER OPTIONS"
+  },
+  {
+   "type": "start",
+   "id": "start",
+   "text": "START SPACE TAXI",
+   "return": 0,
+   "cursor": true,
+   "help": "RESETS RUN ONCE, BEFORE THE TITLE"
+  }
+ ],
+ "screen": "0xbc00",
+ "charset": "rom",
+ "sprite": "0xbb80",
+ "zp": "0xf7",
+ "theme": "gold",
+ "footer": "UP/DOWN SELECT  LEFT/RIGHT CHANGE  FIRE"
+}

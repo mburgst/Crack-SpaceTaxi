@@ -1,0 +1,260 @@
+{
+ "name": "spacetaxi-trainers",
+ "base": "0x0000",
+ "title": [
+  "S P A C E   T A X I",
+  "ULTIMATE - TRAINERS"
+ ],
+ "items": [
+  {
+   "type": "toggle",
+   "id": "t0",
+   "text": "NO GRAVITY",
+   "key": "F1",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "LEVEL GRAVITY OFF, THRUST STAYS",
+   "store": {
+    "addr": "0x02c2"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t1",
+   "text": "INFINITE FUEL",
+   "key": "F3",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "THE TANK NEVER EMPTIES",
+   "store": {
+    "addr": "0x02c3"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t2",
+   "text": "FREEZE FARE TIMER",
+   "key": "F5",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "THE FARE CLOCK STANDS STILL",
+   "store": {
+    "addr": "0x02c4"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t3",
+   "text": "INFINITE CABS",
+   "key": "L",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "NO CAB IS EVER LOST",
+   "store": {
+    "addr": "0x02c5"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t4",
+   "text": "SMALL TAXI",
+   "key": "M",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "12-PIXEL TAXI BODY INSTEAD OF 20",
+   "store": {
+    "addr": "0x02c6"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t5",
+   "text": "FREE FUEL",
+   "key": "F",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "FUEL COSTS NOTHING",
+   "store": {
+    "addr": "0x02c7"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t6",
+   "text": "NO COLLISIONS",
+   "key": "C",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "WALLS AND OBJECTS CANNOT HURT",
+   "store": {
+    "addr": "0x02c8"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t7",
+   "text": "ONE FARE PER LEVEL",
+   "key": "1",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "LEVEL DONE AFTER ONE FARE",
+   "store": {
+    "addr": "0x02c9"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t8",
+   "text": "NO FARE PENALTIES",
+   "key": "P",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "ROUGH LANDINGS COST NOTHING",
+   "store": {
+    "addr": "0x02ca"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t9",
+   "text": "CANNOT KILL FARES",
+   "key": "K",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "PASSENGERS SURVIVE EVERYTHING",
+   "store": {
+    "addr": "0x02cb"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t10",
+   "text": "NO CONTROL EFFECTS",
+   "key": "I",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "NO REVERSED OR SLUGGISH STICK",
+   "store": {
+    "addr": "0x02cc"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t11",
+   "text": "NO ENVIRONMENT EFFECTS",
+   "key": "E",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "NO WIND, DARKNESS OR SIMILAR",
+   "store": {
+    "addr": "0x02cd"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t12",
+   "text": "NO SPEED MODIFIERS",
+   "key": "S",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "NO FAST OR SLOW TAXI ZONES",
+   "store": {
+    "addr": "0x02ce"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t13",
+   "text": "FREEZE MOVING TERRAIN",
+   "key": "V",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "MOVING PARTS OF A LEVEL STOP",
+   "store": {
+    "addr": "0x02cf"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t14",
+   "text": "REFILL FUEL HOTKEY",
+   "key": "C=",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "IN GAME C= OR F7 FILLS THE TANK",
+   "store": {
+    "addr": "0x02d0"
+   }
+  },
+  {
+   "type": "toggle",
+   "id": "t15",
+   "text": "LEVEL SKIP HOTKEY",
+   "key": "LEFT_ARROW",
+   "values": [
+    "NO",
+    "YES"
+   ],
+   "help": "IN GAME \u001f SKIPS THE LEVEL",
+   "store": {
+    "addr": "0x02d1"
+   }
+  },
+  {
+   "type": "separator",
+   "text": ""
+  },
+  {
+   "type": "action",
+   "id": "page",
+   "text": "MORE OPTIONS AND UTILITIES",
+   "key": "O",
+   "return": 2,
+   "help": "SECRETS, ENDING, RESETS, SID MODE"
+  },
+  {
+   "type": "start",
+   "id": "start",
+   "text": "START SPACE TAXI",
+   "return": 0,
+   "cursor": true,
+   "help": "YES: ACTIVE AT START, HOTKEY ALLOWED"
+  }
+ ],
+ "screen": "0xbc00",
+ "charset": "rom",
+ "sprite": "0xbb80",
+ "zp": "0xf7",
+ "theme": "gold",
+ "footer": "UP/DOWN SELECT  LEFT/RIGHT CHANGE  FIRE"
+}
