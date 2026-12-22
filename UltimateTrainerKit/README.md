@@ -1,7 +1,7 @@
 # Space Taxi – TrainerMenuKit start menu
 
 The CustomDemos release (2026-10-18) with its in-game setup menu replaced by the
-shared [TrainerMenuKit](../../TrainerMenuKit/README.md) menu, which now runs **before**
+shared [TrainerMenuKit](https://github.com/mburgst/TrainerMenuKit) menu, which now runs **before**
 the game, as Markus asked (2026-12-21).
 
 - The loaded file is: BASIC line, the packed game at `$0900`, then the start stage and
