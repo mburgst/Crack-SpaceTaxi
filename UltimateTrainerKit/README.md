@@ -23,4 +23,5 @@ Test: `python test_trainerkit.py` (hidden VICE, PAL and NTSC, with and without
 choices: menu values, page switch, handoff, game permissions, title, first game
 commits the 14 effect flags). Output: `build/SpaceTaxi-Ultimate.d64`.
 
-Known: the separate TAXI DOCS reader still describes the old setup menu wording.
+The TAXI DOCS reader (`DocumentationReader/`, texts in `generate_reader.py`) describes the
+new start menu. Release copy: `../Releases/SpaceTaxi-Ultimate-TrainerKit-2026-12-22/`.

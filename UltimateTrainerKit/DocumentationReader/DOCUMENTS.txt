@@ -231,14 +231,16 @@ itself make the cab invulnerable.
 =========================
 PROJECT TRAINERS: PERMISSION FIRST
 
-The setup menu separates TRAINERS from
-OPTIONS / UTILITIES. Select a row with
-UP/DOWN. LEFT/RIGHT or SPACE changes
-it. FIRE or RETURN continues to the
-original title screen. FIRE there
-begins cabbie and shift setup. This
-menu appears automatically when the
-game starts.
+The start menu appears once, before
+the game is unpacked. Page 1 holds the
+TRAINERS; O opens page 2, OPTIONS /
+UTILITIES, and B returns. Select a row
+with UP/DOWN or press the key shown
+beside it; LEFT/RIGHT changes it. FIRE
+or RETURN starts the game at the
+original title. The choices stay set
+for every game until the program is
+loaded again.
 
 For a continuous trainer, YES means
 its effect starts active and its
@@ -423,10 +425,10 @@ progression remains unchanged.
 Selecting Y does not disable hazards.
 
 MANUAL SELECTION ROUTE
-Enable both access options in setup
-and begin a game once. RUN/STOP
-returns to the title. Move the
-joystick DOWN for instructions and
+Enable both access options in the
+start menu and begin a game once.
+RUN/STOP returns to the title. Move
+the joystick DOWN for instructions and
 press *.
 
 In the secret menu, 4 selects manual
@@ -440,8 +442,9 @@ option is permitted.
 OTHER OPTIONS / UTILITIES
 
 SEE END FIRST previews the original
-ending before cabbie setup. It does
-not spend a cab or cash out a turn.
+ending once, before the original title
+appears. It does not spend a cab or
+cash out a turn.
 
 CUSTOM DEMO RECORDING
 
@@ -596,8 +599,8 @@ loading levels or continuing play.
 Original title UP displays Immortal
 Cabbies. The original instructions
 screen accepts F8 to reset the table.
-The setup RESET SCORES utility clears
-the same original table.
+The start menu's RESET SCORES utility
+clears the same original table.
 
 Resetting is a deliberate table
 operation, not a scored run. Reset

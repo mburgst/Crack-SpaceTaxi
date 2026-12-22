@@ -55,9 +55,7 @@ def main():
     run([TASS, '-q', '-i', '--cbm-prg', '-o', BUILD / 'SpaceTaxi-Ultimate.prg', '-l', BUILD / 'stage.labels', 'stage.asm'])
     prg = (BUILD / 'SpaceTaxi-Ultimate.prg').read_bytes()
     assert prg[2 + 0x0900 - 0x0801:2 + 0x0900 - 0x0801 + len(packed) - 2] == packed[2:]
-    docs = RELEASE / 'DocumentationReader/build/SpaceTaxi-Docs.dali.prg'
-    if not docs.exists():
-        docs = HERE / 'DocumentationReader/build/SpaceTaxi-Docs.dali.prg'
+    docs = HERE / 'DocumentationReader/build/SpaceTaxi-Docs.dali.prg'   # texts updated for the start menu
     disk = BUILD / 'SpaceTaxi-Ultimate.d64'
     if disk.exists(): disk.unlink()
     run([C1541, '-format', 'space taxi,st', 'd64', disk, '-write', BUILD / 'SpaceTaxi-Ultimate.prg', 'space taxi',

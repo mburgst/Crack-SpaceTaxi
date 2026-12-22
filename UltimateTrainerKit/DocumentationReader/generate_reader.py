@@ -88,7 +88,7 @@ Mystery remains the original bonus screen. Selecting it through the optional man
 '''),
 ('TRAINERS AND LIVE HOTKEYS', '''PROJECT TRAINERS: PERMISSION FIRST
 
-The setup menu separates TRAINERS from OPTIONS / UTILITIES. Select a row with UP/DOWN. LEFT/RIGHT or SPACE changes it. FIRE or RETURN continues to the original title screen. FIRE there begins cabbie and shift setup. This menu appears automatically when the game starts.
+The start menu appears once, before the game is unpacked. Page 1 holds the TRAINERS; O opens page 2, OPTIONS / UTILITIES, and B returns. Select a row with UP/DOWN or press the key shown beside it; LEFT/RIGHT changes it. FIRE or RETURN starts the game at the original title. The choices stay set for every game until the program is loaded again.
 
 For a continuous trainer, YES means its effect starts active and its hotkey may toggle it OFF and ON in play. NO means the effect is off and its hotkey has no effect. Release a trainer key before pressing it again; holding does not repeat.
 
@@ -166,13 +166,13 @@ EASY SECRET MENU: at the original instructions screen, * opens the secret menu w
 SECRET LEVEL IN SELECTOR: permits Y / Mystery in the original manual selector. Ordinary full-shift progression remains unchanged. Selecting Y does not disable hazards.
 
 MANUAL SELECTION ROUTE
-Enable both access options in setup and begin a game once. RUN/STOP returns to the title. Move the joystick DOWN for instructions and press *.
+Enable both access options in the start menu and begin a game once. RUN/STOP returns to the title. Move the joystick DOWN for instructions and press *.
 
 In the secret menu, 4 selects manual screen selection and 7 leaves that menu. FIRE returns to the title. Start again, choose the Random shift and select the desired original module letter. Y is Mystery when its selector option is permitted.
 
 OTHER OPTIONS / UTILITIES
 
-SEE END FIRST previews the original ending before cabbie setup. It does not spend a cab or cash out a turn.
+SEE END FIRST previews the original ending once, before the original title appears. It does not spend a cab or cash out a turn.
 
 CUSTOM DEMO RECORDING
 
@@ -218,7 +218,7 @@ A missing, short, overlong or wrongly addressed score file leaves the embedded t
 
 Without a disk, scores remain in RAM. Keep the disk writable to retain changes. Disk access is optional score storage rather than a requirement for loading levels or continuing play.
 
-Original title UP displays Immortal Cabbies. The original instructions screen accepts F8 to reset the table. The setup RESET SCORES utility clears the same original table.
+Original title UP displays Immortal Cabbies. The original instructions screen accepts F8 to reset the table. The start menu's RESET SCORES utility clears the same original table.
 
 Resetting is a deliberate table operation, not a scored run. Reset persists even after a trained run; all original reset routes must update the saved table too. Reset does not enable or disable any trainer menu setting.
 
