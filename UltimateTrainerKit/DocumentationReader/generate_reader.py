@@ -88,7 +88,7 @@ Mystery remains the original bonus screen. Selecting it through the optional man
 '''),
 ('TRAINERS AND LIVE HOTKEYS', '''PROJECT TRAINERS: PERMISSION FIRST
 
-The start menu appears once, before the game is unpacked. Page 1 holds the TRAINERS; O opens page 2, OPTIONS / UTILITIES, and B returns. Select a row with UP/DOWN or press the key shown beside it; LEFT/RIGHT changes it. FIRE or RETURN starts the game at the original title. The choices stay set for every game until the program is loaded again.
+The start menu appears once, before the game is unpacked. Page 1 holds the TRAINERS; O opens page 2, OPTIONS / UTILITIES, and B returns. D shows a short guide to the game. Select a row with UP/DOWN or press the key shown beside it; LEFT/RIGHT changes it. FIRE or RETURN starts the game at the original title. The choices stay set for every game until the program is loaded again.
 
 For a continuous trainer, YES means its effect starts active and its hotkey may toggle it OFF and ON in play. NO means the effect is off and its hotkey has no effect. Release a trainer key before pressing it again; holding does not repeat.
 
@@ -363,7 +363,7 @@ On a real C64, UP and LEFT are shifted cursor keys. The reader receives ordinary
 This program leaves IRQ scanning running for reliable keyboard repeat. It makes no disk calls after initial loading and does not need a joystick. Reading can continue with the drive detached.
 
 BUILDING
-SpaceTaxi-Docs.asm is a literal standalone source. Build.cmd uses 64tass plus Dali and creates raw and Dali-packed PRGs. No Python, network access, original disk or other binary assets are needed for that build.
+SpaceTaxi-Docs.asm is a literal standalone source. Build.cmd uses KickAssembler plus Dali and creates raw and Dali-packed PRGs. No Python, network access, original disk or other binary assets are needed for that build.
 ''')]
 
 def wrap(text):
@@ -380,7 +380,7 @@ def codes(line):
 def record(label,rows):
  out=[label+':']
  for row in rows:
-  out.append('    .byte '+','.join('$%02x'%v for v in codes(row))+' ; '+row)
+  out.append('    .byte '+','.join('$%02x'%v for v in codes(row))+' // '+row)
  return '\n'.join(out)+'\n'
 def main():
  sequence='QOIAXEWMCFLGVNBPKDJSRUHTY';names=[];bindings={}
@@ -396,7 +396,7 @@ def main():
  content=[];manifest=[]
  for n,(title,text) in enumerate(topics):
   lines=wrap(text);content.append((title,lines));manifest.append({'topic':n,'title':title,'lines':len(lines),'text':text.strip()})
- out=(HERE/'reader-engine.asm').read_text()+'\nTopicCount = '+str(len(content))+'\n'
+ out='.const TopicCount = '+str(len(content))+'\n'+(HERE/'reader-engine.asm').read_text()+'\n'
  out+='TopicBodies: .word '+','.join('Doc%d'%n for n in range(len(content)))+'\n'
  out+='TopicTitles: .word '+','.join('Title%d'%n for n in range(len(content)))+'\n'
  out+='TopicLines: .byte '+','.join(str(len(lines)) for _,lines in content)+'\n'
@@ -406,7 +406,7 @@ def main():
  for n,(title,lines) in enumerate(content):
   out+=record('Title%d'%n,[('%d / '%n)+title])
   out+=record('Doc%d'%n,lines+['']*19)
- out+='ReaderEndAddress:\n.if ReaderEndAddress > $c000\n.error "Reader exceeds text RAM reservation"\n.endif\n'
+ out+='ReaderEndAddress:\n.errorif ReaderEndAddress > $c000, "Reader exceeds text RAM reservation"\n'
  (HERE/'SpaceTaxi-Docs.asm').write_text(out,encoding='ascii')
  (HERE/'DOCUMENTS.txt').write_text('\n\n'.join('%d. %s\n%s\n%s'%(n,title,'='*len(title),'\n'.join(lines)) for n,(title,lines) in enumerate(content))+'\n',encoding='ascii')
  (HERE/'documents.json').write_text(json.dumps(manifest,indent=2)+'\n')

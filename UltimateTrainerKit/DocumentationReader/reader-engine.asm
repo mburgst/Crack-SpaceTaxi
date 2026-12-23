@@ -1,6 +1,6 @@
-; Independent 40-column C64 document reader, 64tass 1.60.
-; generate_reader.py appends the literal document bytes and tables.
-; No game, Nostalgia, Crest or other reader code/assets are used.
+// Independent 40-column C64 document reader, KickAssembler.
+// generate_reader.py appends the literal document bytes and tables.
+// No game, Nostalgia, Crest or other reader code/assets are used.
 * = $0801
     .word BasicEnd
     .word 10
@@ -11,7 +11,7 @@ BasicEnd:
     .word 0
 * = $0810
 ReaderStart:
-    lda #$36                  ; KERNAL/I/O visible, RAM documents above $a000.
+    lda #$36                  // KERNAL/I/O visible, RAM documents above $a000.
     sta $01
     lda #3
     ora $dd00
@@ -26,12 +26,12 @@ ReaderStart:
     sta $d015
     sta $d021
     sta $c6
-    sta $028a                 ; Normal KERNAL cursor-key repeat, no letter repeat.
+    sta $028a                 // Normal KERNAL cursor-key repeat, no letter repeat.
     sta ReaderTopic
     lda #6
     sta $d020
     lda #1
-    sta $cc                   ; Suppress the editor cursor without stopping IRQ.
+    sta $cc                   // Suppress the editor cursor without stopping IRQ.
     ldx #0
 ReaderColors:
     lda #1
@@ -54,7 +54,7 @@ ReaderAccent:
     cli
     jsr ReaderSelectTopic
 ReaderPoll:
-    jsr $ffe1                 ; RUN/STOP is read through STOP, not GETIN.
+    jsr $ffe1                 // RUN/STOP is read through STOP, not GETIN.
     bne ReaderPollGet
     jmp ReaderExit
 ReaderPollGet:
@@ -71,18 +71,18 @@ ReaderDispatch:
     jsr ReaderSelectTopic
     jmp ReaderPoll
 ReaderNotDigit:
-    cmp #$51                  ; Q
+    cmp #$51                  // Q
     beq ReaderExit
-    cmp #3                    ; RUN/STOP
+    cmp #3                    // RUN/STOP
     beq ReaderExit
-    cmp #$43                  ; C, contents
+    cmp #$43                  // C, contents
     bne ReaderNotContents
     lda #0
     sta ReaderTopic
     jsr ReaderSelectTopic
     jmp ReaderPoll
 ReaderNotContents:
-    cmp #13                   ; RETURN: next topic, wraps to contents.
+    cmp #13                   // RETURN: next topic, wraps to contents.
     bne ReaderNotNextTopic
     inc ReaderTopic
     lda ReaderTopic
@@ -94,34 +94,34 @@ ReaderTopicValid:
     jsr ReaderSelectTopic
     jmp ReaderPoll
 ReaderNotNextTopic:
-    cmp #19                   ; HOME
+    cmp #19                   // HOME
     beq ReaderHome
-    cmp #147                  ; SHIFT+HOME: end
+    cmp #147                  // SHIFT+HOME: end
     beq ReaderEnd
-    cmp #145                  ; Cursor up
+    cmp #145                  // Cursor up
     beq ReaderUp
-    cmp #17                   ; Cursor down
+    cmp #17                   // Cursor down
     beq ReaderDown
-    cmp #133                  ; F1
+    cmp #133                  // F1
     beq ReaderPageUp
-    cmp #157                  ; Cursor left
+    cmp #157                  // Cursor left
     beq ReaderPageUp
-    cmp #134                  ; F3
+    cmp #134                  // F3
     beq ReaderPageDown
-    cmp #29                   ; Cursor right
+    cmp #29                   // Cursor right
     beq ReaderPageDown
-    cmp #32                   ; SPACE
+    cmp #32                   // SPACE
     beq ReaderPageDown
     jmp ReaderPoll
 ReaderExit:
     ldx #$ff
-    txs                       ; Dali SFX need not preserve BASIC SYS's stack.
+    txs                       // Dali SFX need not preserve BASIC SYS's stack.
     lda #$37
-    sta $01                   ; Restore BASIC ROM before its warm start.
+    sta $01                   // Restore BASIC ROM before its warm start.
     lda #0
     sta $c6
-    jsr $ff81                 ; Restore standard BASIC editor/VIC state.
-    jmp $a474                 ; BASIC warm start; valid for raw and packed PRGs.
+    jsr $ff81                 // Restore standard BASIC editor/VIC state.
+    jmp $a474                 // BASIC warm start; valid for raw and packed PRGs.
 ReaderHome:
     lda #0
     beq ReaderSetTop
@@ -187,7 +187,7 @@ ReaderSetMaximum:
 ReaderTitleCopy:
     lda ($fb),y
     sta $0400,y
-    lda #$40                  ; C64 horizontal line.
+    lda #$40                  // C64 horizontal line.
     sta $0428,y
     lda ReaderFooter1,y
     sta $0798,y
@@ -268,7 +268,7 @@ ReaderStatusCopy:
 ReaderRendered:
     rts
 
-ReaderPrintDecimal:           ; A=0..255, X=offset on status row; three digits.
+ReaderPrintDecimal:           // A=0..255, X=offset on status row; three digits.
     ldy #$30
 ReaderHundreds:
     cmp #100

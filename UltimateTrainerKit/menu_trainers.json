@@ -231,8 +231,12 @@
    }
   },
   {
-   "type": "separator",
-   "text": ""
+   "type": "action",
+   "id": "docs",
+   "text": "GAME INSTRUCTIONS",
+   "key": "D",
+   "return": 3,
+   "help": "HOW TO PLAY, KEYS, TRAINERS, DISK"
   },
   {
    "type": "action",

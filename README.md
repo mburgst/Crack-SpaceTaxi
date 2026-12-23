@@ -2,13 +2,15 @@
 
 A complete rework of **Space Taxi** (Muse Software, 1984) for the Commodore 64,
 derived only from the original disk. The game was fully disassembled into
-reassemblable 64tass source, then turned into a disk-free one-file program: all 25
+reassemblable source, then turned into a disk-free one-file program: all 25
 levels, sprites, sampled speech, music, the original attract demos and the ending stay
 resident, so gameplay never loads from disk. On top come a trainer menu, independent
 bug fixes, high-score saving, a separate documentation reader and optional custom demo
 recordings.
 
 No game code, patches, graphics or demo files from other groups are build inputs.
+
+![Trainer menu](UltimateTrainerKit/menu-trainers.png)
 
 ## Release
 
@@ -29,10 +31,15 @@ UP/DOWN selects, SPACE changes, RETURN accepts (joystick port 2 works too). LEFT
 skips a turn, C=/F7 refills fuel when allowed. Using a cheat disqualifies that game from
 the high-score table.
 
-**New start menu:** `Releases/SpaceTaxi-Ultimate-TrainerKit-2026-12-22/` has the disk
+**New start menu:** `Releases/SpaceTaxi-Ultimate-TrainerKit-r2-2026-12-22/` has the disk
 with the shared [TrainerMenuKit](https://github.com/mburgst/TrainerMenuKit) menu in front
-of the packed game (two pages: trainers, options/utilities); the choices are kept for all
-games, and TAXI DOCS describes the new menu. Source and tests: `UltimateTrainerKit/`.
+of the packed game (two pages: trainers, options/utilities). Key D in the menu shows the
+game instructions (six pages); the long guide stays on the disk as TAXI DOCS. The choices
+are kept for all games. Source and tests: `UltimateTrainerKit/`. The first version without
+instructions is in `Releases/SpaceTaxi-Ultimate-TrainerKit-2026-12-22/`.
+
+In `UltimateTrainerKit/` the trainers, the menu stage, the instructions and TAXI DOCS are
+written in KickAssembler. The game source and all older folders are 64tass.
 
 Earlier releases are kept in `Releases/SpaceTaxi-Ultimate-Final-2026-10-17*/`.
 

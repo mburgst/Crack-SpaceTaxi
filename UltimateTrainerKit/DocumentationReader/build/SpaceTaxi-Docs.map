@@ -1,9 +1,0 @@
-
-64tass Turbo Assembler Macro V1.60.3243 memory map file
-
-Memory map for output file: build/SpaceTaxi-Docs.prg
-
-Type        Size      Range      Size    Name
-Data:         12   $0801-$080c   $000c
-Gap:           3   $080d-$080f   $0003
-Data:      45039   $0810-$b7fe   $afef

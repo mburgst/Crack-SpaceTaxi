@@ -95,7 +95,7 @@ Reader ownership and build
 --------------------------
 reader-engine.asm and generate_reader.py were written independently. The
 standalone SpaceTaxi-Docs.asm embeds literal screen-code text and tables;
-it has no binary or source includes. Build.cmd needs only that ASM, 64tass
+it has no binary or source includes. Build.cmd needs only that ASM, KickAssembler
 and Bitbreaker's Dali. The standard C64 ROM charset remains the character
 source. Reader input goes through the normal KERNAL GETIN and CIA scan path.
 No score or disk calls are made by the reader after its initial load.

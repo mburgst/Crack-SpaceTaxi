@@ -1,0 +1,117 @@
+// Game instructions for key D in the start menu. The long version is TAXI DOCS.
+=== THE JOB
+You fly a taxi through 24 screens and,
+if you last a full shift, the Mystery
+screen.
+
+A passenger appears on a numbered pad.
+Land beside him, let him get in, and
+fly him to the pad he calls for. When
+the last fare wants to go UP, leave
+through the gate at the top.
+
+# WHAT YOU EARN
+Each ride pays a fare plus a tip. The
+amount runs down while you fly, so be
+quick and land softly.
+
+# HOW YOU LOSE A CAB
+Hitting walls or objects, or landing
+too hard or without landing gear. Do
+not land on passengers: that costs you
+money.
+=== FLYING
+# JOYSTICK IN PORT 2
+Direction   thrust; the cab keeps
+            drifting when you let go
+Fire        landing gear out and in
+
+Sideways thrust works only with the
+gear up. Lower the gear above the pad,
+sink slowly and brake with UP. Take
+off with UP, the gear folds itself.
+
+# FUEL
+Land on a pad with a fuel pump. The
+fuel costs money from your earnings.
+
+# KEYS IN THE GAME
+SHIFT LOCK  pause
+RUN/STOP    end the game
+=== STARTING A GAME
+# AT THE TITLE
+Fire        set up a game
+Up          high scores
+Down        original instructions
+            (F8 there clears scores)
+
+Choose 1 to 4 cabbies. They share the
+joystick and take turns.
+
+# SHIFTS
+Morning, Day and Night have eight
+screens each. Standard plays all 24 in
+order, Random mixes them.
+
+Each screen has its own idea: wind,
+magnets, teleports, a black hole,
+moving pads, beams, reversed controls.
+Look around before you take off.
+=== TRAINERS 1
+YES in the menu starts a trainer and
+allows its key in the game. NO turns
+off both. Border: green on, red off.
+
+F1  No gravity
+F3  Infinite fuel
+F5  Freeze fare timer
+L   Infinite cabs
+M   Small taxi
+F   Fuel is free on the pads
+C   No collisions
+1   One fare per level
+P   No fare penalties
+K   Fares cannot be killed
+C=  Fill the tank once (or F7)
+<-  Finish this level for the cabbie
+    whose turn it is (key left of 1)
+
+A game in which a trainer was used
+does not enter the high scores.
+=== TRAINERS 2
+I   No control effects: no reversed or
+    random stick
+E   No environment effects: black
+    hole, magnets, speed gate
+S   No speed modifiers: every level
+    flies like The Beach
+V   Freeze moving terrain
+
+# OPTIONS PAGE (KEY O)
+Easy secret menu: press * on the
+original instruction screen.
+Secret level: Mystery can be picked in
+the manual selector.
+See end first: plays the ending once.
+Reset scores, reset demo files: done
+once at the start.
+SID speech: AUTO, or force 6581/8580.
+=== DISK
+The whole game is in memory. The disk
+is only used for these files:
+
+TAXI-HISCORES  loaded at the start,
+               saved if no trainer ran
+TAXI-DEMO-x    your own recordings
+               from the secret menu
+
+Keep the disk writable if you want to
+save them. The game also runs without
+a disk.
+
+# MORE TO READ
+The long guide with all level names is
+a program of its own on this disk:
+
+LOAD "TAXI DOCS",8,1
+RUN

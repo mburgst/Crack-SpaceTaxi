@@ -234,7 +234,8 @@ PROJECT TRAINERS: PERMISSION FIRST
 The start menu appears once, before
 the game is unpacked. Page 1 holds the
 TRAINERS; O opens page 2, OPTIONS /
-UTILITIES, and B returns. Select a row
+UTILITIES, and B returns. D shows a
+short guide to the game. Select a row
 with UP/DOWN or press the key shown
 beside it; LEFT/RIGHT changes it. FIRE
 or RETURN starts the game at the
@@ -931,7 +932,8 @@ detached.
 BUILDING
 SpaceTaxi-Docs.asm is a literal
 standalone source. Build.cmd uses
-64tass plus Dali and creates raw and
-Dali-packed PRGs. No Python, network
-access, original disk or other binary
-assets are needed for that build.
+KickAssembler plus Dali and creates
+raw and Dali-packed PRGs. No Python,
+network access, original disk or other
+binary assets are needed for that
+build.

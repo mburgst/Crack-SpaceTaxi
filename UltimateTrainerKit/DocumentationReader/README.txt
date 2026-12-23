@@ -1,7 +1,7 @@
 SPACE TAXI - CUSTOM DEMO RELEASE DOCUMENT READER
 18 October 2026
 
-Build.cmd compiles literal standalone SpaceTaxi-Docs.asm with 64tass and
+Build.cmd compiles literal standalone SpaceTaxi-Docs.asm with KickAssembler and
 Bitbreaker's Dali. No Python, network, original disk or external assets are
 required to rebuild the raw and runnable packed PRGs.
 
