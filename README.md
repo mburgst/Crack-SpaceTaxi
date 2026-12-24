@@ -31,17 +31,24 @@ UP/DOWN selects, SPACE changes, RETURN accepts (joystick port 2 works too). LEFT
 skips a turn, C=/F7 refills fuel when allowed. Using a cheat disqualifies that game from
 the high-score table.
 
-**New start menu:** `Releases/SpaceTaxi-Ultimate-TrainerKit-r2-2026-12-22/` has the disk
+**New start menu:** `Releases/SpaceTaxi-Ultimate-TrainerKit-r3-2026-12-24/` has the disk
 with the shared [TrainerMenuKit](https://github.com/mburgst/TrainerMenuKit) menu in front
 of the packed game (two pages: trainers, options/utilities). Key D in the menu shows the
 game instructions (six pages); the long guide stays on the disk as TAXI DOCS. The choices
-are kept for all games. Source and tests: `UltimateTrainerKit/`. The first version without
-instructions is in `Releases/SpaceTaxi-Ultimate-TrainerKit-2026-12-22/`.
+are kept for all games. Source and tests: `UltimateTrainerKit/`.
+
+r3 changes only the instructions reader, so that it works like the readers of the other
+cracks: SPACE, cursor right/down or joystick right/down turn to the next page, SHIFT+cursor
+or joystick left/up go back, both ends wrap around; RETURN, D, RUN/STOP, left arrow or fire
+go back to the menu. Up to r2 RETURN and fire turned the page. Tests:
+`python UltimateTrainerKit/test_trainerkit.py` (PAL and NTSC, keys, joystick and plain runs,
+every page compared with the text); all six passed in hidden VICE. Not tested: real hardware.
+The r1/r2 folders and the October 2026 Final releases were removed from the repository on
+2026-12-24; they are in the Git history.
 
 In `UltimateTrainerKit/` the trainers, the menu stage, the instructions and TAXI DOCS are
 written in KickAssembler. The game source and all older folders are 64tass.
 
-Earlier releases are kept in `Releases/SpaceTaxi-Ultimate-Final-2026-10-17*/`.
 
 ## Building
 

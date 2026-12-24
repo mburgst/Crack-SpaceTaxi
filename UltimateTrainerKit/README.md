@@ -36,4 +36,4 @@ choices: menu values, every instruction page by keyboard and joystick, page swit
 commits the 14 effect flags). Output: `build/SpaceTaxi-Ultimate.d64`.
 
 The TAXI DOCS reader (`DocumentationReader/`, texts in `generate_reader.py`) describes the
-new start menu. Release copy: `../Releases/SpaceTaxi-Ultimate-TrainerKit-r2-2026-12-22/`.
+new start menu. Release copy: `../Releases/SpaceTaxi-Ultimate-TrainerKit-r3-2026-12-24/`.

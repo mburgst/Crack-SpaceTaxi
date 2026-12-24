@@ -39,7 +39,7 @@ def expected_screens():
 
 
 def guide(v, p1, key, check, out, stick):
-    """Key D: all pages forward, one back, forward past the end returns to the menu."""
+    """Key D: all pages forward and back, both ends wrap, RETURN/fire returns to the menu."""
     g = labels(B / 'stage.labels')
     screens = expected_screens()
 
@@ -77,14 +77,16 @@ def guide(v, p1, key, check, out, stick):
     key(p1, 'D', exits=True)
     v.resume_until(g['guide_show'], timeout=30)
     shown(0)
-    names = ['SPACE', 'CRSR_RIGHT', 'RETURN', 'CRSR_DOWN', 'SPACE']
+    names = ['SPACE', 'CRSR_RIGHT', 'CRSR_DOWN']
     for n in range(1, len(screens)):
-        press(names[(n - 1) % 5], (16, 8, 2)[n % 3]); shown(n)
+        press(names[(n - 1) % 3], (8, 2)[n % 2]); shown(n)
     press('LSHIFT+CRSR_RIGHT', 4); shown(len(screens) - 2)
     press('RSHIFT+CRSR_DOWN', 1); shown(len(screens) - 3)
-    press('SPACE', 16); shown(len(screens) - 2)
-    press('SPACE', 16); shown(len(screens) - 1)
-    press('SPACE', 16)
+    press('SPACE', 8); shown(len(screens) - 2)
+    press('SPACE', 8); shown(len(screens) - 1)
+    press('SPACE', 8); shown(0)                         # forward on the last page: first page
+    press('LSHIFT+CRSR_RIGHT', 4); shown(len(screens) - 1)   # back on the first: last page
+    press('RETURN', 16)                                 # RETURN or fire: back to the menu
     v.resume_until(g['guide_leave'], timeout=30)
     release()
     if stick:
