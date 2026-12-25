@@ -72,6 +72,8 @@ and joystick compared with the text, the handoff to the game, game permissions, 
 and the first game. Earlier releases were qualified with a full playthrough
 (`UltimateStartupMenu`, see the Git history). Not tested: real hardware.
 
+A checklist for tests on real hardware (in German): [HARDWARE-TESTS.md](HARDWARE-TESTS.md).
+
 ## Building
 
 ```bat
