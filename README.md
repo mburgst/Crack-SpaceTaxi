@@ -1,4 +1,4 @@
-# Space Taxi Ultimate (C64, TrainerKit r4)
+# Space Taxi Ultimate (C64, TrainerKit r5)
 
 A complete rework of **Space Taxi** (Muse Software, 1984) for the Commodore 64, derived
 only from the original disk. The game was fully disassembled into reassemblable source
@@ -22,7 +22,7 @@ No game code, patches, graphics or demo files from other groups are build inputs
 
 ## Disks
 
-| File in `Releases/SpaceTaxi-Ultimate-TrainerKit-r4-2026-12-25/` | Content |
+| File in `Releases/SpaceTaxi-Ultimate-TrainerKit-r5-2026-12-25/` | Content |
 |------|---------|
 | `SpaceTaxi-Ultimate.d64` | `SPACE TAXI` (game with menu), `TAXI DOCS`, `TAXI-HISCORES` |
 | `SpaceTaxi-Ultimate.prg` | The game alone |
@@ -35,8 +35,8 @@ demos; the game also runs without a disk. `LOAD"TAXI DOCS",8,1` and `RUN` for th
 
 | Start menu, page 1 | |
 |---|---|
-| F1, F3, F5 | no gravity, infinite fuel, freeze fare timer |
-| L, M, F, C | infinite cabs, small taxi, free fuel, no collisions |
+| F1, F3, F5, F7 | no gravity, infinite fuel, freeze fare timer, small taxi |
+| L, F, C | infinite cabs, free fuel, no collisions |
 | Q, P, K | one fare per level, no fare penalties, fares cannot be killed |
 | I, E, S, V | no control effects, no environment effects, no speed modifiers, freeze moving terrain |
 | C=, ← | allow the refill and level skip keys in the game |
@@ -45,7 +45,7 @@ demos; the game also runs without a disk. `LOAD"TAXI DOCS",8,1` and `RUN` for th
 | RETURN, fire | start from any line |
 
 YES in the menu starts a trainer and allows its key during play; NO turns off both.
-During play the same keys switch the trainers (border green on, red off), C= or F7
+During play the same keys switch the trainers (border green on, red off), C=
 fills the tank, and ← finishes the level for the cabbie whose turn it is. A game in
 which a trainer was used does not enter the high scores.
 

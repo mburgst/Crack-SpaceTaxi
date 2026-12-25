@@ -3,6 +3,14 @@
 Newest first. Older releases and the development folders (`Ultimate*`, `Legacy`,
 `DocumentationReader`) are in the Git history.
 
+## TrainerKit r5 (2026-12-25): small taxi on F7
+
+- The switch between the normal and the small taxi moved from M to **F7**, in the menu and
+  during play, so all four function keys switch trainers. Refilling the tank is C= alone
+  (F7 did the same before).
+- Tests: 118 checks on PAL and NTSC passed, now including F7 and Q pressed during a
+  running game (each switches its trainer on and off again).
+
 ## TrainerKit r4 (2026-12-25): one key scheme for all cracks
 
 - "One fare per level" moved from key 1 to **Q**, in the menu and during play: the

@@ -100,7 +100,7 @@ F1  NO GRAVITY
 Omits the level-gravity addition. Thrust, momentum and other forces remain. F1 retains priority when E or S is active.
 
 F3  INFINITE FUEL
-Holds fuel quantity. It does not fill an already low tank; use the permitted C= or F7 command to refill once.
+Holds fuel quantity. It does not fill an already low tank; use the permitted C= command to refill once.
 
 F5  FREEZE FARE TIMER
 Holds the ordinary fare countdown. Penalties have their own P trainer.
@@ -108,7 +108,7 @@ Holds the ordinary fare countdown. Penalties have their own P trainer.
 L  INFINITE CABS
 Crashes and respawns still occur, but the selected cabbie does not lose a cab.
 
-M  SMALL TAXI
+F7 SMALL TAXI
 Uses a narrower body and exhaust derived from original taxi pixels. The actual sprite footprint shrinks; landing limits stay original. Restoring the large taxi beside an obstacle can cause a normal collision.
 
 F  FREE FUEL
@@ -142,8 +142,8 @@ Turning S off restores original level fields, with E's own gravity adjustment if
 V  FREEZE MOVING TERRAIN
 Freezes Electroids, On The Move and Shift-O-Rama. Mystery remains original. Beanstalk growth, Puzzler switches and Teleport portals remain available for progression.
 
-C= OR F7  REFILL FUEL
-One press fills the tank. C= means the physical COMMODORE modifier beside left SHIFT, not cursor-left. F7 is an alternative with the same permission.
+C=  REFILL FUEL
+One press fills the tank. C= means the physical COMMODORE modifier beside left SHIFT, not cursor-left. F7 switches the small taxi.
 
 LEFT ARROW  LEVEL SKIP
 Use the physical top-left C64 key beside 1, not cursor-left. One press finishes the current cabbie's turn through the original transition. In multiplayer, all active cabbies must finish their turns before the level advances.

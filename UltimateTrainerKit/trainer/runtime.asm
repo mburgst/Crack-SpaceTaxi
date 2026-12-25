@@ -3,7 +3,7 @@
 // No borrowed crack/trainer code.
 // Patch addresses and original opcodes are in tools/trainer_patches.json.
 // Menu YES starts active and permits its hotkey. NO disables effect and key.
-// Active-play controls: F1 gravity, F3 fuel, F5 fare, L lives, M mini, F7 refill, LEFT ARROW next.
+// Active-play controls: F1 gravity, F3 fuel, F5 fare, L lives, F7 small taxi, C= refill, LEFT ARROW next.
 // Green border flash = ON; red = OFF; cyan = fuel refill.
 // Demo, recording, original pause/STOP, landing/collision and endings retained.
 
@@ -201,7 +201,7 @@ TrainerFareOriginal:
 
 // Replaces DEC $71C7 at $6EB0 with JMP. The fuel-pad refill path is untouched.
 // Disabled path reproduces the original countdown/branch exactly. Unlimited
-// fuel holds the current quantity; use F7 for an immediate full refill.
+// fuel holds the current quantity; use C= for an immediate full refill.
 TrainerFuel:
     php
     pha
@@ -242,7 +242,7 @@ TrainerLivesDone:
     rts
 
 TrainerHotkeys:
-    .byte $85,$86,$87,$4c,$4d,$46,$43,$51,$50,$4b,$49,$45,$53,$56,$88,$5f
+    .byte $85,$86,$87,$4c,$88,$46,$43,$51,$50,$4b,$49,$45,$53,$56,$00,$5f   // r5: F7 small taxi; refill only C= (entry 14 never matches, GETIN 0 is not looked up)
 TrainerFlagLo:
     .byte <TrainerNoGravity,<TrainerUnlimitedFuel,<TrainerFreezeFare,<TrainerUnlimitedLives,<TrainerSmallTaxi
     .byte <ExtrasFreeFuel,<ExtrasNoCollisions,<ExtrasOneFare,<ExtrasNoFarePenalties,<ExtrasCannotKillFares

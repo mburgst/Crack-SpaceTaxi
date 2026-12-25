@@ -3,7 +3,7 @@
  "base": "0x0000",
  "title": [
   "S P A C E   T A X I",
-  "ULTIMATE R4 - TRAINERS"
+  "ULTIMATE R5 - TRAINERS"
  ],
  "items": [
   {
@@ -66,7 +66,7 @@
    "type": "toggle",
    "id": "t4",
    "text": "SMALL TAXI",
-   "key": "M",
+   "key": "F7",
    "values": [
     "NO",
     "YES"
@@ -211,7 +211,7 @@
     "NO",
     "YES"
    ],
-   "help": "IN GAME C= OR F7 FILLS THE TANK",
+   "help": "IN GAME C= FILLS THE TANK",
    "store": {
     "addr": "0x02d0"
    }

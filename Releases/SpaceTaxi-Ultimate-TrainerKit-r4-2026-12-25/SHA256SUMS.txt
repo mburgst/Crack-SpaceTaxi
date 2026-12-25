@@ -1,2 +1,0 @@
-1ed34ed2274733580d0f3a8db8cb39287538b7ff36bfe11cd08d95e2a1e04232 *SpaceTaxi-Ultimate.d64
-58ce3f8bd411ef18dbdd1146ea163e9902872857bf092e9dbde26c401cc5e612 *SpaceTaxi-Ultimate.prg

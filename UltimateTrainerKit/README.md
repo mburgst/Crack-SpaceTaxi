@@ -34,7 +34,7 @@ Build: `python build_trainerkit.py` (Java, KickAssembler 5, 64tass, Dali 0.3.5, 
 `KICKASS` and `JAVA` override the default paths).
 Test: `python test_trainerkit.py` (hidden VICE, PAL and NTSC, with and without
 choices: menu values, every instruction page by keyboard and joystick, page switch, handoff, game permissions, title, first game
-commits the 14 effect flags). Output: `build/SpaceTaxi-Ultimate.d64`.
+commits the 14 effect flags, F7 and Q switch their trainers during play). Output: `build/SpaceTaxi-Ultimate.d64`.
 
 The TAXI DOCS reader (`DocumentationReader/`, texts in `generate_reader.py`) describes the
-new start menu. Release copy: `../Releases/SpaceTaxi-Ultimate-TrainerKit-r4-2026-12-25/`.
+new start menu. Release copy: `../Releases/SpaceTaxi-Ultimate-TrainerKit-r5-2026-12-25/`.

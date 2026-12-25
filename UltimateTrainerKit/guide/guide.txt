@@ -66,13 +66,13 @@ F1  No gravity
 F3  Infinite fuel
 F5  Freeze fare timer
 L   Infinite cabs
-M   Small taxi
+F7  Small taxi
 F   Fuel is free on the pads
 C   No collisions
 Q   One fare per level
 P   No fare penalties
 K   Fares cannot be killed
-C=  Fill the tank once (or F7)
+C=  Fill the tank once
 <-  Finish this level for the cabbie
     whose turn it is (key left of 1)
 

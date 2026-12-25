@@ -142,7 +142,7 @@ def run(machine, inputs):
         v.screenshot(out / '01-trainers.png')
         want = [0] * 22
         if inputs:
-            for k, i in (('F1', 0), ('L', 3), ('C=', 14), ('LEFT_ARROW', 15)):
+            for k, i in (('F1', 0), ('L', 3), ('F7', 4), ('Q', 7), ('C=', 14), ('LEFT_ARROW', 15)):
                 key(p1, k); want[i] = 1
             check('page 1 values', list(v.memory(p1['tm_values'], p1['tm_values'] + 15)) == want[:16],
                   list(v.memory(p1['tm_values'], p1['tm_values'] + 15)))
@@ -199,6 +199,33 @@ def run(machine, inputs):
         check('display on at the title', v.memory(0xd011, 0xd011, 'io')[0] & 0x10, hex(v.memory(0xd011, 0xd011, 'io')[0]))
         check('original title reached with choices kept',
               list(v.memory(g['TrainerPermissions'], g['TrainerPermissions'] + 21)) == want)
+        if inputs == 'keys':
+            # r5: the keys during play. F7 small taxi and Q one fare were set YES in the menu.
+            for attempt in range(80):
+                joy(16 if attempt % 2 == 0 else 0)
+                try:
+                    v.resume_until(g['TrainerReadKey'], timeout=3)
+                    break
+                except TimeoutError:
+                    pass
+            else:
+                raise AssertionError('active play not reached')
+            joy(0)
+            def flag(i):
+                return v.memory(lo[i] | hi[i] << 8, lo[i] | hi[i] << 8)[0]
+            for _ in range(30):
+                v.resume_until(g['TrainerReadKey'], timeout=10)
+            v.screenshot(out / '06-play.png')
+            for k, i in (('F7', 4), ('Q', 7), ('F7', 4), ('Q', 7)):
+                before = flag(i)
+                set_keys(v, out / 'kbd', [k])
+                for _ in range(6):
+                    v.resume_until(g['TrainerReadKey'], timeout=10)
+                set_keys(v, out / 'kbd', [])
+                for _ in range(6):
+                    v.resume_until(g['TrainerReadKey'], timeout=10)
+                check('in play %s switches trainer %d' % (k, i), flag(i) == 1 - before, [before, flag(i)])
+            check('in play small taxi back on after two F7', flag(4) == 1)
     return finish(res, out)
 
 

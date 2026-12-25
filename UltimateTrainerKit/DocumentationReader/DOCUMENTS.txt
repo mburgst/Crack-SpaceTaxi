@@ -270,7 +270,7 @@ S is active.
 F3  INFINITE FUEL
 Holds fuel quantity. It does not fill
 an already low tank; use the permitted
-C= or F7 command to refill once.
+C= command to refill once.
 
 F5  FREEZE FARE TIMER
 Holds the ordinary fare countdown.
@@ -281,7 +281,7 @@ Crashes and respawns still occur, but
 the selected cabbie does not lose a
 cab.
 
-M  SMALL TAXI
+F7 SMALL TAXI
 Uses a narrower body and exhaust
 derived from original taxi pixels. The
 actual sprite footprint shrinks;
@@ -361,11 +361,11 @@ original. Beanstalk growth, Puzzler
 switches and Teleport portals remain
 available for progression.
 
-C= OR F7  REFILL FUEL
+C=  REFILL FUEL
 One press fills the tank. C= means the
 physical COMMODORE modifier beside
-left SHIFT, not cursor-left. F7 is an
-alternative with the same permission.
+left SHIFT, not cursor-left. F7
+switches the small taxi.
 
 LEFT ARROW  LEVEL SKIP
 Use the physical top-left C64 key
