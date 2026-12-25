@@ -103,5 +103,4 @@ KickAssembler 5 (`KICKASS`, `JAVA`), 64tass 1.60, Dali 0.3.5, VICE 3.10 (`c1541`
 - Packer: Dali 0.3.5 by Tobias Bindhammer (Bitbreaker), based on Salvador by Emmanuel Marty.
 - Assemblers: 64tass, KickAssembler.
 
-This repository grants no license for the original game. It is a preservation and
-hobby project.
+Our own code (crack, loader glue, trainers, menu, guide, fixes, build and test tools) is under the MIT license, see [LICENSE](LICENSE). It does not cover the original game, its graphics, music and data, or the third-party tools, which keep their own rights. The game source `SpaceTaxi-Standalone.asm` and `SourceBaseline/` are a disassembly of the original game: its code and data stay the original authors' work and are not covered; only the trainers, menu, instructions, fixes and tools written for this project are. This is a preservation and hobby project.
