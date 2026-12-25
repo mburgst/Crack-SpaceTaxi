@@ -1,8 +1,0 @@
-{
-  "source": "Verified original taxi-cmd.prg only; independently written persistence/policy",
-  "patches": [
-    {"address":19794,"expected_hex":"AD1472","asm":"jmp ScoreEntryGate","target":"ScoreEntryGate","opcode":76,"size":3},
-    {"address":20380,"expected_hex":"A90A8568","asm":"jsr ScoreResetBegin\n    nop","target":"ScoreResetBegin","opcode":32,"size":4,"trailing_hex":"EA"},
-    {"address":20902,"expected_hex":"AD6855","asm":"jmp ScoreManualSelector","target":"ScoreManualSelector","opcode":76,"size":3}
-  ]
-}

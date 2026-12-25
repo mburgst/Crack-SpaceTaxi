@@ -3,7 +3,7 @@
  "base": "0x0000",
  "title": [
   "S P A C E   T A X I",
-  "ULTIMATE - TRAINERS"
+  "ULTIMATE R4 - TRAINERS"
  ],
  "items": [
   {
@@ -108,7 +108,7 @@
    "type": "toggle",
    "id": "t7",
    "text": "ONE FARE PER LEVEL",
-   "key": "1",
+   "key": "Q",
    "values": [
     "NO",
     "YES"

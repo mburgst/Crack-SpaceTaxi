@@ -9,7 +9,7 @@
 """
 from pathlib import Path
 import hashlib, json, re, subprocess, sys
-sys.path.insert(0, str(Path(__file__).resolve().parent / 'guide'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'TrainerMenuKit/guide'))   # shared guide reader
 import guide_text
 from kickass import assemble
 HERE = Path(__file__).resolve().parent
@@ -18,7 +18,6 @@ TASS = Path(r'C:\C64\Tools\64tass-1.60.3243\64tass.exe')
 DALI = Path(r'C:\C64\Tools\dali035-win_x64\dali035.exe')
 C1541 = Path(r'C:\C64\Tools\GTK3VICE-3.10-win64\bin\c1541.exe')
 KIT = HERE.parents[1] / 'TrainerMenuKit/tools/build_menu.py'
-RELEASE = HERE.parent / 'Releases/SpaceTaxi-Ultimate-CustomDemos-2026-10-18'
 
 
 def sha(b): return hashlib.sha256(b).hexdigest()
@@ -87,7 +86,7 @@ def main():
     guide = BUILD / 'guide'
     guide.mkdir(exist_ok=True)
     guide_info = guide_text.write(HERE / 'guide/guide.txt', guide, packed=True, first_part=0xbb80 - out['page1']['TM_END'])
-    prg, stage_symbols = assemble(HERE / 'stage.asm', BUILD / 'SpaceTaxi-Ultimate.prg', [BUILD, guide, HERE / 'guide'], prg=True)
+    prg, stage_symbols = assemble(HERE / 'stage.asm', BUILD / 'SpaceTaxi-Ultimate.prg', [BUILD, guide, HERE / 'guide', KIT.parents[1] / 'guide'], prg=True)
     (BUILD / 'stage.labels').write_text(''.join('%s = $%04x\n' % kv for kv in sorted(stage_symbols.items())))
     docs_reader()
     assert prg[2 + 0x0900 - 0x0801:2 + 0x0900 - 0x0801 + len(packed) - 2] == packed[2:]

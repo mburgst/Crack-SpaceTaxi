@@ -69,7 +69,7 @@ L   Infinite cabs
 M   Small taxi
 F   Fuel is free on the pads
 C   No collisions
-1   One fare per level
+Q   One fare per level
 P   No fare penalties
 K   Fares cannot be killed
 C=  Fill the tank once (or F7)

@@ -14,7 +14,8 @@ the game, as Markus asked (2026-12-21).
   SID speech mode), B switches back. RETURN starts from any line.
 - D shows the game instructions (`guide/guide.txt`, six pages) and returns to the menu with
   all choices kept. The text is packed with byte pairs (3.8 KB to 1.6 KB) and lies behind
-  menu page 1; the reader (`guide/guide-reader.asm`) lies behind menu page 2. The file ends
+  menu page 1; the reader (`guide-reader.asm` from TrainerMenuKit's `guide/`, shared with
+  Grand Prix Circuit) lies behind menu page 2. The file ends
   at `$CD9D`; the limit is `$D000`.
 - The choices are handed over at `$02C0` (`$A5` mark) + `$02C2..$02D7` and copied once
   into `TrainerPermissions` at cold start. They stay set for every later game in this
@@ -36,4 +37,4 @@ choices: menu values, every instruction page by keyboard and joystick, page swit
 commits the 14 effect flags). Output: `build/SpaceTaxi-Ultimate.d64`.
 
 The TAXI DOCS reader (`DocumentationReader/`, texts in `generate_reader.py`) describes the
-new start menu. Release copy: `../Releases/SpaceTaxi-Ultimate-TrainerKit-r3-2026-12-24/`.
+new start menu. Release copy: `../Releases/SpaceTaxi-Ultimate-TrainerKit-r4-2026-12-25/`.

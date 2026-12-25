@@ -11,7 +11,7 @@ import json, re, struct, subprocess, sys
 HERE = Path(__file__).resolve().parent
 KIT = HERE.parents[1] / 'TrainerMenuKit/tests'
 sys.path.insert(0, str(KIT))
-sys.path.insert(0, str(HERE / 'guide'))
+sys.path.insert(0, str(KIT.parent / 'guide'))   # shared guide reader
 import guide_text  # noqa: E402
 from hidden_vice import HiddenViceBinary  # noqa: E402
 from keyboard_matrix import set_keys  # noqa: E402

@@ -242,7 +242,7 @@ TrainerLivesDone:
     rts
 
 TrainerHotkeys:
-    .byte $85,$86,$87,$4c,$4d,$46,$43,$31,$50,$4b,$49,$45,$53,$56,$88,$5f
+    .byte $85,$86,$87,$4c,$4d,$46,$43,$51,$50,$4b,$49,$45,$53,$56,$88,$5f
 TrainerFlagLo:
     .byte <TrainerNoGravity,<TrainerUnlimitedFuel,<TrainerFreezeFare,<TrainerUnlimitedLives,<TrainerSmallTaxi
     .byte <ExtrasFreeFuel,<ExtrasNoCollisions,<ExtrasOneFare,<ExtrasNoFarePenalties,<ExtrasCannotKillFares

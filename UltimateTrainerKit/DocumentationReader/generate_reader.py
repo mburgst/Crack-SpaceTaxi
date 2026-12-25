@@ -117,7 +117,7 @@ Normal purchases on a fuel pad do not deduct cash. This also permits purchases w
 C  NO COLLISIONS
 Suppresses harmful collisions, including Rebound's bounce path. Original switches and portals remain usable. Protecting fares from the taxi is a separate option.
 
-1  ONE FARE PER LEVEL
+Q  ONE FARE PER LEVEL
 Uses a virtual fare limit of one while preserving the real pads. An initially aboard Day Shift fare retains Pad 1 as its destination. The first selected pickup is Pad 1 and then uses the original upward-exit request.
 
 Beanstalk may keep growing while this trainer is active. Fuel-pad eligibility uses the same virtual limit. Turning it off resumes original comparisons; it cannot undo an upward-exit request already made.

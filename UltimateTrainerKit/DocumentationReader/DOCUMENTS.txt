@@ -302,7 +302,7 @@ Original switches and portals remain
 usable. Protecting fares from the taxi
 is a separate option.
 
-1  ONE FARE PER LEVEL
+Q  ONE FARE PER LEVEL
 Uses a virtual fare limit of one while
 preserving the real pads. An initially
 aboard Day Shift fare retains Pad 1 as

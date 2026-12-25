@@ -1,9 +1,0 @@
-al 57ea .CompactSecretDraw
-al 57fa .CompactSecretEnd
-al 5642 .CompactCreditsDraw
-al 568e .CompactTextXColors
-al 5671 .CompactTextNoCarry
-al 5652 .CompactTextSeries
-al 567c .CompactTextDone
-al 567d .CompactTextRows
-al 569f .CompactCreditsEnd
