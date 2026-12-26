@@ -69,8 +69,11 @@ Only release pages on CSDb were compared; no foreign code was read.
 `python UltimateTrainerKit/test_trainerkit.py`: hidden VICE 3.10, PAL and NTSC, with and
 without choices: menu values and hotkeys, page switch, every instruction page by keyboard
 and joystick compared with the text, the handoff to the game, game permissions, the title
-and the first game. Earlier releases were qualified with a full playthrough
-(`UltimateStartupMenu`, see the Git history). Not tested: real hardware.
+and the first game. `python UltimateTrainerKit/test_levels.py pal|ntsc` plays the
+Standard 24 hour shift with the level skip key: all 24 screens, the Mystery screen and
+the closing Congratulations scene. The game also loads and starts from VICE's bus-level
+file system device, an SD2IEC stand-in. Earlier releases were qualified with a full
+playthrough by joystick (`UltimateStartupMenu`, see the Git history). Not tested: real hardware.
 
 A checklist for tests on real hardware (in German): [HARDWARE-TESTS.md](HARDWARE-TESTS.md).
 

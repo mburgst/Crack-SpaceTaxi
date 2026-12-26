@@ -3,6 +3,14 @@
 Newest first. Older releases and the development folders (`Ultimate*`, `Legacy`,
 `DocumentationReader`) are in the Git history.
 
+## Tests (2026-12-26, game unchanged)
+
+New `UltimateTrainerKit/test_levels.py`: one game of the Standard 24 hour shift in hidden
+VICE with the level skip key allowed in the menu. Left arrow takes it through all 24
+screens and the Mystery screen to the closing Congratulations scene. Passed on PAL and
+NTSC. The game also loads and starts from VICE's bus-level file system device (an SD2IEC
+stand-in).
+
 ## TrainerKit r5 (2026-12-25): small taxi on F7
 
 - The switch between the normal and the small taxi moved from M to **F7**, in the menu and
