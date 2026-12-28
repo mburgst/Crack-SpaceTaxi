@@ -3,6 +3,13 @@
 Newest first. Older releases and the development folders (`Ultimate*`, `Legacy`,
 `DocumentationReader`) are in the Git history.
 
+## Tests (2026-12-28, game unchanged)
+
+New `UltimateTrainerKit/test_writeprotect.py`: r5 from a write-protected disk; the score
+save (as after a reset) returns, the game runs on and the disk stays unchanged. Passed on
+PAL and NTSC. The other cracks hung on a write-protected 1581 (Krill's saver); Space Taxi
+saves through the KERNAL and has no D81, so it was not affected.
+
 ## Tests (2026-12-26, game unchanged)
 
 New `UltimateTrainerKit/test_levels.py`: one game of the Standard 24 hour shift in hidden

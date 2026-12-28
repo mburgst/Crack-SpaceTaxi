@@ -72,7 +72,9 @@ and joystick compared with the text, the handoff to the game, game permissions, 
 and the first game. `python UltimateTrainerKit/test_levels.py pal|ntsc` plays the
 Standard 24 hour shift with the level skip key: all 24 screens, the Mystery screen and
 the closing Congratulations scene. The game also loads and starts from VICE's bus-level
-file system device, an SD2IEC stand-in. Earlier releases were qualified with a full
+file system device, an SD2IEC stand-in. `python UltimateTrainerKit/test_writeprotect.py pal|ntsc`
+saves the high scores on a write-protected disk: the save returns, the game runs on and
+the disk stays unchanged. Earlier releases were qualified with a full
 playthrough by joystick (`UltimateStartupMenu`, see the Git history). Not tested: real hardware.
 
 A checklist for tests on real hardware (in German): [HARDWARE-TESTS.md](HARDWARE-TESTS.md).
