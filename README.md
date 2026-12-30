@@ -1,5 +1,9 @@
 # Space Taxi Ultimate (C64, TrainerKit r5)
 
+![Platform](https://img.shields.io/badge/Commodore_64-PAL_%2F_NTSC-5547a3)
+
+[Project page](https://mburgst.github.io/projects/crack-spacetaxi/) · [All projects](https://mburgst.github.io/)
+
 A complete rework of **Space Taxi** (Muse Software, 1984) for the Commodore 64, derived
 only from the original disk. The game was fully disassembled into reassemblable source
 and turned into a disk-free one-file program: all 25 levels, sprites, sampled speech,
@@ -111,3 +115,8 @@ KickAssembler 5 (`KICKASS`, `JAVA`), 64tass 1.60, Dali 0.3.5, VICE 3.10 (`c1541`
 - Assemblers: 64tass, KickAssembler.
 
 Our own code (crack, loader glue, trainers, menu, guide, fixes, build and test tools) is under the MIT license, see [LICENSE](LICENSE). It does not cover the original game, its graphics, music and data, or the third-party tools, which keep their own rights. The game source `SpaceTaxi-Standalone.asm` and `SourceBaseline/` are a disassembly of the original game: its code and data stay the original authors' work and are not covered; only the trainers, menu, instructions, fixes and tools written for this project are. This is a preservation and hobby project.
+
+## Related projects
+
+- [TrainerMenuKit](https://github.com/mburgst/TrainerMenuKit) — Build a joystick-driven menu.
+- [Grand Prix Circuit](https://github.com/mburgst/Crack-GrandPrixCircuit) — See how the 1988 Accolade racing game selects PAL or NTSC at startup and keeps assisted races out of the best lap records.
