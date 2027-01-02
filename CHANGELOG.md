@@ -3,6 +3,11 @@
 Newest first. Older releases and the development folders (`Ultimate*`, `Legacy`,
 `DocumentationReader`) are in the Git history.
 
+## 1581 disk (2027-01-02, program unchanged)
+
+New `SpaceTaxi-Ultimate.d81` next to the D64, with the same files. Build: `python UltimateTrainerKit/build_d81.py`. `python UltimateTrainerKit/test_1581.py pal|ntsc`
+passed with an emulated 1581 (start, title, score table and a recording saved and read back after a cold start, TAXI DOCS). Not tested on a real 1581.
+
 ## EasyFlash version (2027-01-02, disks unchanged)
 
 New `Releases/SpaceTaxi-Ultimate-TrainerKit-r5-EasyFlash-2027-01-02/SpaceTaxi-Ultimate-EasyFlash.crt`. High scores and the demos recorded by the player are saved in the flash.

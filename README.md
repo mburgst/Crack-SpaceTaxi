@@ -29,6 +29,7 @@ No game code, patches, graphics or demo files from other groups are build inputs
 | File in `Releases/SpaceTaxi-Ultimate-TrainerKit-r5-2026-12-25/` | Content |
 |------|---------|
 | `SpaceTaxi-Ultimate.d64` | `SPACE TAXI` (game with menu), `TAXI DOCS`, `TAXI-HISCORES` |
+| `SpaceTaxi-Ultimate.d81` | The same files on a D81 for a 1581 |
 | `SpaceTaxi-Ultimate.prg` | The game alone |
 | `SHA256SUMS.txt` | Checksums |
 

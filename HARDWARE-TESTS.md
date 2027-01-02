@@ -1,6 +1,6 @@
 # Space Taxi Ultimate r5: Testliste für echte Hardware
 
-Datei: `Releases/SpaceTaxi-Ultimate-TrainerKit-r5-2026-12-25/SpaceTaxi-Ultimate.d64`.
+Dateien: `Releases/SpaceTaxi-Ultimate-TrainerKit-r5-2026-12-25/SpaceTaxi-Ultimate.d64` (1541) und `.d81` (1581).
 Ein Programm, das Spiel lädt danach nichts nach. Start: `LOAD"*",8,1` und `RUN`.
 
 ## Vor dem Test bitte notieren
