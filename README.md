@@ -35,6 +35,14 @@ No game code, patches, graphics or demo files from other groups are build inputs
 `LOAD"*",8,1` and `RUN`, joystick in port 2. Keep the disk writable to save scores and
 demos; the game also runs without a disk. `LOAD"TAXI DOCS",8,1` and `RUN` for the long guide.
 
+## EasyFlash
+
+`Releases/SpaceTaxi-Ultimate-TrainerKit-r5-EasyFlash-2027-01-02/SpaceTaxi-Ultimate-EasyFlash.crt` is the whole game as an EasyFlash cartridge, for an EasyFlash 3 (EasyFlash slot) or an EasyFlash.
+High scores and the demos recorded by the player are saved in the flash. No disk drive is needed. C=, Q or RUN/STOP held while switching on gives a normal C64.
+
+Files are packed with Dali and loaded by [EasyFlashKit](https://github.com/mburgst/EasyFlashKit) while interrupts go on.
+Build: `python UltimateTrainerKit/build_easyflash.py`. Tests: `ST_CRT=1 python test_trainerkit.py` and `python test_easyflash.py pal|ntsc` (saves, docs, restart) passed on PAL and NTSC. `test_levels.py` ran on the disk version only. VICE only so far, not tested on a real EasyFlash or EasyFlash 3.
+
 ## Keys
 
 | Start menu, page 1 | |

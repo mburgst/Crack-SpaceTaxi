@@ -3,6 +3,11 @@
 Newest first. Older releases and the development folders (`Ultimate*`, `Legacy`,
 `DocumentationReader`) are in the Git history.
 
+## EasyFlash version (2027-01-02, disks unchanged)
+
+New `Releases/SpaceTaxi-Ultimate-TrainerKit-r5-EasyFlash-2027-01-02/SpaceTaxi-Ultimate-EasyFlash.crt`. High scores and the demos recorded by the player are saved in the flash.
+Build: `python UltimateTrainerKit/build_easyflash.py`. `ST_CRT=1 python test_trainerkit.py` and `python test_easyflash.py pal|ntsc` (saves, docs, restart) passed on PAL and NTSC. `test_levels.py` ran on the disk version only. VICE only so far, not tested on a real EasyFlash or EasyFlash 3.
+
 ## Tests (2026-12-28, game unchanged)
 
 New `UltimateTrainerKit/test_writeprotect.py`: r5 from a write-protected disk; the score

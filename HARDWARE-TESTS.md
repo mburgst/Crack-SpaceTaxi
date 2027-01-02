@@ -42,3 +42,16 @@ nie das einzige Exemplar.
 - [ ] Seite 2: SID-Sprachmodus für 6581 und 8580 umschalten, Sprache klingt jeweils sauber
 - [ ] `LOAD"TAXI DOCS",8,1` und `RUN`: lange Anleitung lesbar
 - [ ] SD2IEC oder Pi1541: Laden und Speichern
+
+## EasyFlash-Modul
+
+Datei: `Releases/SpaceTaxi-Ultimate-TrainerKit-r5-EasyFlash-2027-01-02/SpaceTaxi-Ultimate-EasyFlash.crt`. Auf einem EasyFlash 3 in einen EasyFlash-Slot schreiben, auf einem EasyFlash mit EasyProg.
+Bitte Modultyp, C64-Modell und PAL oder NTSC notieren.
+
+- [ ] Schreiben und Prüfen mit EasyProg ohne Fehler
+- [ ] Einschalten: Trainermenü erscheint ohne Laufwerk, Bild ruhig
+- [ ] D zeigt die Anleitung, alle Seiten lesbar, Rücksprung ins Menü
+- [ ] Eine Schicht spielen, Sprache und Geräusche normal
+- [ ] Highscore eintragen: Nach dem Aus- und Einschalten ist er noch da
+- [ ] RUN/STOP im Titel startet das Modul neu
+- [ ] C=, Q oder RUN/STOP beim Einschalten gedrückt: normaler C64

@@ -17,6 +17,9 @@ from hidden_vice import HiddenViceBinary  # noqa: E402
 from keyboard_matrix import set_keys  # noqa: E402
 VICE = Path(r'C:\C64\Tools\GTK3VICE-3.10-win64\bin\x64sc.exe')
 B = HERE / 'build'
+CART = __import__('os').environ.get('ST_CRT')     # test the EasyFlash cartridge (build_easyflash.py)
+if CART:
+    B = B / 'easyflash'
 
 
 def labels(p):
@@ -26,7 +29,7 @@ def labels(p):
 def expected_screens():
     """The 1000 screen codes of every instruction page, from the text file."""
     screens = []
-    for s in guide_text.streams(HERE / 'guide/guide.txt'):
+    for s in guide_text.streams(B / 'guide/guide.txt' if CART else HERE / 'guide/guide.txt'):
         rows, row = [], [32]
         for c in s:
             if c in (guide_text.NEWLINE, guide_text.END):
@@ -120,7 +123,8 @@ def run(machine, inputs):
         print(('PASS ' if ok else 'FAIL ') + machine + ' ' + name, '' if detail is None else detail)
 
     v = HiddenViceBinary(VICE, out / 'vice.log', machine=machine,
-                         extra_cli=['-drive8type', '1541', '-drive8truedrive', '+autostart-handle-tde', '-8', str(B / 'SpaceTaxi-Ultimate.d64')])
+                         extra_cli=['-cartcrt', str(B / 'SpaceTaxi-Ultimate-EasyFlash.crt')] if CART else
+                         ['-drive8type', '1541', '-drive8truedrive', '+autostart-handle-tde', '-8', str(B / 'SpaceTaxi-Ultimate.d64')])
     with v:
         def frames(lab, n):
             for _ in range(n):
@@ -135,8 +139,9 @@ def run(machine, inputs):
             frames(lab, 2)
             set_keys(v, out / 'kbd', [])
             frames(lab, 8)
-        v.resume_until(0xa474, timeout=60)
-        v.key_buffer(b'LOAD"*",8,1\rRUN\r')
+        if not CART:
+            v.resume_until(0xa474, timeout=60)
+            v.key_buffer(b'LOAD"*",8,1\rRUN\r')
         v.resume_until(p1['tm_frame'], timeout=120)
         frames(p1, 20)
         v.screenshot(out / '01-trainers.png')
